@@ -1,0 +1,1435 @@
+session_id,timestamp,channel,device,is_new_user,pages_viewed,time_on_site_sec,action,product_category,product_name,order_value,utm_campaign
+2aed6ba0,2026-02-01 11:02:49,direct,mobile,False,6,312,view_only,,,,
+c9a78c5c,2026-02-01 11:11:29,yandex,desktop,False,3,151,view_only,,,,
+7cdd312d,2026-02-01 11:33:02,telegram,tablet,False,5,255,view_only,,,,tg_daily
+0e2148ad,2026-02-01 11:59:55,telegram,desktop,False,3,140,purchase,tea,Те Гуань Инь 50г,2950.0,
+2bc17459,2026-02-01 12:09:49,telegram,desktop,False,5,301,view_only,,,,tg_daily
+6386e7bc,2026-02-01 12:23:02,telegram,mobile,False,4,176,view_only,,,,tg_daily
+2eaefdf4,2026-02-01 12:38:38,google,desktop,True,3,205,view_only,,,,
+c35bc9be,2026-02-01 13:30:34,telegram,mobile,False,5,246,view_only,,,,
+196b9129,2026-02-01 19:05:59,telegram,mobile,False,5,94,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,tg_daily
+481ba4b0,2026-02-01 22:05:17,telegram,mobile,True,4,201,view_only,,,,
+c7b634db,2026-02-01 22:28:55,telegram,mobile,False,7,319,view_only,,,,tg_promo
+8293fdf9,2026-02-01 23:00:27,telegram,mobile,False,4,234,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,tg_promo
+e937e2e7,2026-02-01 23:17:10,yandex,mobile,True,1,73,view_only,,,,
+acbad92e,2026-02-02 08:44:37,telegram,mobile,False,4,180,view_only,,,,
+c8d13481,2026-02-02 10:10:26,google,mobile,True,2,83,view_only,,,,
+a75fb7f7,2026-02-02 10:47:07,telegram,mobile,False,3,178,view_only,,,,tg_review
+4cd9e3d1,2026-02-02 11:00:31,yandex,mobile,False,4,152,view_only,,,,
+1d78163c,2026-02-02 11:35:20,telegram,mobile,False,6,202,purchase,tea,Сенча Фукамуси 100г,1450.0,tg_promo
+16773f50,2026-02-02 11:40:14,telegram,mobile,False,5,285,view_only,,,,tg_daily
+df283528,2026-02-02 12:01:57,telegram,mobile,True,3,158,view_only,,,,tg_promo
+e883ae32,2026-02-02 13:43:01,telegram,mobile,False,4,254,view_only,,,,tg_daily
+1145d179,2026-02-02 18:12:55,telegram,mobile,False,2,132,view_only,,,,
+f6669d41,2026-02-02 19:52:34,telegram,mobile,False,5,273,purchase,coffee_beans,Бразилия Сантос 250г,4050.0,tg_promo
+6da4b784,2026-02-02 20:05:10,direct,desktop,False,6,168,view_only,,,,
+c3823d65,2026-02-02 20:48:23,telegram,desktop,False,3,244,view_only,,,,tg_daily
+aca83cc3,2026-02-02 20:49:23,telegram,desktop,False,6,337,view_only,,,,tg_promo
+be95e004,2026-02-02 21:06:06,telegram,mobile,True,6,302,view_only,,,,tg_review
+e0974609,2026-02-02 21:44:42,direct,mobile,False,6,200,view_only,,,,
+9817ae94,2026-02-02 21:45:00,yandex,desktop,True,3,132,purchase,coffee_beans,Колумбия Супремо 250г,2600.0,
+089387cc,2026-02-02 22:52:41,telegram,tablet,False,3,146,view_only,,,,tg_review
+030a9ce8,2026-02-02 23:40:33,telegram,mobile,False,5,268,purchase,drip_packs,Дрип-набор Африка 5шт,2350.0,tg_review
+8d9a35f3,2026-02-03 07:09:36,google,mobile,True,3,173,view_only,,,,
+f1826f04,2026-02-03 07:49:28,telegram,mobile,False,4,311,purchase,coffee_beans,Гватемала Антигуа 250г,3350.0,
+e9328200,2026-02-03 08:30:28,telegram,mobile,False,6,219,view_only,,,,tg_review
+60c2a801,2026-02-03 09:49:49,telegram,mobile,True,2,179,view_only,,,,tg_promo
+96a81806,2026-02-03 10:52:34,yandex,desktop,True,4,276,add_to_cart,coffee_beans,Руанда Мусаса 250г,,
+e15b3c89,2026-02-03 11:30:43,direct,mobile,False,5,229,view_only,,,,
+32450d89,2026-02-03 11:58:54,direct,mobile,False,4,271,view_only,,,,
+5d7f3b6a,2026-02-03 12:42:38,telegram,mobile,False,4,164,view_only,,,,tg_daily
+cac4a2f1,2026-02-03 16:56:29,google,desktop,True,3,88,view_only,,,,
+ad17d98a,2026-02-03 17:02:34,direct,tablet,False,4,338,purchase,gift_sets,Дегустационный сет 6 сортов кофе,3750.0,
+11d405c5,2026-02-03 17:04:05,telegram,tablet,False,5,344,view_only,,,,tg_review
+742dadf1,2026-02-03 18:24:25,telegram,mobile,False,3,114,view_only,,,,tg_promo
+eba96010,2026-02-03 18:36:01,telegram,desktop,True,8,273,view_only,,,,
+0729a7de,2026-02-03 19:00:24,telegram,mobile,False,3,216,view_only,,,,tg_promo
+aa04ae8a,2026-02-03 20:07:40,yandex,desktop,True,1,87,view_only,,,,
+1aa7ef69,2026-02-03 20:10:32,telegram,mobile,True,6,113,view_only,,,,tg_promo
+60c252b5,2026-02-03 20:40:12,telegram,mobile,False,4,204,view_only,,,,tg_promo
+6ebf9cd3,2026-02-03 21:27:48,telegram,desktop,False,3,130,view_only,,,,tg_daily
+01ac0f82,2026-02-03 22:11:14,telegram,mobile,False,4,214,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,tg_daily
+e809d9ae,2026-02-03 22:54:00,telegram,mobile,False,5,377,view_only,,,,tg_review
+09ca3494,2026-02-03 23:06:31,telegram,mobile,False,6,274,view_only,,,,tg_daily
+9f039011,2026-02-03 23:33:39,telegram,mobile,False,2,206,view_only,,,,tg_promo
+95589bcd,2026-02-04 07:53:54,direct,mobile,False,4,203,view_only,,,,
+35366d59,2026-02-04 09:17:56,telegram,mobile,False,6,188,view_only,,,,tg_review
+89dc924a,2026-02-04 10:13:49,telegram,mobile,False,6,225,view_only,,,,tg_daily
+606e4386,2026-02-04 10:28:37,telegram,desktop,False,6,351,add_to_cart,coffee_beans,Бразилия Сантос 250г,,tg_promo
+4cfe6977,2026-02-04 10:51:59,telegram,desktop,False,5,235,view_only,,,,tg_daily
+90065987,2026-02-04 11:20:17,google,mobile,True,3,177,view_only,,,,
+7f769797,2026-02-04 12:30:05,telegram,mobile,False,6,357,view_only,,,,tg_promo
+fb3f2fd6,2026-02-04 12:51:10,google,tablet,True,1,81,view_only,,,,
+129e5579,2026-02-04 17:14:28,telegram,mobile,False,3,179,view_only,,,,
+ec27b0d9,2026-02-04 19:45:35,telegram,mobile,False,4,322,view_only,,,,tg_promo
+e6ff31b2,2026-02-04 19:48:58,telegram,mobile,False,5,226,view_only,,,,tg_review
+51f420d2,2026-02-04 20:06:52,telegram,mobile,False,7,192,view_only,,,,
+66e5be4a,2026-02-04 22:09:09,telegram,mobile,False,4,320,purchase,drip_packs,Дрип-набор Латинская Америка 5шт,2400.0,tg_daily
+f022784a,2026-02-04 22:21:51,telegram,desktop,False,3,133,view_only,,,,tg_daily
+0fd0508a,2026-02-04 22:25:10,yandex,desktop,True,3,120,purchase,gift_sets,Подарочный набор Премиум чай+чайник,1300.0,
+92533bd2,2026-02-04 22:31:48,telegram,mobile,False,3,146,view_only,,,,tg_daily
+5c246b4d,2026-02-04 22:40:17,yandex,mobile,False,2,188,view_only,,,,
+c6b52326,2026-02-04 23:38:05,direct,mobile,False,5,219,view_only,,,,
+93a8e731,2026-02-05 08:57:40,yandex,mobile,True,4,209,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,
+7b163c6b,2026-02-05 10:33:34,telegram,mobile,False,6,95,view_only,,,,
+e2480c37,2026-02-05 10:43:54,direct,desktop,False,2,114,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,
+0be2ccb2,2026-02-05 11:21:01,telegram,mobile,False,4,202,view_only,,,,tg_review
+650c21da,2026-02-05 12:03:55,telegram,desktop,False,3,208,view_only,,,,tg_review
+5da27c06,2026-02-05 12:55:35,yandex,desktop,True,1,45,view_only,,,,
+62fb4622,2026-02-05 12:57:44,telegram,mobile,False,8,274,view_only,,,,tg_daily
+b636726b,2026-02-05 13:16:04,telegram,mobile,False,4,236,purchase,drip_packs,Дрип-набор Знакомство 3шт,4450.0,
+230df22f,2026-02-05 16:05:13,telegram,mobile,False,4,227,view_only,,,,tg_promo
+0fbaa1d9,2026-02-05 16:39:52,yandex,mobile,False,1,98,view_only,,,,
+a8d46c88,2026-02-05 17:07:31,google,desktop,True,2,129,view_only,,,,
+6c0950f4,2026-02-05 18:51:58,telegram,mobile,False,2,160,view_only,,,,tg_promo
+c0fd6255,2026-02-05 19:03:33,telegram,mobile,False,5,220,purchase,drip_packs,Дрип-набор Латинская Америка 5шт,2700.0,tg_promo
+11913a75,2026-02-05 19:30:50,telegram,mobile,True,1,147,view_only,,,,
+882473bb,2026-02-05 20:23:06,telegram,mobile,False,5,354,view_only,,,,
+96543fd3,2026-02-05 20:26:49,telegram,mobile,False,2,82,view_only,,,,tg_promo
+7cd7941a,2026-02-05 20:46:32,direct,desktop,False,3,221,purchase,drip_packs,Дрип-набор Африка 5шт,4600.0,
+ed636772,2026-02-05 21:51:01,telegram,desktop,False,4,212,view_only,,,,tg_review
+8d925d29,2026-02-05 23:12:23,telegram,mobile,False,7,341,view_only,,,,
+79af78a3,2026-02-06 08:00:37,telegram,mobile,False,3,82,view_only,,,,tg_daily
+4a218421,2026-02-06 08:19:04,telegram,desktop,False,4,76,view_only,,,,
+37825ca7,2026-02-06 08:39:36,telegram,mobile,False,5,152,view_only,,,,tg_review
+d62bcc83,2026-02-06 09:30:02,telegram,desktop,False,6,278,view_only,,,,tg_promo
+21d65ebb,2026-02-06 09:52:53,yandex,desktop,False,5,138,view_only,,,,
+1a1bcdf7,2026-02-06 10:22:59,google,desktop,True,1,111,view_only,,,,
+d2d342ea,2026-02-06 11:24:03,yandex,mobile,True,4,215,view_only,,,,
+1b49e134,2026-02-06 11:41:29,telegram,mobile,False,7,405,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,2050.0,tg_review
+a9e2b6a1,2026-02-06 11:54:58,telegram,mobile,False,2,124,view_only,,,,
+ade85e9d,2026-02-06 12:30:08,telegram,desktop,True,4,177,view_only,,,,tg_promo
+86d27e49,2026-02-06 18:34:05,telegram,mobile,False,3,288,view_only,,,,
+c04ace2b,2026-02-06 18:34:05,telegram,mobile,False,4,296,view_only,,,,
+22899f56,2026-02-06 18:51:09,direct,mobile,False,5,283,purchase,coffee_beans,Руанда Мусаса 250г,4050.0,
+3146a4cc,2026-02-06 19:27:34,telegram,desktop,True,2,120,view_only,,,,tg_review
+dc926c4c,2026-02-06 20:31:34,direct,mobile,False,6,100,view_only,,,,
+bbf09719,2026-02-06 20:44:15,telegram,desktop,False,3,267,purchase,coffee_beans,Колумбия Супремо 1кг,3650.0,tg_promo
+7b7cbe81,2026-02-06 22:28:03,telegram,mobile,False,7,381,view_only,,,,tg_daily
+bcdb6008,2026-02-06 23:23:34,telegram,desktop,False,4,253,view_only,,,,tg_daily
+2ee9b8a3,2026-02-07 07:17:23,telegram,mobile,False,4,188,view_only,,,,tg_daily
+ccff7c13,2026-02-07 09:24:14,telegram,desktop,True,3,193,view_only,,,,tg_promo
+8e995b6f,2026-02-07 09:26:39,telegram,mobile,False,4,158,view_only,,,,tg_promo
+b6351022,2026-02-07 10:29:31,google,desktop,True,2,76,view_only,,,,
+5aaef43f,2026-02-07 11:15:38,telegram,mobile,False,6,168,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,
+04f66a3b,2026-02-07 11:44:12,telegram,mobile,True,7,341,view_only,,,,tg_review
+9ac7c2ef,2026-02-07 19:32:58,telegram,mobile,False,4,214,view_only,,,,tg_daily
+446ea676,2026-02-07 20:12:10,direct,mobile,False,4,197,view_only,,,,
+553e2c09,2026-02-07 21:11:43,yandex,mobile,True,4,166,purchase,drip_packs,Дрип-набор Африка 5шт,2300.0,
+b52333aa,2026-02-07 21:36:28,telegram,tablet,False,1,82,view_only,,,,
+fe9c9edc,2026-02-07 21:42:55,yandex,mobile,False,3,166,view_only,,,,
+0ce4cba9,2026-02-07 22:49:01,telegram,mobile,False,4,96,view_only,,,,tg_review
+8a0ef0b1,2026-02-07 23:35:48,telegram,tablet,False,5,239,view_only,,,,tg_promo
+f3902f16,2026-02-08 09:07:49,yandex,mobile,False,1,120,view_only,,,,
+0ddbdd58,2026-02-08 09:59:25,telegram,desktop,False,4,230,purchase,gift_sets,Набор Чайная церемония гайвань+чай,3250.0,tg_review
+c5cea431,2026-02-08 10:13:48,telegram,mobile,False,6,409,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,
+395748fc,2026-02-08 10:17:43,telegram,mobile,False,2,160,add_to_cart,coffee_beans,Кения AA 250г,,tg_review
+b29d1034,2026-02-08 10:30:01,telegram,mobile,True,5,267,view_only,,,,tg_promo
+43addce3,2026-02-08 10:36:03,telegram,mobile,False,2,142,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+6b656094,2026-02-08 17:16:58,telegram,mobile,False,4,308,view_only,,,,tg_review
+1eb12f8b,2026-02-08 19:02:32,direct,desktop,False,4,244,view_only,,,,
+056246f6,2026-02-08 19:40:59,telegram,mobile,True,5,333,add_to_cart,coffee_beans,Руанда Мусаса 250г,,tg_promo
+22fbe291,2026-02-08 19:47:37,google,desktop,True,1,92,view_only,,,,
+f83f2406,2026-02-08 19:54:55,telegram,tablet,False,3,144,purchase,coffee_beans,Колумбия Супремо 250г,3200.0,tg_promo
+318ec541,2026-02-08 20:41:21,telegram,mobile,False,4,230,view_only,,,,tg_review
+298f0efd,2026-02-09 09:37:00,telegram,desktop,False,4,231,view_only,,,,tg_promo
+e79c6021,2026-02-09 10:05:41,telegram,mobile,False,4,286,view_only,,,,tg_promo
+64508292,2026-02-09 10:38:51,telegram,mobile,False,6,322,view_only,,,,tg_daily
+ad31e1db,2026-02-09 10:40:58,telegram,mobile,False,6,285,view_only,,,,
+758c4c56,2026-02-09 16:27:08,google,mobile,True,2,176,view_only,,,,
+bf3c067c,2026-02-09 17:19:52,yandex,mobile,False,1,110,view_only,,,,
+3c4bf723,2026-02-09 18:35:27,telegram,mobile,True,5,293,view_only,,,,tg_review
+53a3d4ae,2026-02-09 19:25:23,yandex,tablet,True,7,134,view_only,,,,
+50d30f0b,2026-02-09 20:02:07,telegram,mobile,False,4,175,view_only,,,,tg_promo
+47a51d79,2026-02-09 20:02:12,telegram,mobile,True,3,127,view_only,,,,tg_promo
+6f29f3f6,2026-02-09 20:06:12,direct,desktop,False,5,180,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,
+e278940d,2026-02-09 20:10:47,telegram,desktop,False,3,183,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,tg_daily
+dee0a6b8,2026-02-09 20:13:14,telegram,mobile,False,5,340,purchase,coffee_beans,Колумбия Супремо 250г,2900.0,tg_daily
+b65f1646,2026-02-09 20:33:31,telegram,desktop,False,4,180,view_only,,,,
+56dad75d,2026-02-09 22:19:18,telegram,mobile,False,1,145,view_only,,,,
+e82f75b1,2026-02-09 22:22:56,direct,desktop,False,4,315,view_only,,,,
+1f058cba,2026-02-10 07:56:56,direct,mobile,False,6,169,purchase,tea,Сенча Фукамуси 100г,1150.0,
+45c47f13,2026-02-10 11:30:20,google,desktop,False,1,174,view_only,,,,
+16155b2e,2026-02-10 11:55:11,yandex,mobile,True,4,203,view_only,,,,
+9e02ad8f,2026-02-10 12:41:43,telegram,desktop,False,6,128,view_only,,,,tg_promo
+2b258096,2026-02-10 13:59:38,telegram,mobile,False,2,157,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+0eaef2b3,2026-02-10 17:34:37,telegram,mobile,True,7,405,view_only,,,,
+ae2bb4bf,2026-02-10 18:50:34,telegram,desktop,False,3,143,view_only,,,,tg_daily
+323bbc1c,2026-02-10 19:02:37,telegram,desktop,False,4,149,view_only,,,,tg_review
+c90631f9,2026-02-10 19:39:22,telegram,mobile,False,4,312,add_to_cart,gift_sets,Подарочный набор Премиум чай+чайник,,tg_promo
+c3a1b214,2026-02-10 19:44:04,telegram,mobile,True,4,291,view_only,,,,
+494a8086,2026-02-10 19:59:24,telegram,mobile,False,2,49,view_only,,,,tg_review
+159625e9,2026-02-10 20:14:37,direct,desktop,False,5,243,view_only,,,,
+d2ea0d6e,2026-02-10 21:09:43,telegram,desktop,False,6,374,view_only,,,,tg_daily
+7c1006e4,2026-02-10 21:42:45,yandex,desktop,True,4,223,add_to_cart,coffee_beans,Колумбия Супремо 1кг,,
+828641a4,2026-02-10 21:44:59,telegram,mobile,False,3,266,view_only,,,,tg_promo
+1f598fc5,2026-02-10 22:06:51,telegram,mobile,False,5,296,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,3250.0,tg_daily
+b1a40cd3,2026-02-10 22:59:27,telegram,desktop,False,4,312,view_only,,,,tg_promo
+9738dc06,2026-02-10 23:59:41,telegram,mobile,True,3,184,view_only,,,,tg_review
+a675e1f7,2026-02-11 09:52:09,telegram,mobile,False,6,217,view_only,,,,tg_promo
+f6c47bea,2026-02-11 10:14:19,telegram,desktop,False,5,106,view_only,,,,
+d0708a01,2026-02-11 10:40:00,google,desktop,True,3,126,view_only,,,,
+cd09e371,2026-02-11 11:54:26,telegram,desktop,False,5,329,purchase,coffee_beans,Эфиопия Иргачеффе 250г,4300.0,tg_review
+4d706faa,2026-02-11 12:34:00,telegram,mobile,False,4,222,view_only,,,,tg_promo
+dc194110,2026-02-11 12:36:52,yandex,desktop,True,2,97,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,
+a5957d30,2026-02-11 13:16:32,telegram,mobile,False,4,309,view_only,,,,tg_review
+a3e8026d,2026-02-11 13:21:33,yandex,mobile,True,2,188,view_only,,,,
+2355b66a,2026-02-11 17:14:30,telegram,mobile,False,3,164,view_only,,,,tg_review
+0e2cb31c,2026-02-11 17:49:10,telegram,mobile,True,4,197,view_only,,,,tg_review
+50dfeba1,2026-02-11 18:47:15,direct,desktop,False,4,193,purchase,gift_sets,Дегустационный сет 6 сортов чая,4200.0,
+8ee81894,2026-02-11 19:01:25,telegram,mobile,False,2,181,add_to_cart,coffee_beans,Колумбия Супремо 250г,,tg_promo
+5deb96ec,2026-02-11 20:20:07,telegram,desktop,False,5,215,view_only,,,,
+4300c2ab,2026-02-11 20:50:25,telegram,mobile,False,2,164,view_only,,,,
+87af5a76,2026-02-11 21:41:51,telegram,desktop,True,2,184,view_only,,,,
+e3f18237,2026-02-11 22:44:21,direct,mobile,False,7,243,add_to_cart,drip_packs,Дрип-набор Знакомство 3шт,,
+5b8f8820,2026-02-11 22:53:29,telegram,mobile,False,6,214,view_only,,,,tg_review
+03eaa7db,2026-02-11 22:59:49,telegram,mobile,False,4,248,view_only,,,,tg_daily
+269d686b,2026-02-12 08:55:43,telegram,mobile,False,5,153,view_only,,,,
+0257784f,2026-02-12 09:24:22,telegram,mobile,False,3,254,purchase,tea,Ассам TGFOP 100г,3600.0,tg_promo
+c80d8768,2026-02-12 10:05:35,telegram,mobile,False,3,195,purchase,tea,Те Гуань Инь 100г подарочный,3000.0,tg_promo
+47ec7d93,2026-02-12 10:40:24,yandex,mobile,True,2,111,add_to_cart,tea,Ассам TGFOP 100г,,
+13dba2ae,2026-02-12 10:50:10,telegram,mobile,True,3,186,view_only,,,,tg_promo
+b8ec8440,2026-02-12 11:08:15,telegram,mobile,False,5,363,view_only,,,,tg_daily
+7125858c,2026-02-12 11:17:29,direct,mobile,False,4,263,view_only,,,,
+f7a8b722,2026-02-12 11:55:00,telegram,mobile,False,3,27,view_only,,,,tg_review
+16a3aed8,2026-02-12 12:36:37,telegram,mobile,False,3,158,purchase,coffee_beans,Бразилия Сантос 250г,3600.0,
+0cb1ce30,2026-02-12 16:14:45,google,tablet,True,4,266,view_only,,,,
+159c03cb,2026-02-12 17:10:51,telegram,mobile,False,2,261,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,tg_daily
+92fa43cf,2026-02-12 20:06:07,telegram,mobile,False,6,181,view_only,,,,tg_promo
+1c236310,2026-02-12 20:31:04,yandex,tablet,True,5,194,view_only,,,,
+805356e4,2026-02-12 20:49:04,telegram,desktop,False,2,118,view_only,,,,tg_promo
+d1811bbc,2026-02-12 21:39:59,telegram,mobile,True,2,216,view_only,,,,
+ce0686eb,2026-02-12 21:45:30,direct,mobile,False,5,318,view_only,,,,
+a2cf967d,2026-02-13 08:57:53,telegram,mobile,True,6,460,view_only,,,,tg_review
+2028c4fa,2026-02-13 09:03:42,google,mobile,False,3,185,view_only,,,,
+6639b2c0,2026-02-13 09:50:35,telegram,desktop,True,3,151,view_only,,,,tg_review
+d0d3b3a8,2026-02-13 10:04:24,telegram,mobile,False,5,260,view_only,,,,tg_review
+d380aede,2026-02-13 10:14:30,telegram,mobile,False,3,195,view_only,,,,tg_promo
+9b07e702,2026-02-13 10:41:09,yandex,mobile,False,4,239,view_only,,,,
+7b1cc044,2026-02-13 10:52:06,google,mobile,False,1,57,view_only,,,,
+331f07ff,2026-02-13 10:53:40,telegram,mobile,False,3,241,purchase,tea,Те Гуань Инь 50г,2300.0,tg_review
+cc956dad,2026-02-13 11:30:01,telegram,mobile,True,3,185,view_only,,,,
+91e1431e,2026-02-13 11:41:34,youtube,desktop,False,5,315,view_only,,,,yt_review
+f64fec77,2026-02-13 12:07:52,telegram,mobile,False,7,400,purchase,coffee_beans,Руанда Мусаса 250г,2000.0,tg_promo
+9daa7522,2026-02-13 17:34:05,telegram,mobile,False,8,338,view_only,,,,tg_review
+8ef4735d,2026-02-13 18:42:12,yandex,mobile,True,5,155,view_only,,,,
+3ffb9c3b,2026-02-13 19:05:24,telegram,mobile,True,2,200,view_only,,,,tg_promo
+136f0d8d,2026-02-13 19:24:53,direct,desktop,False,4,271,view_only,,,,
+a40e6e8f,2026-02-13 19:58:41,direct,desktop,False,5,425,view_only,,,,
+dea9fb27,2026-02-13 21:14:04,telegram,mobile,False,3,120,purchase,tea,Сенча Фукамуси 100г,3800.0,tg_promo
+7d3f280c,2026-02-13 21:26:33,telegram,desktop,False,3,257,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,tg_promo
+98c13ef4,2026-02-13 21:35:13,telegram,mobile,True,6,213,view_only,,,,
+c0643dad,2026-02-13 22:44:02,vk,desktop,False,1,169,view_only,,,,vk_community
+5f7a5456,2026-02-13 22:55:37,telegram,mobile,False,4,164,view_only,,,,tg_daily
+1352bca3,2026-02-14 09:10:29,telegram,mobile,False,7,235,view_only,,,,
+9be7061e,2026-02-14 13:00:45,telegram,mobile,False,6,406,view_only,,,,tg_review
+ceb3758b,2026-02-14 13:02:49,yandex,mobile,True,3,208,view_only,,,,
+5e4a0e2b,2026-02-14 18:24:06,google,mobile,True,2,91,view_only,,,,
+0494e042,2026-02-14 19:07:44,telegram,mobile,False,5,269,view_only,,,,tg_review
+3922711e,2026-02-14 19:40:15,telegram,desktop,False,4,204,view_only,,,,
+a3108f96,2026-02-14 20:22:57,telegram,mobile,False,5,247,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,tg_daily
+6364daf7,2026-02-14 20:36:35,telegram,mobile,False,5,188,view_only,,,,
+8311ac49,2026-02-14 21:11:45,telegram,mobile,False,5,208,view_only,,,,
+07edc4ab,2026-02-14 21:26:52,telegram,mobile,False,4,196,purchase,coffee_beans,Гватемала Антигуа 250г,1950.0,tg_promo
+15c31b70,2026-02-14 21:39:43,telegram,mobile,False,4,204,view_only,,,,
+6184c2fb,2026-02-14 22:33:43,telegram,mobile,False,5,225,view_only,,,,
+c39c725a,2026-02-14 23:04:57,direct,desktop,False,4,227,purchase,gift_sets,Набор Кофейный старт V60+зерно,1450.0,
+dc92dba7,2026-02-14 23:28:13,telegram,mobile,False,1,98,view_only,,,,tg_review
+265a7ed9,2026-02-15 10:14:36,telegram,mobile,False,3,360,view_only,,,,
+b17744b7,2026-02-15 10:20:24,direct,tablet,False,5,236,view_only,,,,
+62530413,2026-02-15 12:41:01,telegram,mobile,False,6,234,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,tg_review
+cedd910b,2026-02-15 12:58:51,yandex,desktop,True,2,176,view_only,,,,
+67115f81,2026-02-15 15:10:08,telegram,mobile,False,2,142,add_to_cart,gift_sets,Дегустационный сет 6 сортов чая,,tg_promo
+df8e7b86,2026-02-15 17:17:15,direct,mobile,False,6,374,view_only,,,,
+1e5b9ee3,2026-02-15 17:52:59,telegram,desktop,False,3,180,add_to_cart,tea,Лун Цзин 50г,,
+a16fc39c,2026-02-15 19:46:24,telegram,mobile,False,4,186,view_only,,,,tg_daily
+d6569d96,2026-02-15 20:23:41,google,desktop,True,6,141,view_only,,,,
+5084f725,2026-02-15 20:41:26,telegram,mobile,False,6,198,view_only,,,,tg_promo
+d3990219,2026-02-15 21:00:00,yandex,mobile,False,5,245,view_only,,,,
+2d4dcbbd,2026-02-15 21:40:54,telegram,tablet,False,3,131,add_to_cart,gift_sets,Подарочный набор Премиум чай+чайник,,tg_promo
+b41bc5e1,2026-02-15 21:47:52,vk,mobile,False,6,269,view_only,,,,vk_promo
+0b3eab4b,2026-02-15 21:48:48,telegram,desktop,False,3,275,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+e0f2fcf3,2026-02-15 22:05:02,telegram,mobile,False,7,320,view_only,,,,tg_daily
+0937c915,2026-02-15 22:21:27,telegram,mobile,False,4,231,view_only,,,,tg_promo
+8e369b39,2026-02-16 08:28:39,telegram,mobile,False,8,394,view_only,,,,tg_review
+96c64f70,2026-02-16 09:06:26,telegram,mobile,False,3,164,view_only,,,,tg_promo
+e68375af,2026-02-16 09:12:45,telegram,mobile,False,4,151,view_only,,,,tg_promo
+8741dd98,2026-02-16 09:57:08,yandex,desktop,True,4,128,view_only,,,,
+c4dfc316,2026-02-16 10:20:42,telegram,mobile,True,6,229,view_only,,,,tg_review
+7dc253fe,2026-02-16 11:01:45,telegram,desktop,False,4,337,view_only,,,,tg_promo
+c0551072,2026-02-16 12:12:14,telegram,mobile,False,1,115,view_only,,,,tg_review
+63807ea5,2026-02-16 12:54:29,telegram,mobile,False,7,298,view_only,,,,tg_promo
+2b028d81,2026-02-16 18:46:16,telegram,mobile,False,3,95,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,tg_review
+7f06bebe,2026-02-16 19:27:23,telegram,mobile,False,7,222,purchase,drip_packs,Дрип моносорт Эфиопия 5шт,2700.0,
+72b25621,2026-02-16 19:29:23,direct,tablet,False,5,202,view_only,,,,
+c6e6d5f8,2026-02-16 19:45:18,direct,tablet,False,5,306,view_only,,,,
+76afbb8e,2026-02-16 20:06:47,telegram,tablet,False,7,396,purchase,coffee_beans,Колумбия Супремо 1кг,3200.0,tg_daily
+8e3e4aad,2026-02-16 20:29:18,telegram,desktop,False,3,190,view_only,,,,tg_review
+23d6966c,2026-02-16 20:36:09,yandex,desktop,True,1,109,view_only,,,,
+ab8bb18f,2026-02-16 21:24:18,telegram,mobile,False,2,185,view_only,,,,tg_daily
+5a23a559,2026-02-16 22:13:58,google,desktop,True,1,84,view_only,,,,
+6b6b14fe,2026-02-16 23:37:37,vk,mobile,True,3,156,view_only,,,,
+5c58f920,2026-02-17 10:35:06,telegram,mobile,False,3,95,view_only,,,,
+51cff3ad,2026-02-17 12:56:23,telegram,mobile,False,3,192,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,tg_promo
+5bf99056,2026-02-17 12:58:22,telegram,desktop,False,6,321,view_only,,,,tg_review
+387c9ab3,2026-02-17 12:59:50,direct,mobile,False,6,322,purchase,coffee_beans,Колумбия Супремо 250г,2750.0,
+a76a0e6a,2026-02-17 14:14:49,yandex,mobile,True,3,184,view_only,,,,
+e47296b9,2026-02-17 17:34:13,youtube,mobile,False,5,387,view_only,,,,yt_review
+530bc452,2026-02-17 18:30:25,telegram,mobile,False,5,113,view_only,,,,
+ad1f4540,2026-02-17 20:11:32,telegram,mobile,False,6,297,view_only,,,,tg_daily
+37a62559,2026-02-17 20:43:25,telegram,mobile,False,4,181,view_only,,,,tg_promo
+1a35afcf,2026-02-17 21:13:56,telegram,mobile,False,4,248,view_only,,,,
+b10fa52a,2026-02-17 21:32:57,yandex,mobile,False,2,163,add_to_cart,accessories,Гайвань керамика 150мл,,
+ff68d270,2026-02-17 21:43:49,telegram,mobile,False,6,219,purchase,accessories,Весы Timemore Black Mirror,2850.0,tg_review
+f7a23c73,2026-02-17 22:15:25,telegram,mobile,True,5,327,add_to_cart,coffee_beans,Бразилия Сантос 250г,,
+c02802c3,2026-02-17 22:16:43,telegram,desktop,False,5,133,view_only,,,,
+f0c1ff41,2026-02-17 22:54:07,google,mobile,True,3,181,view_only,,,,
+fe72f71e,2026-02-17 23:12:15,telegram,mobile,False,4,197,view_only,,,,tg_daily
+09d1d5c6,2026-02-17 23:18:06,telegram,mobile,False,5,235,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,tg_review
+0eb56629,2026-02-17 23:25:40,direct,tablet,False,3,103,view_only,,,,
+c94ef019,2026-02-18 08:41:33,direct,desktop,False,5,287,view_only,,,,
+d809a39e,2026-02-18 09:06:39,telegram,desktop,False,5,206,view_only,,,,
+1c4e1014,2026-02-18 10:05:38,yandex,desktop,True,2,185,view_only,,,,
+96bae5ff,2026-02-18 10:31:29,telegram,desktop,False,3,256,view_only,,,,tg_daily
+a5c0ef94,2026-02-18 11:55:24,telegram,mobile,False,4,139,view_only,,,,tg_daily
+5aa9291e,2026-02-18 12:46:44,telegram,mobile,False,2,62,add_to_cart,coffee_beans,Руанда Мусаса 250г,,
+73cc925b,2026-02-18 13:26:31,telegram,mobile,False,4,250,view_only,,,,tg_review
+3bcdcfe9,2026-02-18 16:00:59,google,mobile,False,3,140,view_only,,,,
+9ab62ccf,2026-02-18 17:53:24,telegram,mobile,False,3,236,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,2300.0,tg_promo
+68044d32,2026-02-18 18:34:53,youtube,mobile,True,4,357,view_only,,,,yt_review
+1d00371a,2026-02-18 19:21:45,vk,desktop,True,1,62,view_only,,,,vk_post
+64c90eb1,2026-02-18 19:39:06,instagram,mobile,False,1,71,view_only,,,,ig_stories
+826bff1c,2026-02-18 19:54:34,telegram,mobile,False,4,153,view_only,,,,
+ac0a04b5,2026-02-18 19:57:16,telegram,mobile,False,2,142,view_only,,,,tg_review
+d77f6842,2026-02-18 20:20:27,telegram,mobile,False,6,404,view_only,,,,tg_promo
+dbfba4a0,2026-02-18 20:35:13,direct,mobile,False,1,93,view_only,,,,
+2dbcd2ed,2026-02-18 20:37:24,telegram,desktop,False,5,181,view_only,,,,tg_promo
+14ee14fd,2026-02-18 21:48:58,yandex,mobile,True,3,185,view_only,,,,
+947d5e85,2026-02-18 22:45:31,telegram,desktop,False,6,332,view_only,,,,
+9d0e1c6d,2026-02-18 23:21:53,telegram,mobile,True,3,202,view_only,,,,tg_daily
+b2ce4f79,2026-02-18 23:51:43,google,desktop,True,2,177,view_only,,,,
+1f4294ba,2026-02-19 08:18:58,telegram,mobile,False,2,146,view_only,,,,tg_daily
+21ec8df9,2026-02-19 09:04:08,telegram,desktop,False,3,287,view_only,,,,tg_promo
+53873042,2026-02-19 09:21:43,direct,mobile,False,5,120,purchase,coffee_beans,Гватемала Антигуа 250г,2750.0,
+f36b29bb,2026-02-19 09:48:35,telegram,mobile,True,6,351,view_only,,,,
+9b9bb044,2026-02-19 10:09:41,telegram,mobile,False,3,136,view_only,,,,tg_daily
+8590b0a5,2026-02-19 11:07:35,telegram,mobile,False,5,284,view_only,,,,tg_review
+d68b1d1a,2026-02-19 11:21:54,telegram,mobile,False,6,338,view_only,,,,tg_daily
+e58e8e2b,2026-02-19 11:24:47,telegram,mobile,False,4,282,view_only,,,,
+ece782a5,2026-02-19 11:48:59,telegram,desktop,False,1,90,view_only,,,,
+01f644c2,2026-02-19 11:49:29,telegram,mobile,True,7,234,add_to_cart,tea,Лун Цзин 50г,,tg_daily
+162e2d06,2026-02-19 12:12:35,yandex,desktop,True,4,138,add_to_cart,gift_sets,Набор Чайная церемония гайвань+чай,,
+da10e5bd,2026-02-19 12:17:13,telegram,mobile,False,6,255,purchase,drip_packs,Дрип моносорт Кения 5шт,3650.0,tg_promo
+76728d93,2026-02-19 17:23:29,telegram,tablet,False,3,172,view_only,,,,
+177968fa,2026-02-19 18:34:50,telegram,desktop,True,6,172,view_only,,,,tg_promo
+cae7bbeb,2026-02-19 19:50:52,youtube,mobile,True,6,223,view_only,,,,
+9c646455,2026-02-19 21:34:56,google,desktop,False,1,106,view_only,,,,
+8dca2af7,2026-02-19 22:49:17,vk,mobile,True,2,164,view_only,,,,vk_community
+fdf8c395,2026-02-19 23:05:25,yandex,mobile,True,3,163,add_to_cart,accessories,Чайник гунфу 200мл,,
+c1100215,2026-02-19 23:49:48,direct,mobile,False,7,217,view_only,,,,
+3ca75e00,2026-02-20 08:18:29,telegram,mobile,True,5,255,view_only,,,,tg_review
+1f2ab76c,2026-02-20 09:53:40,telegram,mobile,False,6,327,view_only,,,,
+a4e7c86a,2026-02-20 10:05:49,instagram,mobile,True,2,77,view_only,,,,ig_post
+302b882f,2026-02-20 10:19:13,telegram,mobile,True,3,159,purchase,drip_packs,Дрип моносорт Эфиопия 5шт,1850.0,tg_review
+a3ea000f,2026-02-20 10:36:25,telegram,mobile,False,6,203,add_to_cart,drip_packs,Дрип-набор Знакомство 3шт,,tg_daily
+e5f6d208,2026-02-20 11:10:39,direct,desktop,False,5,404,purchase,accessories,Воронка Hario V60 керамика,1950.0,
+250006df,2026-02-20 11:35:16,google,mobile,True,4,255,view_only,,,,
+9beedde3,2026-02-20 12:16:55,telegram,mobile,False,5,291,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,
+5ba8bd3f,2026-02-20 12:17:31,google,mobile,True,4,175,view_only,,,,
+ef1276c9,2026-02-20 12:35:20,telegram,mobile,False,3,165,view_only,,,,
+8e108819,2026-02-20 13:21:52,vk,mobile,True,3,208,view_only,,,,
+2e08f9c6,2026-02-20 15:49:11,telegram,mobile,False,3,214,view_only,,,,tg_promo
+4d8325bc,2026-02-20 18:22:36,telegram,mobile,False,3,208,view_only,,,,tg_review
+2edd52da,2026-02-20 19:02:02,telegram,desktop,False,5,203,view_only,,,,tg_review
+b74d5703,2026-02-20 19:51:58,telegram,mobile,False,5,200,view_only,,,,tg_review
+af1e67be,2026-02-20 19:54:12,yandex,mobile,True,4,264,view_only,,,,
+c47de6b4,2026-02-20 20:32:54,youtube,desktop,False,4,187,view_only,,,,yt_review
+83c6b89a,2026-02-20 21:48:01,direct,mobile,False,6,446,view_only,,,,
+411a04ff,2026-02-20 22:00:48,telegram,desktop,True,4,213,purchase,tea,Те Гуань Инь 50г,2350.0,tg_promo
+6bf4f394,2026-02-20 23:17:31,telegram,mobile,False,1,133,view_only,,,,tg_promo
+8413e9f2,2026-02-20 23:48:42,yandex,desktop,False,5,213,view_only,,,,
+59ac2d3f,2026-02-21 09:15:16,telegram,mobile,False,3,211,view_only,,,,
+f9848600,2026-02-21 09:43:27,telegram,desktop,True,1,144,view_only,,,,tg_daily
+83f83fbd,2026-02-21 10:29:13,telegram,mobile,False,5,269,view_only,,,,tg_daily
+d86accf5,2026-02-21 10:36:07,yandex,mobile,True,4,129,purchase,coffee_beans,Бразилия Сантос 250г,1250.0,
+5bc7c59b,2026-02-21 10:48:23,telegram,mobile,False,4,261,view_only,,,,
+cf96888f,2026-02-21 10:59:58,direct,desktop,False,7,420,purchase,gift_sets,Подарочный набор Премиум кофе+аксессуар,3750.0,
+daf17bad,2026-02-21 11:04:33,yandex,mobile,True,8,175,view_only,,,,
+1f4b4c0a,2026-02-21 11:08:48,direct,desktop,False,5,440,view_only,,,,
+bb974b68,2026-02-21 11:44:11,telegram,mobile,False,5,432,view_only,,,,tg_promo
+39d93ef3,2026-02-21 17:01:59,telegram,mobile,True,5,179,view_only,,,,tg_daily
+f22a0613,2026-02-21 17:03:46,telegram,desktop,False,3,137,purchase,drip_packs,Дрип-набор Знакомство 3шт,1700.0,tg_promo
+bc1cf3c8,2026-02-21 18:56:27,google,desktop,True,4,219,view_only,,,,
+9aceb918,2026-02-21 19:04:46,telegram,mobile,True,4,361,purchase,coffee_beans,Колумбия Супремо 250г,2600.0,tg_promo
+240a46f3,2026-02-21 19:12:21,youtube,mobile,True,5,330,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,
+a37cf470,2026-02-21 21:14:54,vk,mobile,False,5,271,view_only,,,,vk_promo
+f2285706,2026-02-21 21:52:26,telegram,mobile,False,6,427,add_to_cart,coffee_beans,Кения AA 250г,,
+3e79cf2f,2026-02-21 23:04:14,telegram,mobile,False,6,205,view_only,,,,
+2d7af53d,2026-02-22 09:54:45,telegram,desktop,False,5,398,view_only,,,,tg_daily
+1619f545,2026-02-22 10:33:39,instagram,mobile,True,3,75,view_only,,,,ig_reels_coffee
+8c86f1c1,2026-02-22 12:21:31,telegram,mobile,False,4,268,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,tg_daily
+06a39b03,2026-02-22 12:22:25,telegram,mobile,False,5,295,purchase,coffee_beans,Эфиопия Иргачеффе 250г,3200.0,tg_daily
+63134703,2026-02-22 16:17:47,telegram,mobile,False,2,102,view_only,,,,tg_review
+c4e28934,2026-02-22 19:19:50,direct,mobile,False,3,199,view_only,,,,
+e040d535,2026-02-22 19:42:14,google,mobile,False,3,113,view_only,,,,
+5159212a,2026-02-22 19:49:14,telegram,mobile,False,4,220,view_only,,,,tg_review
+dd1b3e2b,2026-02-22 20:12:19,telegram,mobile,False,5,237,add_to_cart,coffee_beans,Руанда Мусаса 250г,,tg_promo
+4860edb4,2026-02-22 20:24:03,yandex,desktop,False,4,157,view_only,,,,
+8d2f23ed,2026-02-22 20:51:46,telegram,mobile,False,3,186,view_only,,,,
+0e301639,2026-02-22 20:54:55,vk,mobile,True,3,222,view_only,,,,vk_community
+7d3513a7,2026-02-22 21:48:29,telegram,desktop,False,2,88,view_only,,,,tg_review
+1865d77d,2026-02-22 22:49:48,telegram,desktop,False,5,317,view_only,,,,
+1f4966a8,2026-02-23 08:57:03,telegram,desktop,False,3,287,view_only,,,,tg_daily
+9bf6a095,2026-02-23 09:30:15,direct,desktop,False,7,261,view_only,,,,
+6ba26907,2026-02-23 10:42:30,telegram,mobile,False,6,393,view_only,,,,tg_promo
+f83ab487,2026-02-23 10:55:32,telegram,mobile,False,2,118,view_only,,,,tg_daily
+95859f77,2026-02-23 11:09:47,direct,mobile,False,4,157,add_to_cart,tea,Сенча Фукамуси 100г,,
+3bc76010,2026-02-23 11:29:39,telegram,desktop,True,5,288,view_only,,,,tg_review
+f4499199,2026-02-23 12:03:34,telegram,mobile,False,5,173,purchase,coffee_beans,Бразилия Сантос 250г,1800.0,tg_daily
+84b8c70e,2026-02-23 12:30:19,telegram,desktop,False,3,197,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+ffaa4abe,2026-02-23 12:42:42,telegram,mobile,False,3,161,view_only,,,,tg_review
+28a4eff1,2026-02-23 13:06:45,telegram,mobile,False,3,262,view_only,,,,tg_daily
+e825d2c3,2026-02-23 13:08:40,telegram,mobile,False,3,249,view_only,,,,tg_daily
+d5adced0,2026-02-23 17:48:16,google,mobile,True,1,80,view_only,,,,
+78855f5a,2026-02-23 18:52:21,yandex,mobile,True,4,152,view_only,,,,
+6a9ff746,2026-02-23 19:09:24,direct,mobile,False,6,264,view_only,,,,
+15f6d2ef,2026-02-23 19:51:28,telegram,mobile,False,6,185,view_only,,,,
+21dd4279,2026-02-23 19:52:26,vk,mobile,True,1,124,view_only,,,,vk_community
+f987079a,2026-02-23 19:53:22,telegram,mobile,False,4,295,view_only,,,,tg_review
+ee6dab6d,2026-02-23 20:10:33,telegram,mobile,False,7,415,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,
+a9be3248,2026-02-23 20:25:49,telegram,mobile,False,1,115,view_only,,,,
+1f13063f,2026-02-23 20:31:57,youtube,desktop,False,5,319,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,yt_review
+dcd4b9cd,2026-02-23 23:30:25,yandex,mobile,True,3,141,view_only,,,,
+d1b264a7,2026-02-24 08:02:16,telegram,desktop,False,5,222,view_only,,,,
+36c1e4d8,2026-02-24 08:30:03,telegram,mobile,True,3,207,add_to_cart,coffee_beans,Колумбия Супремо 250г,,
+8c8b4d4d,2026-02-24 10:51:10,telegram,desktop,False,4,164,view_only,,,,tg_promo
+cc8e8f3e,2026-02-24 11:05:19,telegram,mobile,False,3,151,view_only,,,,tg_review
+63e21428,2026-02-24 11:09:04,telegram,desktop,False,5,134,view_only,,,,tg_promo
+fb151915,2026-02-24 11:31:28,direct,desktop,False,5,275,view_only,,,,
+456e382a,2026-02-24 19:26:21,yandex,tablet,False,4,193,purchase,coffee_beans,Колумбия Супремо 1кг,3200.0,
+f3a6be99,2026-02-24 19:50:12,vk,mobile,False,5,273,view_only,,,,vk_post
+77ecf1c2,2026-02-24 19:50:28,telegram,mobile,False,6,181,add_to_cart,coffee_beans,Колумбия Супремо 1кг,,tg_daily
+4ad3532b,2026-02-24 19:51:15,telegram,mobile,False,5,262,add_to_cart,tea,Да Хун Пао 50г,,tg_review
+d03b1237,2026-02-24 19:56:52,telegram,mobile,True,6,220,view_only,,,,
+2e388873,2026-02-24 20:15:37,instagram,mobile,True,5,121,view_only,,,,ig_reels_tea
+db31f072,2026-02-24 20:33:31,telegram,desktop,False,4,208,view_only,,,,tg_daily
+ee325dbc,2026-02-24 21:04:19,direct,mobile,False,5,281,purchase,accessories,Чайник гунфу 200мл,2750.0,
+5987abd0,2026-02-24 21:06:40,yandex,mobile,True,4,252,view_only,,,,
+a8197edf,2026-02-24 21:19:14,telegram,mobile,False,5,212,view_only,,,,tg_review
+896e28be,2026-02-24 23:19:37,telegram,desktop,False,4,244,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,3300.0,tg_review
+14cc2407,2026-02-24 23:40:34,telegram,mobile,False,5,223,view_only,,,,tg_review
+5a71a699,2026-02-24 23:45:17,google,desktop,False,4,281,view_only,,,,
+f5a6b377,2026-02-25 08:28:34,telegram,mobile,False,4,294,add_to_cart,accessories,Весы Timemore Black Mirror,,tg_daily
+874befef,2026-02-25 08:33:11,telegram,mobile,False,6,210,view_only,,,,
+d819fffc,2026-02-25 09:44:57,direct,desktop,False,3,97,view_only,,,,
+fd68af12,2026-02-25 10:32:22,telegram,desktop,True,5,104,view_only,,,,tg_daily
+58197302,2026-02-25 10:43:20,telegram,mobile,False,3,233,view_only,,,,tg_daily
+16aa5b78,2026-02-25 11:12:50,telegram,mobile,False,4,162,add_to_cart,coffee_beans,Бразилия Сантос 250г,,tg_review
+7eaf4806,2026-02-25 11:52:55,telegram,mobile,False,5,277,purchase,tea,Да Хун Пао 50г,2500.0,tg_daily
+e9ce2691,2026-02-25 12:33:26,telegram,mobile,False,5,261,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,tg_review
+6b40be87,2026-02-25 13:23:35,telegram,mobile,False,5,199,view_only,,,,tg_daily
+04bda71e,2026-02-25 13:43:31,telegram,mobile,False,4,176,view_only,,,,tg_review
+42933cee,2026-02-25 17:39:30,telegram,desktop,False,5,218,view_only,,,,
+1bca7be2,2026-02-25 17:41:45,google,desktop,True,2,153,view_only,,,,
+bec7749e,2026-02-25 20:00:22,yandex,mobile,True,5,271,view_only,,,,
+4dfee902,2026-02-25 20:16:33,telegram,tablet,False,5,137,view_only,,,,
+f03eff28,2026-02-25 20:46:21,telegram,mobile,False,6,212,purchase,drip_packs,Дрип моносорт Кения 5шт,2750.0,tg_daily
+e45c1731,2026-02-25 22:35:01,yandex,mobile,True,5,298,view_only,,,,
+f8d3a4f9,2026-02-25 22:39:02,direct,mobile,False,3,300,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,
+6e035ad1,2026-02-25 23:20:37,telegram,desktop,False,4,262,view_only,,,,tg_daily
+0793fb9d,2026-02-25 23:37:21,vk,mobile,True,3,133,view_only,,,,
+abf34679,2026-02-26 09:13:43,telegram,mobile,True,5,143,view_only,,,,tg_review
+b7ab0edb,2026-02-26 09:33:04,telegram,mobile,True,3,90,view_only,,,,
+1ffc9fcf,2026-02-26 09:58:09,telegram,mobile,False,5,102,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,tg_review
+03a06f45,2026-02-26 10:51:15,youtube,mobile,False,6,264,purchase,drip_packs,Дрип-набор Латинская Америка 5шт,3250.0,yt_brewing_guide
+ea891e19,2026-02-26 11:30:31,telegram,desktop,False,4,260,purchase,accessories,Гайвань керамика 150мл,3150.0,tg_review
+47d84731,2026-02-26 11:51:07,google,desktop,True,1,143,view_only,,,,
+fb68f8a0,2026-02-26 11:53:23,yandex,mobile,False,3,145,purchase,accessories,Гайвань керамика 150мл,2650.0,
+3c0ca173,2026-02-26 12:29:05,direct,mobile,False,3,120,view_only,,,,
+5dfad3c0,2026-02-26 12:54:47,yandex,mobile,True,3,167,view_only,,,,
+ec0d2b43,2026-02-26 17:48:15,telegram,mobile,False,5,168,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,tg_daily
+165746ec,2026-02-26 18:09:45,telegram,mobile,False,4,238,view_only,,,,tg_review
+71567d6f,2026-02-26 18:47:02,telegram,tablet,True,5,151,view_only,,,,tg_review
+166e88bf,2026-02-26 18:51:36,telegram,mobile,False,4,165,purchase,coffee_beans,Эфиопия Иргачеффе 250г,3100.0,tg_daily
+dd8bb06f,2026-02-26 19:57:49,telegram,desktop,False,5,167,view_only,,,,
+dfc5b688,2026-02-26 21:07:33,telegram,mobile,False,5,240,view_only,,,,tg_daily
+efcc4747,2026-02-26 21:30:54,vk,mobile,True,4,207,view_only,,,,vk_promo
+5334dd85,2026-02-26 21:31:40,yandex,mobile,False,4,206,view_only,,,,
+8a0cb4a4,2026-02-26 21:33:46,direct,desktop,False,3,243,view_only,,,,
+9a732e69,2026-02-26 22:13:50,direct,mobile,False,5,250,purchase,coffee_beans,Бразилия Сантос 250г,4350.0,
+fb3a4ffe,2026-02-26 22:28:38,telegram,mobile,False,3,166,add_to_cart,coffee_beans,Бразилия Сантос 250г,,tg_review
+8cf1ad0e,2026-02-26 23:05:57,telegram,mobile,False,3,90,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,tg_daily
+fae834f7,2026-02-26 23:21:36,google,desktop,True,3,185,view_only,,,,
+53b1e01d,2026-02-26 23:26:07,telegram,mobile,True,7,349,view_only,,,,
+5439a5cf,2026-02-27 08:53:09,direct,desktop,False,3,236,view_only,,,,
+851dbdb1,2026-02-27 09:15:57,telegram,mobile,False,4,164,view_only,,,,tg_daily
+cc01b814,2026-02-27 10:05:20,telegram,mobile,False,3,321,view_only,,,,tg_promo
+30516618,2026-02-27 16:29:42,telegram,mobile,False,5,263,purchase,coffee_beans,Кения AA 250г,3150.0,tg_promo
+2ee4bcd3,2026-02-27 17:26:02,telegram,mobile,True,1,74,view_only,,,,
+12c26d2e,2026-02-27 17:50:14,yandex,mobile,True,1,107,view_only,,,,
+73cb8148,2026-02-27 19:15:05,telegram,mobile,False,5,239,view_only,,,,tg_promo
+d0905bd9,2026-02-27 19:33:25,google,mobile,True,4,113,view_only,,,,
+265f4a4a,2026-02-27 19:44:35,vk,mobile,True,1,71,view_only,,,,vk_promo
+dda2ef0c,2026-02-27 20:14:29,youtube,desktop,False,6,278,view_only,,,,
+9f5c3e13,2026-02-27 20:36:18,telegram,mobile,False,10,401,view_only,,,,tg_promo
+c60f4b40,2026-02-27 21:22:29,telegram,desktop,False,5,211,view_only,,,,tg_promo
+f6720a68,2026-02-27 21:24:37,telegram,desktop,False,3,155,view_only,,,,
+7856d220,2026-02-27 21:33:42,instagram,mobile,True,1,53,view_only,,,,
+b0b92486,2026-02-27 21:44:04,yandex,desktop,True,2,92,view_only,,,,
+4b32a582,2026-02-27 21:51:08,direct,mobile,False,4,311,add_to_cart,gift_sets,Набор Кофейный старт V60+зерно,,
+5540e5f0,2026-02-27 23:12:37,google,mobile,True,2,60,add_to_cart,accessories,Гайвань керамика 150мл,,
+a2d84801,2026-02-27 23:21:36,telegram,mobile,True,5,122,view_only,,,,tg_promo
+6a62c8ec,2026-02-27 23:44:51,telegram,mobile,True,6,143,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,tg_promo
+22f824af,2026-02-27 23:49:02,telegram,mobile,False,7,395,view_only,,,,tg_daily
+d0df296b,2026-02-27 23:58:20,telegram,mobile,False,3,238,view_only,,,,
+c8f8628a,2026-02-28 09:26:59,direct,mobile,False,5,312,view_only,,,,
+6553abdd,2026-02-28 10:35:40,telegram,desktop,True,5,443,view_only,,,,tg_promo
+b837962d,2026-02-28 11:50:58,vk,mobile,False,4,347,view_only,,,,vk_post
+02d2a1f5,2026-02-28 11:54:58,telegram,mobile,False,4,262,view_only,,,,tg_review
+22ad8231,2026-02-28 12:09:13,telegram,mobile,False,4,247,view_only,,,,tg_review
+547ba10e,2026-02-28 12:40:52,instagram,mobile,True,3,140,view_only,,,,ig_reels_tea
+bad617be,2026-02-28 13:24:21,telegram,desktop,False,5,304,view_only,,,,tg_promo
+a1d453fb,2026-02-28 16:23:42,telegram,mobile,False,4,264,view_only,,,,tg_review
+5e10d2d0,2026-02-28 16:33:45,telegram,desktop,False,5,216,view_only,,,,tg_daily
+3c223b7f,2026-02-28 18:55:14,telegram,mobile,False,4,198,view_only,,,,tg_promo
+12054ebc,2026-02-28 19:52:01,telegram,mobile,True,3,242,view_only,,,,
+6c98da66,2026-02-28 20:33:13,yandex,desktop,True,2,179,view_only,,,,
+bf654f77,2026-02-28 20:38:13,telegram,desktop,True,3,183,view_only,,,,tg_review
+7cbd48f4,2026-02-28 22:33:13,direct,desktop,False,4,424,purchase,gift_sets,Подарочный набор Премиум чай+чайник,2500.0,
+c7093f5b,2026-02-28 23:49:28,google,mobile,True,3,120,purchase,tea,Те Гуань Инь 50г,3250.0,
+f76b2f20,2026-02-28 23:58:51,youtube,mobile,False,3,201,view_only,,,,yt_review
+781942e7,2026-03-01 08:47:34,google,mobile,True,2,60,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,
+1bd8abc8,2026-03-01 09:39:27,vk,mobile,False,5,282,view_only,,,,vk_promo
+19f335c8,2026-03-01 10:15:51,telegram,mobile,False,3,179,view_only,,,,tg_promo
+db1dd441,2026-03-01 10:53:59,telegram,mobile,False,4,208,purchase,tea,Те Гуань Инь 50г,3700.0,tg_review
+b461ac97,2026-03-01 11:32:06,yandex,mobile,False,4,197,view_only,,,,
+51a71054,2026-03-01 12:01:58,direct,mobile,True,5,231,purchase,gift_sets,Набор Чайная церемония гайвань+чай,3050.0,
+becda91c,2026-03-01 12:29:43,telegram,mobile,False,4,262,view_only,,,,tg_promo
+85dc8f52,2026-03-01 17:51:08,telegram,desktop,False,5,221,view_only,,,,tg_daily
+779b0362,2026-03-01 18:40:43,telegram,desktop,False,4,143,view_only,,,,tg_promo
+bd1efba0,2026-03-01 18:43:18,telegram,mobile,True,3,148,view_only,,,,tg_review
+cc3d9029,2026-03-01 19:34:46,telegram,mobile,False,2,128,add_to_cart,accessories,Весы Timemore Black Mirror,,tg_promo
+0b5a05b2,2026-03-01 20:03:52,direct,mobile,False,3,146,view_only,,,,
+527f4012,2026-03-01 20:13:27,instagram,mobile,False,1,46,view_only,,,,
+7081ce2b,2026-03-01 20:13:45,telegram,desktop,False,4,181,add_to_cart,accessories,Чайник гунфу 200мл,,tg_review
+765794a6,2026-03-01 20:28:06,telegram,mobile,False,4,275,view_only,,,,
+5a960e7f,2026-03-01 21:02:54,yandex,mobile,False,5,316,view_only,,,,
+71b0df47,2026-03-01 21:50:46,telegram,mobile,False,5,224,purchase,accessories,Френч-пресс 600мл,1900.0,tg_promo
+fffdd746,2026-03-01 22:10:56,youtube,mobile,True,6,371,view_only,,,,yt_brewing_guide
+06c0a5b4,2026-03-02 10:34:33,telegram,tablet,False,4,175,view_only,,,,tg_promo
+82b15359,2026-03-02 10:36:51,yandex,mobile,True,5,300,view_only,,,,
+b5691c86,2026-03-02 10:50:02,telegram,mobile,False,2,217,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,tg_promo
+6abfb78a,2026-03-02 11:01:47,telegram,desktop,False,4,163,add_to_cart,coffee_beans,Бразилия Сантос 250г,,
+f38f4cb5,2026-03-02 11:24:25,instagram,mobile,True,3,113,view_only,,,,ig_post
+7ada2edf,2026-03-02 11:37:27,telegram,mobile,False,2,109,view_only,,,,tg_promo
+e54827e3,2026-03-02 12:30:27,telegram,mobile,False,4,118,view_only,,,,tg_daily
+bbd7efa6,2026-03-02 12:51:26,telegram,mobile,False,5,228,add_to_cart,accessories,Гайвань керамика 150мл,,tg_promo
+ccce39d0,2026-03-02 17:01:19,telegram,mobile,False,5,390,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,
+f43f0339,2026-03-02 17:11:56,telegram,mobile,False,4,262,view_only,,,,tg_promo
+4050aa20,2026-03-02 18:01:05,telegram,mobile,False,1,105,view_only,,,,
+80ef6b0b,2026-03-02 18:26:02,youtube,mobile,False,5,330,view_only,,,,yt_review
+eb244d05,2026-03-02 18:48:35,telegram,mobile,False,3,281,view_only,,,,tg_review
+4cd64cce,2026-03-02 19:23:56,direct,mobile,False,4,249,view_only,,,,
+a3cbc212,2026-03-02 20:04:29,telegram,desktop,True,2,171,view_only,,,,tg_daily
+7dd66d8a,2026-03-02 20:05:56,google,desktop,False,1,88,view_only,,,,
+fc595416,2026-03-02 20:10:07,google,mobile,True,2,173,view_only,,,,
+9c735232,2026-03-02 20:37:52,yandex,desktop,True,7,298,view_only,,,,
+b84c4b1c,2026-03-02 20:49:50,direct,tablet,False,5,309,view_only,,,,
+85ad2360,2026-03-02 21:02:23,vk,mobile,True,2,135,view_only,,,,vk_post
+5245281b,2026-03-02 21:50:48,telegram,desktop,False,4,322,view_only,,,,tg_review
+d9c786ed,2026-03-02 22:48:28,telegram,mobile,False,5,173,view_only,,,,
+a67367b9,2026-03-02 22:55:24,telegram,desktop,False,3,182,view_only,,,,tg_review
+75a98b4b,2026-03-03 08:57:17,instagram,mobile,False,3,134,view_only,,,,ig_post
+87291bb5,2026-03-03 10:20:39,direct,desktop,False,4,212,add_to_cart,tea,Сенча Фукамуси 100г,,
+006c7616,2026-03-03 10:50:43,telegram,mobile,True,4,82,view_only,,,,tg_daily
+ab7a0ca6,2026-03-03 10:52:26,yandex,mobile,False,2,123,view_only,,,,
+c0dc08e5,2026-03-03 10:57:52,telegram,mobile,False,4,255,view_only,,,,tg_review
+e34af58b,2026-03-03 11:13:58,youtube,mobile,False,4,107,view_only,,,,yt_unboxing
+7fff37b7,2026-03-03 11:24:57,telegram,mobile,False,2,138,view_only,,,,tg_review
+2101d607,2026-03-03 11:53:57,telegram,mobile,False,3,223,purchase,coffee_beans,Эфиопия Иргачеффе 250г,3350.0,
+02e6dd55,2026-03-03 12:00:18,telegram,mobile,False,6,362,purchase,coffee_beans,Колумбия Супремо 250г,3050.0,tg_daily
+ad12881c,2026-03-03 12:01:41,vk,mobile,True,4,250,view_only,,,,vk_promo
+68ed9958,2026-03-03 13:28:55,telegram,mobile,False,4,239,view_only,,,,tg_daily
+e343275e,2026-03-03 17:00:37,telegram,mobile,False,4,131,view_only,,,,tg_promo
+29757b5e,2026-03-03 17:39:28,google,mobile,True,1,87,view_only,,,,
+13506e34,2026-03-03 19:16:18,yandex,desktop,True,1,126,view_only,,,,
+786ae4e1,2026-03-03 19:22:54,telegram,desktop,False,4,249,view_only,,,,
+fb01d2e8,2026-03-03 19:37:07,telegram,mobile,False,7,293,view_only,,,,tg_review
+abb15b6b,2026-03-03 21:38:23,telegram,mobile,False,5,206,view_only,,,,tg_review
+0f234010,2026-03-03 21:47:16,telegram,mobile,False,2,180,view_only,,,,tg_daily
+b8fdecb4,2026-03-03 22:23:14,yandex,mobile,False,3,219,view_only,,,,
+3e682ebd,2026-03-03 23:02:40,direct,mobile,False,2,154,add_to_cart,tea,Те Гуань Инь 100г подарочный,,
+36ab738c,2026-03-04 07:02:49,telegram,mobile,False,3,299,view_only,,,,tg_review
+4e4a928d,2026-03-04 10:18:51,direct,mobile,True,5,173,view_only,,,,
+78e2e60a,2026-03-04 10:42:35,telegram,desktop,False,4,252,purchase,tea,Те Гуань Инь 50г,4550.0,tg_review
+0ce7c7ca,2026-03-04 10:45:00,telegram,mobile,False,6,311,view_only,,,,tg_review
+ca031764,2026-03-04 10:58:47,telegram,mobile,False,5,161,purchase,coffee_beans,Колумбия Супремо 1кг,2250.0,tg_daily
+91a41123,2026-03-04 11:17:26,telegram,mobile,False,3,196,view_only,,,,tg_review
+b73a8910,2026-03-04 11:47:08,yandex,desktop,False,1,71,view_only,,,,
+dbd8f703,2026-03-04 11:47:59,telegram,mobile,False,5,298,view_only,,,,tg_daily
+730a441c,2026-03-04 13:47:10,google,tablet,False,2,40,view_only,,,,
+deeb924b,2026-03-04 18:59:00,vk,mobile,False,5,216,view_only,,,,
+c7abd8fb,2026-03-04 19:16:41,telegram,mobile,False,3,191,view_only,,,,
+c5aa6cf6,2026-03-04 19:36:22,telegram,mobile,False,4,163,view_only,,,,tg_daily
+5e044688,2026-03-04 20:18:54,direct,mobile,False,6,186,view_only,,,,
+d4d28c1e,2026-03-04 20:30:23,instagram,mobile,True,4,156,view_only,,,,ig_post
+a5f9c3ce,2026-03-04 21:20:01,telegram,mobile,False,5,218,view_only,,,,
+80814747,2026-03-04 21:33:36,telegram,mobile,True,2,66,view_only,,,,tg_review
+7697ff5f,2026-03-04 22:18:15,yandex,mobile,True,3,147,view_only,,,,
+7e44fd03,2026-03-04 23:15:32,youtube,mobile,True,6,141,view_only,,,,yt_review
+2e654b5f,2026-03-05 09:58:23,direct,mobile,False,4,288,add_to_cart,gift_sets,Дегустационный сет 6 сортов чая,,
+a7782aa0,2026-03-05 10:27:18,telegram,mobile,False,4,263,view_only,,,,tg_daily
+e1100a53,2026-03-05 10:34:35,telegram,mobile,False,2,84,view_only,,,,tg_daily
+b2807868,2026-03-05 10:55:01,youtube,mobile,True,5,431,view_only,,,,yt_review
+94e5e715,2026-03-05 11:10:21,telegram,mobile,False,5,260,view_only,,,,tg_review
+093f4794,2026-03-05 12:37:50,yandex,mobile,True,4,88,view_only,,,,
+838787db,2026-03-05 13:46:00,google,desktop,True,2,119,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,
+f6cc1693,2026-03-05 18:42:30,vk,mobile,False,5,166,view_only,,,,vk_promo
+1281d002,2026-03-05 18:46:54,telegram,mobile,False,6,348,view_only,,,,
+c0d60c7a,2026-03-05 19:02:54,telegram,mobile,False,3,249,view_only,,,,tg_review
+05e31c23,2026-03-05 19:12:27,yandex,desktop,True,3,173,view_only,,,,
+079a8047,2026-03-05 19:55:35,telegram,mobile,True,7,265,view_only,,,,tg_daily
+47576f15,2026-03-05 20:03:00,telegram,desktop,False,5,178,view_only,,,,tg_promo
+6b2de2f4,2026-03-05 20:48:25,telegram,mobile,False,6,87,view_only,,,,tg_review
+0009149d,2026-03-05 20:56:06,telegram,tablet,False,6,292,view_only,,,,tg_daily
+78b02a09,2026-03-05 21:36:20,direct,mobile,False,4,212,view_only,,,,
+a9ad40ab,2026-03-05 22:00:33,telegram,mobile,False,4,286,view_only,,,,
+08ff4498,2026-03-05 23:05:03,instagram,mobile,True,4,126,view_only,,,,ig_reels_coffee
+98523d27,2026-03-05 23:15:18,telegram,mobile,False,6,263,view_only,,,,tg_daily
+f41db4fc,2026-03-06 09:01:12,instagram,mobile,True,5,121,view_only,,,,
+ff59fdcf,2026-03-06 09:40:08,google,tablet,True,1,86,view_only,,,,
+2b427847,2026-03-06 10:07:10,telegram,mobile,False,4,198,view_only,,,,tg_daily
+8b7acd9a,2026-03-06 11:40:26,yandex,mobile,True,4,230,view_only,,,,
+6dbf4fa8,2026-03-06 11:43:45,direct,mobile,False,3,243,add_to_cart,accessories,Кемекс 6 чашек,,
+bf8814ed,2026-03-06 12:03:11,telegram,mobile,False,4,187,view_only,,,,tg_daily
+6140379a,2026-03-06 12:51:49,telegram,mobile,False,5,118,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,tg_promo
+06db2528,2026-03-06 17:04:53,telegram,desktop,False,1,82,view_only,,,,tg_review
+33422c14,2026-03-06 18:55:57,telegram,mobile,False,5,258,purchase,gift_sets,Дегустационный сет 6 сортов кофе,3950.0,
+55263da6,2026-03-06 19:09:23,telegram,desktop,False,2,132,view_only,,,,tg_promo
+f7f4fa33,2026-03-06 19:31:55,telegram,mobile,False,6,92,add_to_cart,coffee_beans,Колумбия Супремо 250г,,tg_promo
+52c64ed8,2026-03-06 20:16:13,telegram,desktop,False,3,158,purchase,coffee_beans,Эфиопия Иргачеффе 250г,3500.0,tg_daily
+1faf8cff,2026-03-06 21:28:17,telegram,mobile,False,4,184,view_only,,,,
+18606387,2026-03-06 22:01:03,youtube,mobile,True,6,434,view_only,,,,yt_brewing_guide
+1c574176,2026-03-06 22:26:44,direct,mobile,False,4,238,view_only,,,,
+cdb78141,2026-03-06 23:25:50,vk,mobile,True,3,211,view_only,,,,vk_promo
+a45836e7,2026-03-07 09:03:33,telegram,mobile,False,4,244,view_only,,,,
+af852733,2026-03-07 09:48:56,telegram,mobile,True,4,338,view_only,,,,
+e398f37e,2026-03-07 10:15:34,direct,mobile,False,3,237,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,
+8e6c69aa,2026-03-07 10:39:20,yandex,mobile,False,4,241,view_only,,,,
+c3b22e99,2026-03-07 11:51:53,telegram,mobile,False,3,240,view_only,,,,tg_promo
+71f789cd,2026-03-07 13:21:55,telegram,mobile,False,5,157,purchase,coffee_beans,Бразилия Сантос 250г,3800.0,tg_promo
+88093630,2026-03-07 17:01:05,telegram,tablet,False,3,172,view_only,,,,tg_daily
+b5c1eb36,2026-03-07 18:39:29,telegram,desktop,False,2,157,view_only,,,,tg_review
+070a1aba,2026-03-07 20:30:02,google,tablet,True,3,177,view_only,,,,
+8c53de43,2026-03-07 20:32:00,vk,mobile,True,3,170,view_only,,,,
+b48c6e0d,2026-03-07 21:38:51,yandex,desktop,False,3,193,add_to_cart,gift_sets,Дегустационный сет 6 сортов чая,,
+34213d7e,2026-03-07 22:48:41,telegram,mobile,False,3,177,view_only,,,,tg_promo
+9c64b28a,2026-03-08 07:01:34,vk,mobile,True,5,152,view_only,,,,vk_community
+95ff5f87,2026-03-08 08:02:01,telegram,mobile,False,4,123,view_only,,,,tg_daily
+e4ef19b8,2026-03-08 08:12:28,google,desktop,True,4,172,view_only,,,,
+aad7cf02,2026-03-08 10:00:47,telegram,mobile,False,3,238,purchase,drip_packs,Дрип-набор Латинская Америка 5шт,1750.0,tg_review
+0d022e09,2026-03-08 11:59:08,youtube,mobile,True,6,190,purchase,accessories,Воронка Hario V60 керамика,1400.0,yt_brewing_guide
+b8a3b143,2026-03-08 12:08:23,telegram,mobile,False,4,211,view_only,,,,tg_review
+99070a09,2026-03-08 12:32:18,yandex,desktop,True,4,116,view_only,,,,
+515ea20e,2026-03-08 18:24:21,direct,mobile,False,6,248,view_only,,,,
+fb67a560,2026-03-08 19:06:09,telegram,desktop,False,5,273,view_only,,,,tg_review
+a9c9882d,2026-03-08 19:30:19,telegram,desktop,False,4,283,view_only,,,,tg_daily
+dad2ea98,2026-03-08 19:50:44,telegram,mobile,False,5,306,view_only,,,,tg_review
+8af92acb,2026-03-08 21:12:07,telegram,mobile,False,4,239,view_only,,,,tg_review
+c6e74466,2026-03-08 21:16:18,yandex,mobile,True,5,227,view_only,,,,
+d9b811c0,2026-03-08 22:16:06,direct,mobile,False,3,316,view_only,,,,
+11d4beb2,2026-03-08 23:20:13,telegram,mobile,False,2,206,view_only,,,,
+1f19831f,2026-03-09 08:41:12,yandex,mobile,False,4,153,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,
+5ffc4b58,2026-03-09 09:03:32,telegram,desktop,False,3,247,view_only,,,,tg_promo
+1047c0d7,2026-03-09 09:55:07,yandex,mobile,False,1,43,view_only,,,,
+4c601727,2026-03-09 10:35:18,direct,mobile,False,4,389,purchase,drip_packs,Дрип-набор Знакомство 3шт,4100.0,
+56336b7e,2026-03-09 10:47:46,instagram,mobile,True,4,97,view_only,,,,ig_stories
+c78ce266,2026-03-09 11:35:11,telegram,tablet,False,2,155,view_only,,,,tg_promo
+c9daa400,2026-03-09 12:47:48,vk,mobile,False,4,370,view_only,,,,
+f2c7613e,2026-03-09 12:53:16,telegram,desktop,False,4,171,view_only,,,,
+6550c8df,2026-03-09 18:35:56,telegram,mobile,False,3,139,view_only,,,,tg_promo
+1a39c137,2026-03-09 19:22:04,youtube,desktop,True,7,472,view_only,,,,yt_unboxing
+221c50a7,2026-03-09 19:57:04,telegram,mobile,False,4,204,view_only,,,,
+d0f24117,2026-03-09 20:07:48,direct,mobile,False,6,194,view_only,,,,
+b3a28323,2026-03-09 20:08:11,vk,mobile,False,3,274,view_only,,,,vk_promo
+5b9c6bd9,2026-03-09 20:30:16,telegram,mobile,False,5,176,view_only,,,,tg_review
+ef344568,2026-03-09 20:46:02,telegram,desktop,False,4,289,view_only,,,,tg_review
+cbdf33d8,2026-03-09 21:15:07,google,mobile,False,1,75,view_only,,,,
+ca512772,2026-03-09 21:50:08,direct,desktop,False,5,240,view_only,,,,
+922dbb2f,2026-03-09 22:21:33,telegram,mobile,False,2,191,view_only,,,,
+e3273cc5,2026-03-09 22:27:35,telegram,desktop,False,4,280,view_only,,,,tg_promo
+3e065bbf,2026-03-09 22:51:07,telegram,mobile,False,6,239,view_only,,,,tg_daily
+717f07b8,2026-03-09 23:46:56,telegram,mobile,False,8,480,purchase,tea,Сенча Фукамуси 100г,3700.0,tg_promo
+1f2e1bed,2026-03-10 08:37:44,telegram,mobile,True,4,151,purchase,tea,Шу Пуэр прессованный 100г,800.0,tg_promo
+6fb56a01,2026-03-10 09:10:02,direct,mobile,False,4,302,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,
+cfa37660,2026-03-10 09:14:38,telegram,mobile,False,5,293,view_only,,,,tg_promo
+ce80f5ad,2026-03-10 10:04:46,vk,desktop,True,3,171,view_only,,,,
+43381457,2026-03-10 11:13:34,telegram,mobile,False,4,193,purchase,gift_sets,Дегустационный сет 6 сортов кофе,2100.0,
+79841b26,2026-03-10 11:17:14,google,desktop,True,2,128,view_only,,,,
+cb18bab1,2026-03-10 11:27:39,direct,mobile,False,4,271,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,
+3ead7c48,2026-03-10 12:18:58,telegram,desktop,False,4,303,view_only,,,,
+b6d95837,2026-03-10 16:34:22,youtube,desktop,True,5,356,view_only,,,,yt_brewing_guide
+5a1a9bf9,2026-03-10 17:43:40,telegram,mobile,False,3,170,view_only,,,,tg_review
+c59cc50b,2026-03-10 18:32:12,yandex,mobile,True,1,88,view_only,,,,
+e434c51c,2026-03-10 18:46:35,telegram,mobile,False,3,120,purchase,coffee_beans,Руанда Мусаса 250г,3400.0,tg_review
+dd29540e,2026-03-10 19:00:03,telegram,mobile,False,5,219,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,tg_daily
+03bceb4b,2026-03-10 19:36:09,yandex,mobile,True,2,124,view_only,,,,
+9402e269,2026-03-10 20:29:56,telegram,mobile,False,5,324,view_only,,,,tg_review
+7d152780,2026-03-10 20:39:49,instagram,mobile,True,4,98,view_only,,,,
+9bd3e0df,2026-03-10 23:27:06,telegram,mobile,False,2,80,add_to_cart,gift_sets,Набор Кофейный старт V60+зерно,,tg_daily
+64e370cf,2026-03-10 23:30:59,telegram,desktop,False,3,205,add_to_cart,coffee_beans,Бразилия Сантос 250г,,tg_review
+ef043259,2026-03-10 23:40:09,telegram,desktop,False,4,294,view_only,,,,tg_promo
+f1d2bf77,2026-03-11 08:39:08,telegram,desktop,False,4,123,view_only,,,,tg_review
+355c4ad0,2026-03-11 08:53:02,telegram,mobile,False,5,275,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,tg_daily
+741287da,2026-03-11 09:16:08,telegram,desktop,False,6,165,add_to_cart,coffee_beans,Бразилия Сантос 250г,,
+c2f05900,2026-03-11 10:31:28,telegram,mobile,False,4,191,view_only,,,,tg_promo
+b6094564,2026-03-11 10:42:48,google,tablet,True,4,161,view_only,,,,
+9d96c79b,2026-03-11 10:57:27,yandex,desktop,True,2,81,view_only,,,,
+135b802d,2026-03-11 11:06:30,instagram,mobile,True,1,73,view_only,,,,ig_reels_coffee
+b66fe407,2026-03-11 12:17:29,instagram,mobile,True,3,120,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,
+dfccb560,2026-03-11 12:48:46,telegram,desktop,True,2,224,view_only,,,,tg_daily
+14256838,2026-03-11 18:59:56,telegram,mobile,False,6,389,view_only,,,,tg_daily
+925b20bd,2026-03-11 19:22:49,youtube,desktop,True,4,195,view_only,,,,yt_review
+8443d2a7,2026-03-11 19:31:53,telegram,mobile,False,3,174,view_only,,,,tg_daily
+45c7bc24,2026-03-11 20:02:31,direct,desktop,False,5,268,add_to_cart,tea,Габа Улун 50г,,
+e77f0f41,2026-03-11 21:03:09,vk,desktop,True,5,258,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,
+a3f34602,2026-03-11 21:03:26,telegram,desktop,False,3,280,view_only,,,,tg_promo
+ac5e0509,2026-03-11 21:10:32,vk,mobile,False,2,110,view_only,,,,vk_post
+867107e8,2026-03-11 21:18:37,telegram,desktop,True,5,379,view_only,,,,
+757be883,2026-03-11 21:26:19,direct,mobile,False,6,163,purchase,gift_sets,Набор Кофейный старт V60+зерно,1750.0,
+96c0062c,2026-03-11 21:46:25,telegram,mobile,False,4,111,view_only,,,,tg_daily
+43d85470,2026-03-11 22:29:55,google,desktop,True,2,175,view_only,,,,
+9da96ebb,2026-03-11 23:00:09,yandex,mobile,True,4,256,view_only,,,,
+e6f9ddd5,2026-03-11 23:31:26,telegram,mobile,False,4,250,view_only,,,,tg_daily
+b985612c,2026-03-12 08:12:38,telegram,mobile,False,3,216,view_only,,,,tg_daily
+c4bce7b9,2026-03-12 09:10:06,instagram,mobile,True,3,157,view_only,,,,ig_reels_coffee
+dd22fcfa,2026-03-12 09:22:08,vk,mobile,False,2,206,view_only,,,,
+42accf51,2026-03-12 10:33:35,telegram,mobile,False,2,79,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,tg_daily
+4d3011c5,2026-03-12 10:44:06,telegram,desktop,False,4,77,view_only,,,,tg_review
+d83eaa41,2026-03-12 11:40:53,telegram,mobile,False,2,164,view_only,,,,tg_daily
+7d8a2149,2026-03-12 11:53:15,telegram,desktop,False,2,93,view_only,,,,tg_daily
+49710c06,2026-03-12 16:29:30,google,mobile,True,6,295,view_only,,,,
+bf6e4eae,2026-03-12 16:40:07,telegram,mobile,False,4,348,view_only,,,,tg_daily
+304466cb,2026-03-12 18:10:26,yandex,mobile,False,4,165,purchase,accessories,Воронка Hario V60 керамика,1700.0,
+d281d9c4,2026-03-12 18:21:35,telegram,mobile,False,2,180,view_only,,,,tg_daily
+678f4163,2026-03-12 19:53:16,telegram,desktop,False,5,172,view_only,,,,
+26de7728,2026-03-12 20:01:21,telegram,mobile,False,2,208,view_only,,,,tg_promo
+9ec99bbf,2026-03-12 20:16:00,telegram,mobile,False,4,317,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,tg_review
+c0d60aa8,2026-03-12 20:39:40,direct,desktop,False,6,180,view_only,,,,
+e8a10910,2026-03-12 21:21:39,direct,mobile,False,5,358,view_only,,,,
+289232ad,2026-03-12 22:15:38,direct,desktop,False,4,393,purchase,coffee_beans,Колумбия Супремо 250г,3050.0,
+997a9761,2026-03-12 22:43:37,telegram,mobile,False,2,194,view_only,,,,tg_daily
+e9b7002d,2026-03-12 22:47:48,yandex,mobile,True,4,290,view_only,,,,
+2ec8c129,2026-03-12 23:11:10,youtube,desktop,False,4,334,view_only,,,,yt_unboxing
+f47634f6,2026-03-13 08:21:12,telegram,mobile,False,2,162,view_only,,,,tg_daily
+d9e8df39,2026-03-13 10:39:11,telegram,mobile,False,2,147,view_only,,,,tg_review
+0f03ee62,2026-03-13 11:22:21,instagram,mobile,True,3,108,view_only,,,,ig_post
+0cafbdc7,2026-03-13 11:31:18,google,mobile,True,5,227,view_only,,,,
+45927c17,2026-03-13 12:00:21,telegram,mobile,False,3,223,purchase,coffee_beans,Кения AA 250г,3450.0,tg_daily
+cd99430d,2026-03-13 16:14:57,telegram,mobile,False,5,352,view_only,,,,tg_daily
+2636fe17,2026-03-13 17:00:56,telegram,mobile,False,6,286,add_to_cart,coffee_beans,Эфиопия Иргачеффе 250г,,tg_daily
+283ae285,2026-03-13 17:58:15,telegram,desktop,False,2,126,view_only,,,,tg_review
+91e99a4f,2026-03-13 19:22:12,telegram,desktop,False,4,249,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,tg_daily
+25fc49a6,2026-03-13 19:36:06,telegram,desktop,True,4,306,add_to_cart,coffee_beans,Колумбия Супремо 250г,,tg_review
+7a8d587e,2026-03-13 19:40:52,direct,mobile,False,8,282,purchase,coffee_beans,Колумбия Супремо 1кг,3450.0,
+7a9691f5,2026-03-13 20:01:52,yandex,desktop,True,3,150,view_only,,,,
+e5ab6921,2026-03-13 20:12:27,direct,desktop,False,3,229,purchase,accessories,Кемекс 6 чашек,3400.0,
+5c57ecf3,2026-03-13 20:41:06,yandex,mobile,True,3,175,view_only,,,,
+920281e1,2026-03-13 20:57:43,telegram,mobile,False,3,191,view_only,,,,
+11890f6d,2026-03-13 20:57:54,vk,mobile,True,5,230,view_only,,,,
+3c0c0323,2026-03-13 21:13:39,direct,desktop,True,1,72,view_only,,,,
+88a8ab35,2026-03-13 21:16:48,telegram,mobile,False,3,234,purchase,tea,Габа Улун 50г,3400.0,tg_promo
+823ac87e,2026-03-13 22:05:03,vk,mobile,True,3,171,purchase,gift_sets,Набор Кофейный старт V60+зерно,3150.0,vk_post
+5036f04f,2026-03-13 22:15:45,google,mobile,True,5,179,view_only,,,,
+2e1044ed,2026-03-13 23:10:32,youtube,mobile,True,9,334,purchase,gift_sets,Набор Чайная церемония гайвань+чай,5500.0,
+ab1507cf,2026-03-14 08:00:31,telegram,mobile,False,6,207,view_only,,,,tg_daily
+edc4f578,2026-03-14 09:23:39,youtube,mobile,False,4,214,add_to_cart,accessories,Кемекс 6 чашек,,yt_review
+ca69aaf8,2026-03-14 09:49:14,vk,mobile,False,7,302,view_only,,,,
+0983c5f3,2026-03-14 10:00:40,telegram,mobile,False,2,125,view_only,,,,tg_daily
+0dcbbb1d,2026-03-14 11:50:43,yandex,mobile,True,5,191,view_only,,,,
+8b0cb571,2026-03-14 11:56:47,google,mobile,True,2,94,view_only,,,,
+49cc8d7f,2026-03-14 12:07:33,direct,mobile,False,2,66,view_only,,,,
+e67a1ff9,2026-03-14 12:08:17,telegram,mobile,False,2,118,view_only,,,,
+db4ab76e,2026-03-14 12:12:30,telegram,mobile,False,6,310,view_only,,,,tg_daily
+f2747fd7,2026-03-14 12:24:04,direct,desktop,False,6,353,view_only,,,,
+fa4f6bd6,2026-03-14 16:50:25,instagram,mobile,True,3,122,view_only,,,,ig_post
+c82ce55c,2026-03-14 17:08:48,yandex,mobile,True,4,197,view_only,,,,
+94706ba1,2026-03-14 18:29:26,telegram,mobile,False,6,214,view_only,,,,tg_daily
+84997539,2026-03-14 19:37:24,telegram,desktop,True,4,239,purchase,drip_packs,Дрип-набор Африка 5шт,3000.0,tg_review
+ca9868e3,2026-03-14 20:41:44,telegram,desktop,False,3,258,view_only,,,,
+a830742d,2026-03-14 21:13:43,telegram,desktop,False,3,205,view_only,,,,
+79e1b776,2026-03-14 21:42:07,telegram,mobile,False,1,106,view_only,,,,tg_daily
+39f73173,2026-03-15 10:18:53,telegram,mobile,True,4,261,view_only,,,,tg_review
+5351bd60,2026-03-15 10:47:26,instagram,mobile,False,2,78,view_only,,,,ig_post
+a5127caf,2026-03-15 11:04:03,yandex,desktop,True,2,82,add_to_cart,coffee_beans,Руанда Мусаса 250г,,
+7d939384,2026-03-15 11:48:49,vk,mobile,False,3,232,view_only,,,,vk_promo
+34395a40,2026-03-15 11:54:46,telegram,desktop,False,3,129,view_only,,,,tg_promo
+22e34543,2026-03-15 12:04:31,telegram,mobile,False,4,142,view_only,,,,tg_daily
+55ab2983,2026-03-15 12:53:32,telegram,desktop,False,4,233,view_only,,,,
+e71cd9e8,2026-03-15 17:47:46,direct,desktop,False,7,390,view_only,,,,
+695ec7c0,2026-03-15 18:11:01,telegram,mobile,False,3,300,purchase,coffee_beans,Кения AA 250г,1650.0,tg_promo
+a904427d,2026-03-15 18:37:22,google,desktop,False,1,92,view_only,,,,
+1e9caa76,2026-03-15 18:56:14,telegram,mobile,True,3,80,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,tg_daily
+1aacc284,2026-03-15 19:46:42,instagram,mobile,True,2,43,view_only,,,,
+40fd8464,2026-03-15 19:53:31,direct,desktop,False,3,160,view_only,,,,
+046c07d7,2026-03-15 20:35:34,telegram,mobile,False,4,155,view_only,,,,tg_promo
+ab4030dd,2026-03-15 22:40:40,yandex,mobile,False,4,203,view_only,,,,
+1de4e51e,2026-03-15 23:07:29,youtube,mobile,True,5,307,view_only,,,,yt_brewing_guide
+8a00bea0,2026-03-16 09:58:19,telegram,mobile,False,4,242,view_only,,,,tg_daily
+78a35ef1,2026-03-16 10:15:40,telegram,desktop,False,5,337,view_only,,,,tg_review
+783e4c3d,2026-03-16 11:21:42,direct,mobile,False,7,134,view_only,,,,
+9f10215f,2026-03-16 11:32:49,instagram,mobile,True,1,27,view_only,,,,ig_reels_coffee
+899a8660,2026-03-16 11:48:35,telegram,mobile,False,4,138,view_only,,,,tg_promo
+36932aae,2026-03-16 12:32:36,telegram,desktop,False,4,265,add_to_cart,tea,Те Гуань Инь 100г подарочный,,tg_review
+fb2653a4,2026-03-16 12:53:54,vk,mobile,True,3,182,view_only,,,,vk_promo
+3418a62f,2026-03-16 13:29:07,telegram,mobile,False,3,181,view_only,,,,tg_daily
+3d3c3e11,2026-03-16 14:28:15,telegram,mobile,False,3,214,view_only,,,,tg_review
+1ff7bc40,2026-03-16 17:51:13,telegram,mobile,False,2,105,view_only,,,,tg_promo
+0f7368f0,2026-03-16 18:24:36,direct,desktop,False,3,231,view_only,,,,
+bdeaf632,2026-03-16 18:41:30,telegram,mobile,False,5,283,purchase,coffee_beans,Колумбия Супремо 250г,2600.0,tg_promo
+0f7dc952,2026-03-16 20:24:47,yandex,mobile,False,3,170,view_only,,,,
+8cd25c20,2026-03-16 20:46:45,youtube,mobile,True,6,338,view_only,,,,yt_brewing_guide
+dc6f6836,2026-03-16 20:52:05,telegram,mobile,False,2,22,view_only,,,,
+9d1533d3,2026-03-16 21:50:05,yandex,mobile,True,5,170,view_only,,,,
+0e9942fe,2026-03-16 22:20:08,google,desktop,True,1,147,view_only,,,,
+9b0c90b9,2026-03-16 22:21:50,instagram,mobile,True,4,74,view_only,,,,ig_reels_coffee
+03b2527e,2026-03-17 09:14:42,google,desktop,True,3,180,view_only,,,,
+7c1ee6e9,2026-03-17 09:35:42,telegram,mobile,False,6,293,view_only,,,,
+94ba963f,2026-03-17 10:11:58,telegram,mobile,True,3,86,view_only,,,,tg_promo
+08d76bcd,2026-03-17 12:13:42,yandex,mobile,True,4,291,view_only,,,,
+a1b5f2a5,2026-03-17 12:13:55,telegram,mobile,False,4,332,view_only,,,,
+2f301adc,2026-03-17 13:05:45,telegram,tablet,False,3,69,view_only,,,,tg_promo
+a412f6b9,2026-03-17 17:49:12,instagram,mobile,True,3,118,view_only,,,,ig_reels_tea
+67a7a41f,2026-03-17 18:55:20,telegram,mobile,False,4,171,view_only,,,,tg_review
+e7f2b42f,2026-03-17 19:29:09,direct,mobile,False,4,231,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,
+208a9795,2026-03-17 20:05:26,youtube,tablet,True,7,483,purchase,accessories,Кемекс 6 чашек,5850.0,yt_brewing_guide
+8d889df9,2026-03-17 20:20:09,instagram,mobile,True,6,120,view_only,,,,ig_post
+1471915d,2026-03-17 20:33:09,telegram,desktop,False,4,85,view_only,,,,
+998be870,2026-03-17 20:52:06,direct,mobile,False,5,404,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,
+678641ef,2026-03-17 21:40:41,youtube,mobile,True,7,455,purchase,gift_sets,Подарочный набор Премиум чай+чайник,3400.0,
+ca584b33,2026-03-17 21:52:25,telegram,mobile,True,6,314,purchase,coffee_beans,Колумбия Супремо 250г,2600.0,
+8837e9c0,2026-03-17 21:58:56,vk,mobile,False,3,118,view_only,,,,vk_post
+c1477119,2026-03-17 22:42:39,google,desktop,False,2,144,view_only,,,,
+54cf9a59,2026-03-17 22:58:48,direct,desktop,False,4,314,purchase,tea,Те Гуань Инь 50г,2850.0,
+b18e2c7d,2026-03-17 23:02:59,telegram,mobile,False,3,115,view_only,,,,tg_review
+901d6002,2026-03-17 23:06:51,yandex,mobile,False,4,177,view_only,,,,
+6251fa37,2026-03-17 23:23:08,telegram,mobile,True,1,107,view_only,,,,tg_daily
+03a930a6,2026-03-18 10:40:10,vk,mobile,False,3,280,view_only,,,,
+34be6f77,2026-03-18 11:26:38,yandex,mobile,False,3,144,view_only,,,,
+6d7f1598,2026-03-18 11:44:56,telegram,mobile,False,5,300,view_only,,,,
+17e76cb1,2026-03-18 17:47:42,instagram,tablet,True,2,130,view_only,,,,
+2846a02f,2026-03-18 18:01:03,google,mobile,False,3,164,view_only,,,,
+cd97fb32,2026-03-18 18:05:56,youtube,mobile,False,7,376,view_only,,,,yt_unboxing
+fcde40fb,2026-03-18 18:12:37,telegram,mobile,False,4,165,purchase,drip_packs,Дрип моносорт Эфиопия 5шт,3200.0,tg_promo
+258bd6c7,2026-03-18 18:17:08,telegram,mobile,False,3,301,view_only,,,,tg_review
+a6dc83b9,2026-03-18 18:23:01,telegram,desktop,True,3,151,view_only,,,,tg_review
+614eda3c,2026-03-18 18:48:19,instagram,mobile,True,2,81,view_only,,,,ig_reels_coffee
+97e84f7c,2026-03-18 19:37:39,telegram,mobile,False,4,209,purchase,coffee_beans,Эфиопия Иргачеффе 250г,2850.0,
+580d6515,2026-03-18 19:46:33,telegram,mobile,False,2,150,view_only,,,,tg_daily
+c146b21b,2026-03-18 20:02:24,telegram,desktop,False,3,111,view_only,,,,tg_review
+284be0b2,2026-03-18 20:16:05,telegram,mobile,False,2,135,view_only,,,,tg_daily
+cb319f06,2026-03-18 20:50:50,yandex,desktop,False,7,349,view_only,,,,
+5bf30351,2026-03-18 21:29:32,direct,mobile,False,5,169,view_only,,,,
+02854b54,2026-03-18 21:48:37,telegram,desktop,False,6,303,add_to_cart,accessories,Френч-пресс 600мл,,
+8e0aa5fe,2026-03-18 22:03:32,google,mobile,True,5,157,view_only,,,,
+1573589f,2026-03-18 22:37:54,direct,desktop,False,3,234,view_only,,,,
+6005632a,2026-03-18 23:27:40,direct,mobile,False,5,184,view_only,,,,
+e3492a74,2026-03-18 23:46:42,youtube,mobile,False,3,205,purchase,gift_sets,Набор Кофейный старт V60+зерно,3900.0,yt_brewing_guide
+44066405,2026-03-19 08:32:19,telegram,mobile,False,3,196,purchase,coffee_beans,Кения AA 250г,3300.0,tg_daily
+465ed9e9,2026-03-19 09:16:46,google,desktop,True,2,119,add_to_cart,gift_sets,Набор Чайная церемония гайвань+чай,,
+ee8cdbb6,2026-03-19 10:14:54,telegram,mobile,True,3,137,view_only,,,,tg_daily
+4a291b6c,2026-03-19 10:26:57,instagram,mobile,False,1,43,view_only,,,,ig_stories
+eeadb309,2026-03-19 11:10:50,telegram,mobile,False,2,138,view_only,,,,tg_daily
+a221d4de,2026-03-19 12:00:49,instagram,mobile,True,4,120,purchase,coffee_beans,Колумбия Супремо 250г,1900.0,ig_reels_coffee
+0ac74d84,2026-03-19 19:22:58,telegram,desktop,False,4,164,purchase,tea,Те Гуань Инь 100г подарочный,3750.0,
+dbfbe5c5,2026-03-19 19:53:51,vk,tablet,True,2,124,view_only,,,,vk_community
+af9be17e,2026-03-19 19:56:09,telegram,mobile,False,3,253,view_only,,,,tg_daily
+7b8ff700,2026-03-19 19:58:29,vk,mobile,True,2,191,view_only,,,,vk_promo
+a4a44c74,2026-03-19 20:20:25,youtube,desktop,False,4,334,view_only,,,,yt_unboxing
+e5ba4e1b,2026-03-19 20:59:49,yandex,desktop,False,3,120,purchase,drip_packs,Дрип-набор Ассорти 10шт,3400.0,
+31504802,2026-03-19 21:09:36,instagram,mobile,True,2,84,view_only,,,,ig_stories
+b2c20073,2026-03-19 21:13:21,telegram,desktop,False,1,95,view_only,,,,tg_review
+5c98ef6b,2026-03-19 21:44:44,yandex,mobile,False,3,166,view_only,,,,
+b95115c5,2026-03-19 21:53:26,telegram,desktop,False,3,220,view_only,,,,tg_review
+07109a28,2026-03-19 22:08:27,direct,mobile,False,3,211,view_only,,,,
+594e12dc,2026-03-19 22:13:31,google,desktop,True,3,153,purchase,coffee_beans,Бразилия Сантос 250г,2050.0,
+ce0a527d,2026-03-19 22:27:55,direct,desktop,False,2,199,view_only,,,,
+032211ed,2026-03-19 23:01:57,telegram,mobile,True,7,333,view_only,,,,tg_daily
+6056b230,2026-03-19 23:06:04,telegram,mobile,False,3,266,view_only,,,,tg_review
+1aba13d5,2026-03-19 23:48:41,telegram,mobile,True,3,155,view_only,,,,tg_review
+306e892d,2026-03-20 08:51:29,yandex,mobile,True,1,136,view_only,,,,
+ae96a90f,2026-03-20 09:50:07,telegram,mobile,False,3,157,view_only,,,,tg_promo
+36402a42,2026-03-20 10:10:18,telegram,mobile,True,4,181,view_only,,,,
+b0c9ffd8,2026-03-20 10:13:26,instagram,mobile,True,3,86,view_only,,,,ig_reels_coffee
+5870bfa7,2026-03-20 10:16:09,google,mobile,True,2,169,view_only,,,,
+62e1a71a,2026-03-20 10:48:00,youtube,mobile,True,7,439,view_only,,,,
+84df4b77,2026-03-20 11:14:04,telegram,mobile,False,3,302,view_only,,,,tg_review
+d1b47ed8,2026-03-20 11:15:54,vk,desktop,False,2,167,view_only,,,,vk_promo
+46bd7a7a,2026-03-20 11:20:20,telegram,mobile,False,5,281,view_only,,,,tg_daily
+bfbb44fc,2026-03-20 11:32:27,telegram,mobile,True,4,263,purchase,tea,Да Хун Пао 50г,3200.0,tg_promo
+631a267f,2026-03-20 12:29:39,telegram,mobile,True,5,297,view_only,,,,tg_daily
+25cfc8ae,2026-03-20 12:43:25,telegram,mobile,False,4,230,view_only,,,,tg_promo
+156f73b0,2026-03-20 18:30:04,youtube,mobile,True,3,229,view_only,,,,yt_brewing_guide
+dc2777ee,2026-03-20 18:50:21,telegram,mobile,False,3,136,view_only,,,,tg_review
+e0eb4271,2026-03-20 19:49:38,telegram,desktop,False,4,141,view_only,,,,tg_promo
+66110515,2026-03-20 20:02:30,instagram,mobile,True,1,16,view_only,,,,ig_reels_coffee
+dd92b2a1,2026-03-20 20:11:16,direct,desktop,False,6,408,purchase,accessories,Френч-пресс 600мл,1800.0,
+4234aae7,2026-03-20 21:34:58,vk,mobile,False,4,289,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,
+ad45171e,2026-03-20 21:41:20,yandex,desktop,False,5,262,view_only,,,,
+97fc8d35,2026-03-20 21:42:59,yandex,mobile,True,2,126,view_only,,,,
+db7f2870,2026-03-20 22:46:59,telegram,mobile,False,6,257,view_only,,,,tg_daily
+fb4838c1,2026-03-20 23:25:30,direct,desktop,False,4,216,purchase,drip_packs,Дрип-набор Ассорти 10шт,3900.0,
+d8d2c05c,2026-03-21 08:10:14,telegram,mobile,False,5,246,view_only,,,,tg_daily
+f212e1af,2026-03-21 09:08:59,direct,mobile,False,3,213,add_to_cart,gift_sets,Набор Чайная церемония гайвань+чай,,
+0b5f3f10,2026-03-21 10:07:15,google,desktop,True,3,151,view_only,,,,
+04e1e924,2026-03-21 10:17:57,telegram,mobile,True,4,269,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,2700.0,
+64517023,2026-03-21 10:46:08,telegram,desktop,False,4,130,view_only,,,,tg_review
+50ebbd45,2026-03-21 11:00:16,vk,mobile,False,3,162,view_only,,,,
+11d51da3,2026-03-21 11:41:50,telegram,mobile,True,3,209,add_to_cart,tea,Шу Пуэр прессованный 100г,,tg_review
+6a5db5b1,2026-03-21 12:49:07,instagram,mobile,True,1,80,view_only,,,,ig_reels_coffee
+1e013774,2026-03-21 13:01:29,youtube,mobile,True,5,469,view_only,,,,yt_unboxing
+b13b9430,2026-03-21 13:45:30,telegram,mobile,False,4,252,view_only,,,,tg_daily
+ab39466c,2026-03-21 19:14:19,vk,mobile,False,3,168,view_only,,,,vk_promo
+fd3414b2,2026-03-21 19:46:44,telegram,tablet,False,6,314,view_only,,,,tg_promo
+551bff26,2026-03-21 19:53:03,direct,desktop,False,5,404,view_only,,,,
+826d9e9f,2026-03-21 20:12:33,instagram,mobile,False,2,71,view_only,,,,ig_stories
+0fcd54d1,2026-03-21 20:37:43,yandex,mobile,True,1,89,view_only,,,,
+eefef657,2026-03-21 21:12:25,telegram,mobile,False,4,276,view_only,,,,tg_promo
+3ba4bc5b,2026-03-21 21:52:49,yandex,mobile,True,5,192,add_to_cart,coffee_beans,Колумбия Супремо 1кг,,
+9f7d8ef8,2026-03-22 09:08:06,instagram,mobile,True,4,93,view_only,,,,ig_post
+082f93be,2026-03-22 09:16:28,vk,mobile,False,3,151,add_to_cart,accessories,Френч-пресс 600мл,,vk_community
+1f3e9a40,2026-03-22 09:28:40,instagram,mobile,True,2,97,view_only,,,,ig_reels_coffee
+3ef38028,2026-03-22 09:33:46,direct,desktop,False,3,283,add_to_cart,coffee_beans,Кения AA 250г,,
+7de8632d,2026-03-22 10:00:48,instagram,mobile,False,2,100,view_only,,,,ig_post
+7d38dd84,2026-03-22 10:17:43,instagram,mobile,True,1,63,view_only,,,,ig_reels_coffee
+0e8a3835,2026-03-22 10:20:02,instagram,mobile,True,2,118,view_only,,,,ig_stories
+c0c2d87d,2026-03-22 10:29:41,instagram,mobile,False,4,120,purchase,tea,Габа Улун 50г,2450.0,ig_stories
+e035dce0,2026-03-22 10:38:22,youtube,desktop,True,4,373,view_only,,,,
+6551f15a,2026-03-22 10:39:47,yandex,desktop,True,2,143,view_only,,,,
+ea4db6f0,2026-03-22 10:43:19,direct,mobile,False,4,148,add_to_cart,tea,Лун Цзин 50г,,
+a5c066b9,2026-03-22 11:20:46,telegram,mobile,False,6,304,purchase,accessories,Ручная кофемолка 1Zpresso,2850.0,
+703f1292,2026-03-22 11:39:53,instagram,mobile,True,1,48,view_only,,,,ig_stories
+5f9aefc5,2026-03-22 12:33:22,instagram,mobile,True,1,30,view_only,,,,ig_reels_coffee
+9252a237,2026-03-22 13:20:50,yandex,desktop,True,2,148,view_only,,,,
+15429f61,2026-03-22 13:52:20,google,mobile,True,3,200,view_only,,,,
+593a11a4,2026-03-22 14:03:31,telegram,mobile,False,3,248,view_only,,,,tg_daily
+402ce62f,2026-03-22 14:56:44,telegram,mobile,False,6,262,add_to_cart,tea,Ассам TGFOP 100г,,tg_promo
+a8c6ecf3,2026-03-22 17:09:17,vk,desktop,False,5,213,view_only,,,,vk_post
+314a30b9,2026-03-22 17:13:34,telegram,mobile,False,2,152,view_only,,,,tg_promo
+11d937f7,2026-03-22 18:35:04,instagram,mobile,False,2,60,add_to_cart,coffee_beans,Бразилия Сантос 250г,,ig_post
+5c308607,2026-03-22 18:36:43,telegram,mobile,False,5,345,view_only,,,,tg_review
+8ec93a69,2026-03-22 18:41:05,instagram,mobile,False,2,50,view_only,,,,ig_reels_coffee
+01ec6eb5,2026-03-22 19:23:46,instagram,mobile,True,4,168,view_only,,,,ig_reels_tea
+af227f48,2026-03-22 19:28:31,direct,desktop,False,3,199,purchase,gift_sets,Подарочный набор Премиум кофе+аксессуар,3100.0,
+bf29cf78,2026-03-22 19:29:46,instagram,mobile,True,1,44,view_only,,,,ig_reels_coffee
+472a0f48,2026-03-22 19:52:07,instagram,mobile,True,1,48,view_only,,,,ig_reels_coffee
+34bbdc81,2026-03-22 19:59:10,instagram,mobile,True,2,101,view_only,,,,ig_reels_tea
+795cf522,2026-03-22 20:14:06,youtube,tablet,True,7,334,view_only,,,,
+5b7f2188,2026-03-22 20:14:18,instagram,mobile,True,2,65,view_only,,,,ig_post
+15dd653a,2026-03-22 20:37:19,telegram,desktop,False,3,252,view_only,,,,tg_promo
+38dbeece,2026-03-22 21:16:10,telegram,mobile,False,6,341,view_only,,,,tg_review
+84ec3e2b,2026-03-22 21:18:52,instagram,mobile,True,2,110,view_only,,,,ig_post
+9ad3c72c,2026-03-22 21:58:37,yandex,mobile,True,3,219,view_only,,,,
+55bd2dfa,2026-03-22 22:08:57,instagram,mobile,True,2,42,view_only,,,,ig_reels_tea
+31a489c0,2026-03-22 22:18:02,instagram,mobile,True,3,53,view_only,,,,
+6f154bec,2026-03-22 22:23:27,instagram,desktop,False,5,169,view_only,,,,
+1fb9bb64,2026-03-22 22:28:51,instagram,mobile,True,2,68,view_only,,,,ig_reels_tea
+5d03c00b,2026-03-22 22:51:46,instagram,mobile,True,1,39,view_only,,,,ig_stories
+5edf2271,2026-03-22 23:06:23,telegram,mobile,False,5,240,add_to_cart,accessories,Чайник гунфу 200мл,,tg_promo
+5ecb42ca,2026-03-23 09:28:48,direct,desktop,False,4,308,view_only,,,,
+de7ee312,2026-03-23 10:05:47,telegram,mobile,False,3,205,view_only,,,,
+be10aca7,2026-03-23 10:08:51,yandex,mobile,True,5,209,view_only,,,,
+7a3a95ea,2026-03-23 10:12:41,google,desktop,True,1,125,view_only,,,,
+71e0b808,2026-03-23 10:22:27,direct,mobile,False,4,151,view_only,,,,
+ab5c9d32,2026-03-23 10:28:42,instagram,mobile,True,1,82,view_only,,,,ig_post
+6bd066c9,2026-03-23 10:45:20,vk,mobile,False,4,222,view_only,,,,
+810a5bd1,2026-03-23 10:49:18,instagram,mobile,True,1,33,view_only,,,,
+471f6e5c,2026-03-23 10:49:19,vk,tablet,False,2,114,add_to_cart,gift_sets,Набор Кофейный старт V60+зерно,,
+ef9ced41,2026-03-23 10:52:10,instagram,desktop,True,1,80,view_only,,,,ig_reels_tea
+07a2b51c,2026-03-23 11:26:10,telegram,desktop,True,4,185,purchase,drip_packs,Дрип моносорт Эфиопия 5шт,3550.0,tg_promo
+3e57562e,2026-03-23 11:38:22,telegram,mobile,False,8,302,view_only,,,,tg_review
+299d7b35,2026-03-23 11:45:22,telegram,mobile,True,4,158,view_only,,,,tg_promo
+e06c0614,2026-03-23 11:47:10,instagram,mobile,True,1,72,view_only,,,,
+c4f52f9d,2026-03-23 11:48:43,telegram,mobile,False,3,232,add_to_cart,tea,Шу Пуэр прессованный 100г,,tg_review
+7c462807,2026-03-23 12:06:40,instagram,mobile,True,2,37,view_only,,,,ig_stories
+60959909,2026-03-23 12:17:05,instagram,mobile,True,2,91,view_only,,,,ig_stories
+fb1244bf,2026-03-23 12:47:02,instagram,mobile,True,3,66,view_only,,,,ig_stories
+5e12251d,2026-03-23 12:58:06,instagram,mobile,True,2,89,view_only,,,,
+62446a93,2026-03-23 16:17:29,instagram,mobile,True,2,76,view_only,,,,ig_post
+76297189,2026-03-23 17:10:51,youtube,desktop,True,7,225,view_only,,,,yt_review
+1b3decc3,2026-03-23 18:08:54,telegram,mobile,False,5,193,add_to_cart,tea,Те Гуань Инь 100г подарочный,,tg_daily
+5add1740,2026-03-23 18:31:37,telegram,mobile,True,2,210,view_only,,,,tg_promo
+07450c91,2026-03-23 18:34:31,instagram,desktop,True,4,107,view_only,,,,ig_post
+4d7d486f,2026-03-23 19:03:50,instagram,mobile,True,2,101,view_only,,,,ig_post
+3768804b,2026-03-23 19:09:18,direct,desktop,False,3,154,purchase,coffee_beans,Бразилия Сантос 250г,1600.0,
+6f5c4b32,2026-03-23 19:23:35,google,mobile,True,1,79,view_only,,,,
+185ba22f,2026-03-23 19:23:46,yandex,tablet,True,6,151,view_only,,,,
+b6cddcc1,2026-03-23 19:24:53,telegram,mobile,False,2,138,view_only,,,,tg_promo
+502ceeba,2026-03-23 19:26:42,instagram,mobile,True,1,73,view_only,,,,
+45960a0e,2026-03-23 19:35:50,instagram,mobile,True,5,213,view_only,,,,ig_reels_tea
+9ec0ded0,2026-03-23 19:43:54,telegram,mobile,False,9,417,view_only,,,,tg_daily
+e6c4a24e,2026-03-23 20:14:04,instagram,mobile,False,3,115,view_only,,,,ig_reels_tea
+3f3f914e,2026-03-23 22:39:17,telegram,tablet,False,3,283,view_only,,,,tg_promo
+18b0e1cf,2026-03-23 23:47:52,instagram,mobile,True,5,111,view_only,,,,
+2d64792d,2026-03-24 07:01:24,youtube,desktop,True,6,303,view_only,,,,
+cd723cb9,2026-03-24 07:45:34,yandex,mobile,False,4,200,add_to_cart,tea,Лун Цзин 50г,,
+7e36b7f0,2026-03-24 08:19:25,telegram,mobile,False,6,180,view_only,,,,tg_review
+20c1fa84,2026-03-24 09:29:42,vk,mobile,False,1,132,view_only,,,,vk_community
+021818c6,2026-03-24 10:10:35,telegram,mobile,True,2,160,view_only,,,,
+9d765bc9,2026-03-24 10:16:13,google,mobile,True,1,107,view_only,,,,
+338018cf,2026-03-24 10:57:34,telegram,mobile,False,1,145,view_only,,,,
+dfbe031e,2026-03-24 10:58:56,instagram,desktop,True,3,60,view_only,,,,ig_stories
+09cf1de5,2026-03-24 11:14:53,instagram,mobile,True,2,56,view_only,,,,ig_reels_coffee
+795b6296,2026-03-24 11:44:03,yandex,mobile,True,2,96,view_only,,,,
+63b8d213,2026-03-24 12:16:29,youtube,mobile,False,6,519,view_only,,,,yt_brewing_guide
+75ae07a0,2026-03-24 12:20:17,telegram,mobile,True,6,292,view_only,,,,
+14c532d3,2026-03-24 12:39:02,yandex,mobile,True,5,193,view_only,,,,
+09eff7fc,2026-03-24 12:58:56,telegram,mobile,True,1,115,view_only,,,,tg_review
+ede233d3,2026-03-24 18:10:07,direct,desktop,False,5,177,view_only,,,,
+c48b7988,2026-03-24 18:15:35,instagram,mobile,True,4,134,view_only,,,,ig_stories
+37b81cd6,2026-03-24 18:27:02,instagram,mobile,True,3,143,view_only,,,,
+2b9c6260,2026-03-24 18:49:44,instagram,mobile,False,4,104,view_only,,,,
+5906e9a2,2026-03-24 18:52:47,direct,mobile,False,4,194,view_only,,,,
+959fd0e3,2026-03-24 19:00:17,instagram,mobile,True,3,62,view_only,,,,ig_reels_coffee
+73927800,2026-03-24 19:09:41,telegram,mobile,False,6,189,add_to_cart,tea,Сенча Фукамуси 100г,,tg_review
+1385e461,2026-03-24 19:43:58,instagram,mobile,True,3,133,view_only,,,,ig_reels_coffee
+954e005f,2026-03-24 20:24:43,vk,mobile,False,4,348,view_only,,,,vk_promo
+36f14d9a,2026-03-24 20:55:46,telegram,mobile,False,4,199,add_to_cart,coffee_beans,Бразилия Сантос 250г,,tg_daily
+d1378dd2,2026-03-24 21:13:27,telegram,mobile,False,3,171,view_only,,,,tg_daily
+cfa4466b,2026-03-24 22:34:11,instagram,mobile,True,3,79,view_only,,,,ig_reels_coffee
+0291f33a,2026-03-24 22:51:07,instagram,desktop,True,3,111,view_only,,,,
+4d580165,2026-03-24 23:36:44,google,mobile,True,3,108,view_only,,,,
+ea96c47a,2026-03-24 23:48:40,direct,tablet,True,6,308,view_only,,,,
+3ec05a57,2026-03-24 23:52:18,telegram,mobile,False,3,170,view_only,,,,tg_review
+51bb7664,2026-03-25 07:23:38,telegram,mobile,True,4,422,view_only,,,,tg_promo
+f7854bea,2026-03-25 08:36:02,instagram,desktop,True,1,76,view_only,,,,ig_post
+7188e603,2026-03-25 10:25:34,telegram,desktop,False,2,144,view_only,,,,tg_review
+be5e33f3,2026-03-25 11:08:22,telegram,desktop,False,4,324,view_only,,,,tg_review
+6f1817b0,2026-03-25 11:50:06,yandex,mobile,False,1,115,view_only,,,,
+9b829cdc,2026-03-25 14:08:11,yandex,desktop,True,1,68,view_only,,,,
+05ee02c3,2026-03-25 14:39:26,telegram,desktop,False,4,270,add_to_cart,tea,Те Гуань Инь 100г подарочный,,tg_promo
+52cd9cec,2026-03-25 16:30:15,direct,desktop,False,4,354,purchase,coffee_beans,Колумбия Супремо 1кг,5450.0,
+8961e18f,2026-03-25 18:22:28,vk,desktop,True,7,278,view_only,,,,vk_promo
+14c873aa,2026-03-25 19:03:07,vk,mobile,False,5,207,view_only,,,,vk_post
+b2e745c6,2026-03-25 19:06:15,instagram,desktop,True,1,51,view_only,,,,ig_stories
+d8f684f7,2026-03-25 19:35:56,telegram,mobile,False,6,267,view_only,,,,tg_promo
+c8552378,2026-03-25 20:39:39,vk,mobile,False,2,133,view_only,,,,vk_community
+34292d4c,2026-03-25 20:55:13,youtube,mobile,False,4,329,add_to_cart,accessories,Воронка Hario V60 керамика,,yt_brewing_guide
+42f51026,2026-03-25 21:01:29,telegram,tablet,False,3,230,view_only,,,,tg_promo
+c4d8c9a2,2026-03-25 21:05:30,google,desktop,True,4,230,view_only,,,,
+aad7dd25,2026-03-25 21:26:53,telegram,mobile,False,6,307,purchase,drip_packs,Дрип-набор Ассорти 10шт,4700.0,
+876797de,2026-03-25 21:34:46,telegram,mobile,False,2,70,view_only,,,,tg_review
+605b50f1,2026-03-25 22:15:38,telegram,mobile,True,5,143,view_only,,,,tg_review
+a7b2f3c0,2026-03-25 22:23:08,direct,desktop,False,6,308,view_only,,,,
+3d7b789c,2026-03-25 22:35:45,google,tablet,False,3,164,view_only,,,,
+b978d43f,2026-03-25 23:16:00,direct,mobile,False,7,263,purchase,gift_sets,Подарочный набор Премиум чай+чайник,4650.0,
+ac27e578,2026-03-25 23:30:02,instagram,mobile,True,1,77,view_only,,,,ig_reels_tea
+af85e7ef,2026-03-26 08:10:48,vk,mobile,False,4,157,view_only,,,,vk_community
+4982f5f5,2026-03-26 09:22:16,telegram,mobile,False,5,228,view_only,,,,tg_promo
+20a9e88a,2026-03-26 09:40:03,telegram,desktop,False,5,391,view_only,,,,tg_promo
+3ac63d40,2026-03-26 10:26:57,instagram,mobile,True,2,93,view_only,,,,ig_post
+ae0bbab1,2026-03-26 10:34:26,yandex,mobile,True,3,76,view_only,,,,
+35fbd6b2,2026-03-26 10:35:26,youtube,desktop,False,5,340,view_only,,,,yt_review
+4e04f096,2026-03-26 11:06:37,telegram,desktop,False,6,420,purchase,coffee_beans,Колумбия Супремо 1кг,1700.0,tg_review
+7a078712,2026-03-26 11:07:21,telegram,mobile,False,3,198,view_only,,,,tg_review
+4866a917,2026-03-26 11:11:27,telegram,mobile,False,3,98,view_only,,,,tg_daily
+da154b8b,2026-03-26 17:44:57,instagram,mobile,True,4,158,view_only,,,,ig_post
+5d91b2ff,2026-03-26 18:17:53,yandex,desktop,False,6,336,purchase,coffee_beans,Бразилия Сантос 250г,1950.0,
+8495881f,2026-03-26 18:48:14,youtube,tablet,True,4,247,view_only,,,,yt_review
+2c810da7,2026-03-26 19:02:24,instagram,mobile,True,4,160,view_only,,,,
+7bd6ae30,2026-03-26 19:18:00,telegram,mobile,True,4,210,purchase,accessories,Гайвань керамика 150мл,3350.0,tg_review
+5245406b,2026-03-26 19:20:51,telegram,mobile,False,7,331,view_only,,,,
+40d18b9c,2026-03-26 19:47:01,vk,mobile,True,7,347,add_to_cart,accessories,Кемекс 6 чашек,,vk_post
+abf7e343,2026-03-26 19:50:22,yandex,desktop,True,1,84,view_only,,,,
+23174872,2026-03-26 20:48:18,direct,mobile,False,7,222,view_only,,,,
+3d898078,2026-03-26 20:55:51,telegram,mobile,False,5,183,view_only,,,,tg_review
+5c20e671,2026-03-26 21:00:04,telegram,desktop,False,4,257,view_only,,,,tg_review
+025d6729,2026-03-26 21:02:32,vk,mobile,False,4,173,purchase,coffee_beans,Колумбия Супремо 1кг,2850.0,vk_promo
+4e8040b0,2026-03-26 21:05:33,direct,desktop,False,2,210,view_only,,,,
+7fac4d4d,2026-03-26 21:46:40,google,desktop,True,1,80,view_only,,,,
+e5d33400,2026-03-26 21:50:31,google,mobile,True,3,122,view_only,,,,
+04d405e5,2026-03-26 21:51:44,direct,desktop,False,5,260,add_to_cart,gift_sets,Дегустационный сет 6 сортов кофе,,
+dca6eeb9,2026-03-27 09:34:25,google,desktop,False,3,191,purchase,coffee_beans,Колумбия Супремо 250г,2100.0,
+a233db7a,2026-03-27 09:48:20,vk,mobile,False,3,133,view_only,,,,
+65fb7d2c,2026-03-27 10:32:46,telegram,mobile,False,4,230,view_only,,,,tg_review
+d4a205aa,2026-03-27 12:20:40,direct,desktop,False,6,111,add_to_cart,coffee_beans,Колумбия Супремо 250г,,
+15c032fb,2026-03-27 12:27:00,direct,mobile,False,5,393,purchase,accessories,Чайник гунфу 200мл,3300.0,
+30edf425,2026-03-27 15:29:09,telegram,mobile,False,5,254,view_only,,,,
+2760f13d,2026-03-27 16:12:59,telegram,mobile,False,3,140,view_only,,,,tg_promo
+fb949149,2026-03-27 17:31:28,telegram,mobile,False,8,253,view_only,,,,tg_promo
+d3832302,2026-03-27 17:49:39,yandex,desktop,True,2,135,add_to_cart,tea,Шу Пуэр прессованный 100г,,
+fa5f18c6,2026-03-27 17:54:11,telegram,mobile,False,4,195,view_only,,,,tg_daily
+fc0fd8d1,2026-03-27 19:04:58,telegram,mobile,False,4,200,view_only,,,,
+f27bb422,2026-03-27 19:05:17,telegram,mobile,False,3,209,view_only,,,,tg_daily
+a8c87bc1,2026-03-27 19:15:45,yandex,mobile,False,5,154,view_only,,,,
+983872a4,2026-03-27 19:26:27,yandex,desktop,True,1,79,view_only,,,,
+1ab42c9a,2026-03-27 19:37:07,instagram,mobile,True,3,55,view_only,,,,ig_stories
+1dfc5290,2026-03-27 19:39:37,youtube,desktop,True,7,528,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,
+3e12c736,2026-03-27 20:26:28,vk,mobile,False,2,139,view_only,,,,vk_community
+501f965d,2026-03-27 20:56:13,youtube,mobile,False,6,397,view_only,,,,yt_brewing_guide
+743abfb4,2026-03-27 21:37:59,instagram,mobile,False,1,80,view_only,,,,
+08ec3c46,2026-03-27 23:03:20,telegram,mobile,False,3,189,add_to_cart,tea,Шу Пуэр прессованный 100г,,tg_promo
+bb754063,2026-03-27 23:19:17,instagram,mobile,True,1,84,view_only,,,,ig_post
+e8dbbddc,2026-03-27 23:50:26,direct,mobile,False,6,417,purchase,drip_packs,Дрип-набор Африка 5шт,3700.0,
+e0383571,2026-03-28 08:34:46,telegram,mobile,False,2,136,view_only,,,,tg_daily
+3c00e608,2026-03-28 08:47:21,instagram,mobile,True,2,27,view_only,,,,ig_post
+45ce3fa7,2026-03-28 10:22:14,instagram,mobile,True,4,172,view_only,,,,ig_reels_tea
+6ffede91,2026-03-28 10:31:04,instagram,mobile,True,1,68,view_only,,,,ig_reels_coffee
+d864b3c0,2026-03-28 10:37:00,instagram,mobile,True,1,58,view_only,,,,ig_reels_tea
+c34b081d,2026-03-28 11:10:39,instagram,mobile,True,6,52,view_only,,,,ig_stories
+63f44b76,2026-03-28 11:34:57,instagram,mobile,False,1,63,view_only,,,,ig_stories
+7d07eba0,2026-03-28 11:47:05,telegram,mobile,False,2,260,view_only,,,,tg_review
+cf84eb3d,2026-03-28 12:43:31,telegram,mobile,False,3,180,view_only,,,,tg_review
+e7dd4c81,2026-03-28 13:04:56,instagram,mobile,True,2,71,view_only,,,,ig_reels_tea
+91ffd0e2,2026-03-28 13:10:13,instagram,desktop,True,1,68,view_only,,,,ig_post
+0d71acf8,2026-03-28 13:58:44,instagram,mobile,True,2,72,view_only,,,,ig_post
+2419a307,2026-03-28 17:07:44,instagram,tablet,True,1,43,view_only,,,,ig_reels_coffee
+d25c7dc8,2026-03-28 18:01:14,vk,mobile,True,3,111,view_only,,,,vk_promo
+3817d0c6,2026-03-28 18:05:22,yandex,desktop,True,4,111,view_only,,,,
+d2970774,2026-03-28 18:39:11,instagram,mobile,True,3,77,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,ig_stories
+8a3e3c25,2026-03-28 18:40:49,telegram,mobile,True,6,411,view_only,,,,tg_daily
+1d415788,2026-03-28 18:48:07,instagram,mobile,True,2,76,view_only,,,,ig_stories
+0b5f6f6e,2026-03-28 19:08:39,instagram,mobile,False,1,69,view_only,,,,ig_stories
+a4c34e0b,2026-03-28 19:27:53,instagram,mobile,True,1,48,view_only,,,,ig_stories
+b0ac832d,2026-03-28 19:41:11,vk,desktop,False,4,222,view_only,,,,vk_community
+3bf1dae4,2026-03-28 19:51:33,instagram,mobile,True,1,86,view_only,,,,ig_post
+ee7f1545,2026-03-28 20:05:01,telegram,mobile,False,7,228,purchase,tea,Шу Пуэр прессованный 100г,3050.0,tg_review
+dd896cab,2026-03-28 20:27:46,instagram,mobile,True,5,115,view_only,,,,ig_reels_tea
+10211a03,2026-03-28 20:50:26,instagram,mobile,True,2,90,view_only,,,,ig_post
+80c69857,2026-03-28 21:02:55,instagram,mobile,True,2,76,view_only,,,,ig_reels_coffee
+c23d884c,2026-03-28 21:03:37,yandex,desktop,True,4,150,view_only,,,,
+6040cb0a,2026-03-28 21:19:45,instagram,mobile,True,3,145,view_only,,,,
+8e0e42e6,2026-03-28 21:46:05,direct,mobile,False,7,438,purchase,tea,Ассам TGFOP 100г,2700.0,
+cbdadd1b,2026-03-28 21:46:42,youtube,tablet,False,7,557,view_only,,,,yt_review
+e692ac72,2026-03-28 22:00:21,instagram,mobile,False,2,75,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,ig_reels_coffee
+877f3aa6,2026-03-28 22:10:22,direct,mobile,False,5,206,view_only,,,,
+993fe3a9,2026-03-28 22:20:48,instagram,mobile,True,4,149,view_only,,,,
+c5092580,2026-03-28 22:26:04,instagram,mobile,True,2,58,view_only,,,,ig_reels_coffee
+3bcca4e7,2026-03-28 22:31:40,google,desktop,True,2,201,view_only,,,,
+707ae50e,2026-03-28 22:42:49,instagram,mobile,True,5,134,view_only,,,,ig_reels_coffee
+1c1eec9e,2026-03-28 22:52:53,telegram,mobile,False,2,242,add_to_cart,coffee_beans,Колумбия Супремо 250г,,tg_promo
+a7cf1c71,2026-03-28 22:56:34,instagram,mobile,True,4,107,view_only,,,,
+53969d13,2026-03-29 09:53:39,instagram,mobile,True,3,84,view_only,,,,ig_reels_coffee
+c9bb845d,2026-03-29 10:00:23,instagram,mobile,True,4,40,view_only,,,,ig_reels_coffee
+96fde80a,2026-03-29 10:15:03,direct,desktop,False,4,302,view_only,,,,
+e8da30ec,2026-03-29 11:03:48,instagram,tablet,True,4,120,view_only,,,,
+6637c0ce,2026-03-29 11:49:10,direct,desktop,False,4,245,purchase,gift_sets,Дегустационный сет 6 сортов чая,2550.0,
+5420fe64,2026-03-29 12:22:43,youtube,desktop,True,5,361,view_only,,,,yt_unboxing
+8c211aff,2026-03-29 12:26:37,telegram,mobile,False,6,397,view_only,,,,tg_review
+352ec6ee,2026-03-29 12:50:50,instagram,mobile,True,3,77,view_only,,,,ig_reels_coffee
+5b027cbb,2026-03-29 14:07:48,instagram,mobile,True,3,135,view_only,,,,ig_reels_coffee
+54b88d90,2026-03-29 16:38:42,instagram,mobile,True,2,77,view_only,,,,ig_reels_tea
+192652b6,2026-03-29 17:09:55,telegram,desktop,False,4,197,view_only,,,,tg_promo
+d49e6ea2,2026-03-29 17:17:28,yandex,desktop,True,6,227,purchase,tea,Те Гуань Инь 100г подарочный,2500.0,
+b709cc80,2026-03-29 17:21:03,telegram,tablet,True,4,352,view_only,,,,tg_promo
+8b2d1e09,2026-03-29 18:16:03,vk,mobile,False,4,177,view_only,,,,
+863af856,2026-03-29 18:19:56,instagram,mobile,True,2,72,view_only,,,,
+9360da14,2026-03-29 19:19:16,instagram,mobile,True,3,128,view_only,,,,ig_reels_tea
+c957d3e4,2026-03-29 19:20:54,instagram,mobile,True,2,83,view_only,,,,ig_reels_coffee
+83dfe9c3,2026-03-29 19:28:16,google,mobile,True,2,100,view_only,,,,
+af619470,2026-03-29 19:32:54,instagram,mobile,True,3,95,view_only,,,,ig_stories
+f012402b,2026-03-29 20:03:12,instagram,mobile,True,3,94,view_only,,,,ig_reels_tea
+04b7abda,2026-03-29 20:19:15,telegram,mobile,False,2,204,view_only,,,,tg_review
+e9e6b27c,2026-03-29 20:49:07,instagram,mobile,True,2,64,view_only,,,,ig_stories
+b4c1037d,2026-03-29 20:59:57,instagram,mobile,True,1,99,view_only,,,,ig_post
+5b1a222c,2026-03-29 21:35:17,instagram,desktop,True,5,162,view_only,,,,ig_reels_tea
+fcada2f3,2026-03-29 21:45:44,instagram,desktop,True,2,134,view_only,,,,ig_reels_coffee
+a8e5753e,2026-03-29 23:20:49,telegram,desktop,False,4,178,view_only,,,,tg_daily
+6a823de8,2026-03-29 23:23:43,vk,mobile,True,2,141,view_only,,,,vk_community
+ecf3ef2e,2026-03-29 23:24:19,yandex,mobile,True,4,205,add_to_cart,tea,Да Хун Пао 50г,,
+3f9da838,2026-03-29 23:34:32,instagram,mobile,True,1,58,view_only,,,,ig_reels_coffee
+7c1fe14e,2026-03-30 10:00:24,telegram,mobile,False,6,210,view_only,,,,
+64075667,2026-03-30 10:12:14,youtube,desktop,False,9,587,view_only,,,,yt_unboxing
+aa95e497,2026-03-30 10:19:29,telegram,mobile,False,3,233,view_only,,,,tg_daily
+82781421,2026-03-30 10:43:08,telegram,tablet,True,3,256,view_only,,,,
+d25a1550,2026-03-30 10:49:16,instagram,mobile,True,3,116,view_only,,,,
+206b37a3,2026-03-30 11:16:35,instagram,desktop,True,4,21,view_only,,,,ig_post
+a72c050a,2026-03-30 11:56:27,instagram,mobile,True,5,97,view_only,,,,
+333e0d49,2026-03-30 12:22:10,instagram,mobile,True,4,147,view_only,,,,ig_stories
+8eb6ad22,2026-03-30 12:32:15,vk,mobile,True,3,231,purchase,tea,Сенча Фукамуси 100г,2600.0,vk_post
+b7c57170,2026-03-30 17:09:17,direct,mobile,False,4,270,view_only,,,,
+a73ead31,2026-03-30 18:05:40,telegram,mobile,False,4,363,purchase,coffee_beans,Руанда Мусаса 250г,2400.0,tg_review
+8e9760a9,2026-03-30 18:19:38,google,desktop,False,3,214,add_to_cart,drip_packs,Дрип-набор Знакомство 3шт,,
+b077f938,2026-03-30 18:40:08,telegram,mobile,False,3,198,view_only,,,,
+6bada90f,2026-03-30 19:16:48,telegram,mobile,False,3,194,view_only,,,,tg_promo
+ae6a0c00,2026-03-30 20:36:10,instagram,mobile,True,2,101,view_only,,,,
+de0685e7,2026-03-30 20:54:44,vk,desktop,False,2,111,add_to_cart,coffee_beans,Кения AA 250г,,
+723192b0,2026-03-30 20:58:07,instagram,mobile,True,4,117,view_only,,,,
+21d4e188,2026-03-30 20:59:53,instagram,mobile,True,1,82,view_only,,,,ig_reels_tea
+946511d4,2026-03-30 21:00:43,google,mobile,False,3,142,view_only,,,,
+4469f207,2026-03-30 21:02:07,instagram,desktop,True,3,88,view_only,,,,ig_reels_tea
+2f8a3036,2026-03-30 21:02:32,youtube,desktop,True,6,390,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,yt_review
+24fe4431,2026-03-30 21:17:02,instagram,mobile,True,3,18,view_only,,,,ig_post
+7924cddb,2026-03-30 21:23:35,vk,mobile,False,6,306,view_only,,,,
+2158aedb,2026-03-30 21:35:23,instagram,mobile,True,2,73,add_to_cart,drip_packs,Дрип моносорт Эфиопия 5шт,,
+d1f98992,2026-03-30 21:40:01,instagram,mobile,True,5,111,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,ig_reels_coffee
+283933a9,2026-03-30 21:49:39,yandex,desktop,True,2,118,view_only,,,,
+b20e3c4d,2026-03-30 22:00:52,yandex,desktop,True,3,120,purchase,coffee_beans,Колумбия Супремо 1кг,2750.0,
+b9d8f705,2026-03-30 22:56:06,direct,mobile,False,6,133,view_only,,,,
+c8c84087,2026-03-30 23:11:27,direct,desktop,False,5,92,add_to_cart,accessories,Френч-пресс 600мл,,
+d12e234d,2026-03-30 23:24:49,telegram,mobile,False,3,177,view_only,,,,tg_daily
+6dd07e53,2026-03-31 09:09:54,instagram,mobile,False,2,63,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,ig_reels_coffee
+15b89dd8,2026-03-31 09:21:46,youtube,tablet,True,6,421,view_only,,,,yt_unboxing
+69106303,2026-03-31 10:53:07,youtube,mobile,False,4,240,add_to_cart,accessories,Гайвань керамика 150мл,,yt_review
+e7116191,2026-03-31 11:07:12,direct,mobile,False,2,282,view_only,,,,
+1255c6c6,2026-03-31 11:11:51,telegram,mobile,False,4,204,view_only,,,,tg_promo
+a1cca7b5,2026-03-31 11:14:40,google,desktop,True,3,120,purchase,tea,Габа Улун 50г,2150.0,
+3bb6c6c4,2026-03-31 11:53:29,telegram,desktop,False,5,251,purchase,accessories,Весы Timemore Black Mirror,4950.0,tg_review
+98757286,2026-03-31 12:27:27,instagram,desktop,True,3,108,view_only,,,,ig_reels_coffee
+07be63b4,2026-03-31 12:52:20,instagram,mobile,False,3,89,view_only,,,,ig_reels_tea
+89db7e9f,2026-03-31 13:30:11,direct,mobile,False,5,265,view_only,,,,
+f81cca9d,2026-03-31 14:07:35,telegram,mobile,False,3,94,view_only,,,,
+db0f9562,2026-03-31 17:15:12,yandex,mobile,True,2,142,view_only,,,,
+91cf7ab6,2026-03-31 19:30:35,vk,mobile,False,3,161,view_only,,,,vk_promo
+7a409207,2026-03-31 19:31:22,instagram,mobile,True,3,120,purchase,drip_packs,Дрип моносорт Кения 5шт,1900.0,ig_post
+578417dc,2026-03-31 20:23:06,instagram,mobile,True,1,65,view_only,,,,ig_post
+2614a5da,2026-03-31 20:31:13,direct,desktop,False,4,288,add_to_cart,gift_sets,Дегустационный сет 6 сортов чая,,
+cf6352b5,2026-03-31 20:44:47,vk,mobile,False,2,158,view_only,,,,vk_promo
+350ef702,2026-03-31 21:06:04,google,mobile,True,5,260,view_only,,,,
+9640bb4e,2026-03-31 21:32:15,instagram,mobile,False,4,141,view_only,,,,
+1c6fb098,2026-03-31 21:59:05,telegram,desktop,False,5,241,view_only,,,,
+831815c1,2026-03-31 22:06:25,instagram,mobile,True,1,66,view_only,,,,
+ae2e0348,2026-03-31 22:09:08,yandex,desktop,False,1,93,view_only,,,,
+2ac908fd,2026-03-31 22:55:28,yandex,desktop,True,4,276,view_only,,,,
+f451c306,2026-03-31 23:08:37,telegram,mobile,False,4,138,view_only,,,,tg_promo
+9cf1e29e,2026-03-31 23:14:29,telegram,desktop,False,5,225,view_only,,,,tg_review
+7546492c,2026-03-31 23:42:57,telegram,mobile,False,4,264,view_only,,,,tg_promo
+21dfc23f,2026-04-01 09:25:36,yandex,mobile,True,3,86,view_only,,,,
+350994d8,2026-04-01 09:29:32,youtube,desktop,False,6,561,purchase,accessories,Ручная кофемолка 1Zpresso,2850.0,yt_review
+a6c89204,2026-04-01 10:04:42,google,tablet,True,1,53,view_only,,,,
+acb1ef97,2026-04-01 11:14:30,instagram,mobile,True,2,66,view_only,,,,ig_stories
+9ef71120,2026-04-01 11:23:58,vk,mobile,False,2,151,add_to_cart,accessories,Френч-пресс 600мл,,vk_post
+476b8fdc,2026-04-01 12:27:43,yandex,desktop,False,1,101,view_only,,,,
+89241035,2026-04-01 12:51:48,telegram,mobile,False,4,158,view_only,,,,tg_promo
+89f5bd2a,2026-04-01 18:03:29,direct,mobile,False,5,102,view_only,,,,
+9285c409,2026-04-01 19:02:37,google,mobile,True,4,173,view_only,,,,
+dc139ccb,2026-04-01 19:20:26,direct,mobile,False,5,318,view_only,,,,
+0e4b19ff,2026-04-01 19:58:44,instagram,mobile,True,2,50,view_only,,,,ig_post
+c44e719a,2026-04-01 20:04:23,telegram,mobile,False,4,346,add_to_cart,drip_packs,Дрип-набор Латинская Америка 5шт,,
+60969823,2026-04-01 20:41:21,youtube,desktop,True,8,496,view_only,,,,yt_brewing_guide
+20dd80a2,2026-04-01 20:43:21,direct,desktop,False,5,171,purchase,coffee_beans,Бразилия Сантос 250г,3300.0,
+3b22777b,2026-04-01 21:23:35,vk,mobile,True,4,198,view_only,,,,vk_community
+4eaf2ea8,2026-04-01 21:27:10,instagram,mobile,True,2,67,add_to_cart,coffee_beans,Эфиопия Иргачеффе 1кг,,ig_post
+a2192fa0,2026-04-01 21:45:01,telegram,desktop,False,3,120,purchase,coffee_beans,Колумбия Супремо 1кг,3250.0,
+1164852a,2026-04-01 22:13:55,yandex,mobile,True,3,57,view_only,,,,
+e5e40d05,2026-04-01 22:47:04,telegram,desktop,False,3,210,view_only,,,,
+ced5a443,2026-04-01 23:52:25,telegram,mobile,False,3,203,view_only,,,,tg_review
+3dd9d735,2026-04-01 23:59:50,telegram,mobile,False,3,221,view_only,,,,tg_promo
+2ed6f415,2026-04-02 07:17:26,google,mobile,True,3,137,view_only,,,,
+aef9e47d,2026-04-02 09:49:20,yandex,mobile,False,3,268,view_only,,,,
+257cbfe5,2026-04-02 10:06:40,vk,desktop,True,4,104,view_only,,,,vk_post
+27a01ae6,2026-04-02 10:35:40,direct,mobile,False,4,282,view_only,,,,
+24234e4c,2026-04-02 12:00:40,google,desktop,False,3,129,view_only,,,,
+2fc5a9fe,2026-04-02 12:02:13,telegram,mobile,True,6,354,view_only,,,,tg_review
+5df326dc,2026-04-02 12:30:05,telegram,mobile,True,3,298,view_only,,,,
+9d5d6287,2026-04-02 16:39:08,direct,mobile,False,3,123,view_only,,,,
+2ecac757,2026-04-02 19:02:49,yandex,mobile,True,2,176,view_only,,,,
+189b16ca,2026-04-02 19:36:34,youtube,desktop,True,5,220,view_only,,,,yt_unboxing
+84596c90,2026-04-02 20:21:11,direct,desktop,False,5,204,view_only,,,,
+7f019410,2026-04-02 20:42:31,yandex,mobile,False,3,149,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,
+fd55ac27,2026-04-02 20:59:15,instagram,mobile,True,3,102,view_only,,,,ig_reels_tea
+3e2055e0,2026-04-02 21:25:47,youtube,desktop,False,5,261,add_to_cart,accessories,Ручная кофемолка 1Zpresso,,
+d35959ee,2026-04-02 21:27:30,vk,tablet,False,3,235,view_only,,,,vk_community
+b03b5325,2026-04-02 22:15:10,instagram,mobile,True,3,104,add_to_cart,coffee_beans,Колумбия Супремо 1кг,,ig_stories
+d47a6d61,2026-04-02 23:27:33,vk,mobile,False,4,266,view_only,,,,vk_post
+7b63d8e8,2026-04-02 23:46:41,telegram,desktop,False,5,125,purchase,coffee_beans,Руанда Мусаса 250г,2850.0,tg_daily
+eaaff9cf,2026-04-03 09:02:15,google,mobile,True,4,209,view_only,,,,
+b0250389,2026-04-03 10:50:48,instagram,desktop,True,1,50,view_only,,,,
+895ba8fe,2026-04-03 11:22:51,youtube,desktop,False,4,244,purchase,gift_sets,Набор Чайная церемония гайвань+чай,1100.0,yt_review
+4d4382bc,2026-04-03 11:31:43,direct,mobile,False,7,315,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+0b270ff9,2026-04-03 11:55:17,youtube,tablet,True,6,438,view_only,,,,
+606b364d,2026-04-03 13:52:18,vk,mobile,False,2,212,view_only,,,,vk_promo
+d1e57b6b,2026-04-03 17:06:26,direct,desktop,False,4,174,view_only,,,,
+7ecee013,2026-04-03 17:33:41,telegram,desktop,False,2,140,view_only,,,,tg_review
+b4dcd014,2026-04-03 18:59:30,google,desktop,True,2,93,view_only,,,,
+5773867c,2026-04-03 19:08:18,yandex,mobile,True,2,111,view_only,,,,
+369ab366,2026-04-03 19:22:04,telegram,mobile,False,1,115,view_only,,,,tg_daily
+58ecaea9,2026-04-03 20:27:19,yandex,mobile,True,1,90,view_only,,,,
+17055ada,2026-04-03 21:30:29,telegram,desktop,False,5,282,view_only,,,,tg_promo
+e4901663,2026-04-03 21:58:45,direct,mobile,False,4,223,purchase,gift_sets,Набор Чайная церемония гайвань+чай,3600.0,
+36d5fdad,2026-04-03 22:00:11,vk,mobile,True,4,172,view_only,,,,
+0fcb4f64,2026-04-03 22:42:28,yandex,mobile,True,5,117,view_only,,,,
+75bcc752,2026-04-03 23:03:24,vk,mobile,True,3,191,view_only,,,,vk_post
+f83e58f6,2026-04-03 23:09:40,instagram,mobile,True,3,74,view_only,,,,ig_reels_coffee
+8caca323,2026-04-04 09:14:48,telegram,tablet,False,3,335,view_only,,,,
+78f303c1,2026-04-04 10:09:15,vk,mobile,True,2,89,view_only,,,,vk_promo
+3959f4ba,2026-04-04 10:52:32,youtube,desktop,False,4,240,view_only,,,,
+f310ab92,2026-04-04 11:07:59,vk,mobile,True,4,231,purchase,drip_packs,Дрип-набор Знакомство 3шт,4700.0,vk_community
+4973ace4,2026-04-04 11:08:46,telegram,mobile,False,5,260,view_only,,,,tg_daily
+3a5ab91c,2026-04-04 11:35:42,telegram,mobile,True,3,214,view_only,,,,tg_promo
+c70460f1,2026-04-04 13:24:20,instagram,mobile,True,3,113,view_only,,,,ig_reels_tea
+a3257ec6,2026-04-04 19:24:22,direct,desktop,False,5,303,view_only,,,,
+d2ea7557,2026-04-04 19:33:35,yandex,mobile,True,5,125,view_only,,,,
+8964d2f2,2026-04-04 19:51:32,yandex,mobile,True,3,62,view_only,,,,
+bd3b3c1a,2026-04-04 20:46:34,google,desktop,False,3,155,purchase,coffee_beans,Бразилия Сантос 250г,1550.0,
+66117472,2026-04-04 20:55:58,youtube,mobile,True,5,339,view_only,,,,
+feedd9e9,2026-04-04 20:58:25,vk,mobile,True,2,210,add_to_cart,tea,Те Гуань Инь 50г,,
+9d42985d,2026-04-04 21:50:17,direct,desktop,False,4,145,view_only,,,,
+156be580,2026-04-05 09:19:59,direct,mobile,False,3,292,view_only,,,,
+556d8791,2026-04-05 10:00:51,yandex,desktop,True,1,157,view_only,,,,
+509399b4,2026-04-05 12:05:31,vk,mobile,False,3,240,view_only,,,,vk_post
+130dba9d,2026-04-05 12:53:47,vk,mobile,True,3,273,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,
+5957f629,2026-04-05 15:28:00,instagram,mobile,True,3,71,view_only,,,,ig_reels_tea
+a1e0cbf3,2026-04-05 16:44:29,instagram,mobile,True,5,154,view_only,,,,ig_post
+75107248,2026-04-05 19:11:17,telegram,mobile,False,2,126,view_only,,,,tg_review
+db6c7bce,2026-04-05 20:15:25,youtube,desktop,True,4,242,add_to_cart,accessories,Весы Timemore Black Mirror,,yt_unboxing
+f378bf31,2026-04-05 21:24:16,direct,desktop,False,3,185,purchase,coffee_beans,Гватемала Антигуа 250г,2150.0,
+86709e81,2026-04-05 21:27:37,telegram,desktop,False,6,183,view_only,,,,
+02598e4a,2026-04-05 23:22:39,google,mobile,True,3,120,purchase,coffee_beans,Эфиопия Иргачеффе 1кг,3400.0,
+41198d7d,2026-04-06 08:41:26,vk,desktop,False,5,261,view_only,,,,
+26f2fd8c,2026-04-06 09:05:46,instagram,mobile,False,5,137,view_only,,,,ig_reels_coffee
+acc85395,2026-04-06 09:17:30,direct,desktop,False,5,314,purchase,tea,Те Гуань Инь 50г,2750.0,
+79d364db,2026-04-06 09:31:10,youtube,desktop,True,5,360,view_only,,,,yt_brewing_guide
+a4bfa1ed,2026-04-06 10:18:42,vk,desktop,False,5,368,view_only,,,,vk_promo
+f6e603ae,2026-04-06 10:22:33,instagram,mobile,True,6,103,view_only,,,,ig_post
+a6a3f25b,2026-04-06 11:10:48,google,mobile,False,2,155,view_only,,,,
+87752b88,2026-04-06 12:09:01,direct,mobile,False,4,279,view_only,,,,
+786a1df2,2026-04-06 12:10:00,vk,mobile,False,3,194,view_only,,,,
+ef540526,2026-04-06 12:10:24,youtube,mobile,True,5,365,view_only,,,,yt_brewing_guide
+cce23a71,2026-04-06 13:32:23,telegram,mobile,False,4,214,view_only,,,,tg_daily
+08162d54,2026-04-06 19:38:22,direct,mobile,False,4,216,purchase,gift_sets,Дегустационный сет 6 сортов кофе,3200.0,
+bdd347e6,2026-04-06 20:16:24,telegram,mobile,False,5,284,view_only,,,,tg_daily
+c76d22e4,2026-04-06 20:47:51,telegram,desktop,False,1,115,view_only,,,,tg_promo
+37a962c5,2026-04-06 21:21:00,yandex,mobile,False,4,246,purchase,coffee_beans,Бразилия Сантос 250г,3450.0,
+a9d2a003,2026-04-06 21:47:26,google,desktop,True,4,204,view_only,,,,
+3d4004f9,2026-04-06 23:20:15,yandex,desktop,True,4,159,view_only,,,,
+a75a37bd,2026-04-07 09:28:00,google,desktop,True,3,219,view_only,,,,
+bc0be6ed,2026-04-07 10:02:43,direct,desktop,False,4,295,add_to_cart,gift_sets,Подарочный набор Премиум чай+чайник,,
+1283e519,2026-04-07 10:05:32,yandex,mobile,True,3,102,view_only,,,,
+da0f199b,2026-04-07 11:23:06,instagram,mobile,True,1,63,view_only,,,,ig_reels_tea
+e88f73c0,2026-04-07 11:50:49,youtube,desktop,False,7,374,add_to_cart,accessories,Воронка Hario V60 керамика,,yt_review
+47684c67,2026-04-07 11:56:07,direct,mobile,False,3,227,view_only,,,,
+e9aee7de,2026-04-07 13:32:41,vk,mobile,False,4,186,add_to_cart,drip_packs,Дрип моносорт Кения 5шт,,
+461b441a,2026-04-07 17:11:27,yandex,mobile,True,3,132,view_only,,,,
+c4a3800e,2026-04-07 17:11:44,vk,mobile,True,4,320,view_only,,,,vk_community
+593d2037,2026-04-07 17:32:51,direct,mobile,False,4,215,view_only,,,,
+86fb1fc9,2026-04-07 18:30:08,yandex,desktop,False,4,159,view_only,,,,
+fcdcfc70,2026-04-07 19:15:46,google,desktop,True,2,191,view_only,,,,
+9462b77c,2026-04-07 19:38:00,instagram,tablet,True,2,127,view_only,,,,ig_reels_coffee
+0e370d43,2026-04-07 20:30:39,vk,mobile,False,2,78,add_to_cart,gift_sets,Набор Чайная церемония гайвань+чай,,vk_promo
+62b91a56,2026-04-07 21:06:50,telegram,desktop,False,3,61,view_only,,,,tg_review
+8745f462,2026-04-07 21:14:26,youtube,desktop,True,6,430,view_only,,,,yt_brewing_guide
+0b796e28,2026-04-07 22:34:18,telegram,mobile,False,5,261,view_only,,,,tg_review
+f2bc7387,2026-04-07 23:33:34,telegram,mobile,False,4,313,purchase,tea,Сенча Фукамуси 100г,2250.0,tg_review
+20769324,2026-04-08 08:22:50,instagram,mobile,True,3,77,view_only,,,,ig_post
+92779899,2026-04-08 09:38:33,yandex,mobile,False,1,96,view_only,,,,
+d91ec967,2026-04-08 10:30:49,youtube,desktop,True,4,467,view_only,,,,yt_brewing_guide
+ee910c6a,2026-04-08 11:12:46,google,mobile,False,2,156,view_only,,,,
+5702061b,2026-04-08 11:25:48,vk,mobile,True,3,98,view_only,,,,
+d7d6ef87,2026-04-08 11:29:09,direct,mobile,False,6,305,view_only,,,,
+a5b42c1b,2026-04-08 12:53:54,google,desktop,True,4,245,view_only,,,,
+1227a029,2026-04-08 19:03:59,yandex,mobile,False,3,181,purchase,coffee_beans,Колумбия Супремо 250г,2500.0,
+26e607eb,2026-04-08 19:39:08,telegram,mobile,False,6,92,view_only,,,,tg_promo
+8f3b14b6,2026-04-08 20:35:06,direct,mobile,False,3,137,purchase,tea,Те Гуань Инь 100г подарочный,4150.0,
+1a726ac9,2026-04-08 20:44:19,youtube,desktop,True,4,329,add_to_cart,drip_packs,Дрип-набор Знакомство 3шт,,yt_review
+6fb20982,2026-04-08 20:46:07,vk,mobile,False,5,120,purchase,tea,Те Гуань Инь 50г,3650.0,vk_post
+562036a0,2026-04-08 21:19:10,direct,tablet,False,4,228,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,
+288dcf4d,2026-04-08 21:43:14,telegram,mobile,False,5,161,add_to_cart,tea,Те Гуань Инь 50г,,tg_daily
+0add1e15,2026-04-08 22:59:38,vk,mobile,True,2,123,add_to_cart,drip_packs,Дрип-набор Ассорти 10шт,,vk_promo
+2d531142,2026-04-08 23:35:59,instagram,mobile,True,3,67,view_only,,,,ig_stories
+a11d6602,2026-04-09 08:55:11,yandex,mobile,True,3,174,view_only,,,,
+8b1c22b7,2026-04-09 10:35:09,direct,desktop,False,3,136,view_only,,,,
+a7c09ce0,2026-04-09 12:38:06,telegram,desktop,False,5,10,view_only,,,,tg_review
+18a4caf9,2026-04-09 12:44:25,direct,mobile,False,5,243,view_only,,,,
+8d23da99,2026-04-09 13:06:01,google,mobile,True,3,165,view_only,,,,
+426344e0,2026-04-09 15:47:39,vk,mobile,True,3,212,view_only,,,,vk_promo
+869f6d18,2026-04-09 17:20:01,vk,desktop,True,3,234,add_to_cart,coffee_beans,Колумбия Супремо 250г,,vk_post
+29b6e257,2026-04-09 19:01:50,telegram,mobile,False,4,273,view_only,,,,tg_promo
+20b670b1,2026-04-09 19:19:51,yandex,desktop,True,4,101,view_only,,,,
+ed575837,2026-04-09 19:46:32,youtube,desktop,True,6,352,purchase,gift_sets,Дегустационный сет 6 сортов кофе,4250.0,yt_unboxing
+39df509d,2026-04-09 19:52:47,direct,desktop,False,5,298,view_only,,,,
+586f4b8f,2026-04-09 20:04:20,telegram,mobile,True,4,205,add_to_cart,gift_sets,Подарочный набор Премиум кофе+аксессуар,,tg_daily
+5c341990,2026-04-09 20:19:00,youtube,desktop,True,5,248,add_to_cart,accessories,Френч-пресс 600мл,,
+20b4a6cc,2026-04-09 20:42:17,instagram,mobile,True,3,156,view_only,,,,ig_post
+0a299064,2026-04-09 20:48:00,yandex,desktop,False,1,24,view_only,,,,
+f36ba7f8,2026-04-09 20:59:44,vk,mobile,True,5,253,view_only,,,,vk_post
+f7810af7,2026-04-09 21:25:49,instagram,mobile,False,2,105,view_only,,,,ig_stories
+90419f61,2026-04-09 21:29:50,direct,mobile,False,6,349,view_only,,,,
+c095f545,2026-04-09 22:42:38,google,desktop,True,2,161,view_only,,,,
+cba3082b,2026-04-10 09:10:47,direct,mobile,False,5,312,view_only,,,,
+8b5811d6,2026-04-10 09:23:28,youtube,mobile,True,6,314,view_only,,,,
+a08cf143,2026-04-10 10:07:47,telegram,mobile,False,6,244,view_only,,,,tg_promo
+670579b5,2026-04-10 11:47:18,yandex,desktop,True,4,229,view_only,,,,
+be9c99af,2026-04-10 11:51:00,yandex,desktop,True,2,94,view_only,,,,
+66ebec7c,2026-04-10 12:13:43,vk,mobile,False,3,199,purchase,drip_packs,Дрип моносорт Эфиопия 5шт,3100.0,
+8cf28624,2026-04-10 12:34:55,vk,mobile,False,1,121,view_only,,,,vk_post
+c1f38d97,2026-04-10 12:39:21,instagram,mobile,False,1,53,view_only,,,,ig_reels_coffee
+058c89cb,2026-04-10 12:55:03,vk,mobile,True,4,118,view_only,,,,vk_promo
+70756658,2026-04-10 19:23:56,google,mobile,True,4,211,add_to_cart,drip_packs,Дрип-набор Африка 5шт,,
+5af8489b,2026-04-10 20:57:30,google,desktop,True,3,98,view_only,,,,
+5333f902,2026-04-10 20:57:54,youtube,mobile,True,5,207,view_only,,,,yt_brewing_guide
+35ba8250,2026-04-10 21:15:47,instagram,mobile,False,1,60,view_only,,,,ig_reels_coffee
+c7280352,2026-04-10 22:50:20,telegram,desktop,False,1,151,view_only,,,,tg_promo
+0ce73ca1,2026-04-10 22:50:44,direct,mobile,False,5,403,purchase,tea,Да Хун Пао 50г,3800.0,
+0dfe4ac3,2026-04-10 23:15:33,telegram,mobile,False,6,385,add_to_cart,coffee_beans,Кения AA 250г,,tg_daily
+f695389a,2026-04-11 10:16:19,direct,mobile,False,6,268,purchase,gift_sets,Набор Чайная церемония гайвань+чай,3400.0,
+ae5b5b24,2026-04-11 10:55:26,yandex,mobile,True,4,227,view_only,,,,
+65078283,2026-04-11 11:38:23,telegram,mobile,True,4,72,view_only,,,,tg_promo
+40247151,2026-04-11 11:39:56,telegram,mobile,False,5,273,add_to_cart,tea,Те Гуань Инь 100г подарочный,,tg_review
+bf58de89,2026-04-11 13:40:31,instagram,mobile,False,1,77,view_only,,,,ig_post
+23f9582c,2026-04-11 17:28:48,youtube,tablet,True,4,356,view_only,,,,yt_brewing_guide
+bc7035bf,2026-04-11 19:21:50,yandex,desktop,True,2,147,view_only,,,,
+71041ac8,2026-04-11 20:07:41,vk,mobile,False,3,54,view_only,,,,vk_community
+c108c7c7,2026-04-11 20:13:33,vk,mobile,False,2,154,view_only,,,,vk_community
+b8dc65a1,2026-04-11 20:57:54,google,mobile,False,4,198,view_only,,,,
+c3b08e1a,2026-04-11 21:21:38,direct,mobile,False,6,240,purchase,gift_sets,Дегустационный сет 6 сортов кофе,3900.0,
+57c867db,2026-04-12 10:02:55,vk,mobile,False,7,241,purchase,accessories,Гайвань керамика 150мл,2600.0,vk_promo
+686fecc7,2026-04-12 11:42:10,direct,mobile,False,2,164,view_only,,,,
+55d7619c,2026-04-12 11:53:44,youtube,mobile,False,4,270,purchase,accessories,Ручная кофемолка 1Zpresso,7650.0,
+2d752e46,2026-04-12 11:55:54,yandex,desktop,True,2,156,view_only,,,,
+c7c3242c,2026-04-12 12:55:33,telegram,mobile,False,5,230,view_only,,,,tg_promo
+ce89c36d,2026-04-12 13:14:09,google,mobile,True,2,57,view_only,,,,
+b0779b60,2026-04-12 17:02:31,yandex,tablet,True,3,249,view_only,,,,
+841ff870,2026-04-12 17:41:00,vk,mobile,True,6,256,add_to_cart,tea,Шу Пуэр прессованный 100г,,
+f8d7819a,2026-04-12 18:34:35,direct,desktop,False,5,357,purchase,coffee_beans,Бразилия Сантос 250г,2100.0,
+e73b3683,2026-04-12 21:08:56,instagram,mobile,True,2,113,view_only,,,,ig_post
+fe7b78ec,2026-04-12 21:43:28,telegram,desktop,False,3,200,add_to_cart,coffee_beans,Гватемала Антигуа 250г,,
+847c9460,2026-04-13 08:49:04,telegram,mobile,False,2,136,view_only,,,,
+58cb7d13,2026-04-13 09:20:22,vk,mobile,False,5,300,view_only,,,,vk_post
+d0fc3283,2026-04-13 09:52:51,youtube,desktop,True,4,224,view_only,,,,yt_brewing_guide
+d7345f58,2026-04-13 11:16:43,vk,desktop,False,4,211,view_only,,,,vk_community
+0fd3845a,2026-04-13 11:31:51,vk,mobile,True,5,266,view_only,,,,vk_promo
+54bf4e2c,2026-04-13 11:51:31,instagram,mobile,True,1,68,view_only,,,,ig_reels_tea
+2839ccee,2026-04-13 11:52:06,google,desktop,True,3,132,view_only,,,,
+f70b6d0a,2026-04-13 12:11:20,instagram,mobile,True,3,152,view_only,,,,ig_post
+6289af43,2026-04-13 14:39:26,direct,desktop,True,2,168,view_only,,,,
+d21b5db9,2026-04-13 21:06:58,yandex,desktop,False,1,21,view_only,,,,
+98dccc3f,2026-04-13 21:08:38,telegram,mobile,False,4,151,view_only,,,,tg_promo
+f5dfeebc,2026-04-13 21:12:30,youtube,mobile,True,8,198,view_only,,,,yt_unboxing
+b7d45368,2026-04-13 22:19:46,yandex,mobile,True,2,170,view_only,,,,
+307f16f5,2026-04-13 22:25:30,direct,mobile,False,3,309,view_only,,,,
+57197200,2026-04-13 23:01:00,google,desktop,False,1,82,view_only,,,,
+3693d1c7,2026-04-14 09:26:39,telegram,mobile,False,3,133,view_only,,,,tg_review
+0febb76d,2026-04-14 10:17:14,vk,mobile,False,4,155,add_to_cart,tea,Ассам TGFOP 100г,,vk_community
+5e5f43dc,2026-04-14 10:39:01,yandex,desktop,True,5,229,view_only,,,,
+25e90cb4,2026-04-14 11:07:40,telegram,desktop,False,5,225,view_only,,,,tg_review
+fc4c91d7,2026-04-14 12:02:01,vk,mobile,True,4,181,view_only,,,,
+0c194a3f,2026-04-14 13:14:11,instagram,mobile,True,1,31,view_only,,,,ig_reels_tea
+b961232b,2026-04-14 14:05:53,vk,desktop,True,6,263,view_only,,,,vk_post
+296c882c,2026-04-14 18:26:00,telegram,desktop,False,2,52,view_only,,,,tg_promo
+007789d7,2026-04-14 18:53:02,youtube,desktop,False,3,318,purchase,gift_sets,Дегустационный сет 6 сортов чая,9000.0,yt_review
+d77531d1,2026-04-14 19:22:24,yandex,desktop,True,3,129,view_only,,,,
+042e3822,2026-04-14 19:43:58,google,mobile,True,1,91,view_only,,,,
+1def088f,2026-04-14 20:16:10,youtube,desktop,False,9,372,view_only,,,,yt_unboxing
+3ac4be26,2026-04-14 20:17:01,direct,desktop,False,6,353,view_only,,,,
+44e9fd37,2026-04-14 20:51:20,yandex,mobile,True,3,172,view_only,,,,
+cfe2b957,2026-04-14 20:52:52,instagram,mobile,True,1,49,view_only,,,,
+d9daebc9,2026-04-14 22:10:40,google,desktop,True,1,94,view_only,,,,
+1c6c8390,2026-04-14 22:50:18,direct,mobile,False,7,280,purchase,coffee_beans,Колумбия Супремо 250г,1900.0,
+368d7334,2026-04-14 23:34:10,direct,desktop,False,5,224,add_to_cart,gift_sets,Набор Чайная церемония гайвань+чай,,
+5c9cbc3a,2026-04-15 08:08:44,telegram,mobile,False,3,198,purchase,drip_packs,Дрип-набор Знакомство 3шт,2650.0,tg_promo
+01f57c57,2026-04-15 09:11:20,vk,mobile,False,6,370,view_only,,,,vk_post
+03ac0e1c,2026-04-15 10:24:18,yandex,mobile,True,2,104,add_to_cart,tea,Ассам TGFOP 100г,,
+57a28ad2,2026-04-15 12:01:47,direct,desktop,False,5,410,view_only,,,,
+b90596cb,2026-04-15 12:04:48,instagram,mobile,True,3,169,view_only,,,,ig_reels_tea
+019b2e11,2026-04-15 12:27:46,direct,mobile,False,6,311,purchase,gift_sets,Дегустационный сет 6 сортов чая,3900.0,
+981457a7,2026-04-15 12:50:43,telegram,mobile,False,4,148,view_only,,,,tg_daily
+33896326,2026-04-15 16:00:35,vk,desktop,True,1,133,view_only,,,,vk_community
+db8b3499,2026-04-15 17:08:15,google,desktop,False,2,106,view_only,,,,
+5ce682e1,2026-04-15 19:14:24,direct,mobile,False,3,164,purchase,tea,Лун Цзин 50г,2400.0,
+88d8beb2,2026-04-15 19:18:53,instagram,mobile,True,4,69,view_only,,,,
+0bbc3497,2026-04-15 19:54:46,youtube,mobile,True,6,276,view_only,,,,yt_brewing_guide
+4bb4461b,2026-04-15 20:28:12,yandex,desktop,True,3,36,view_only,,,,
+d71f2b2d,2026-04-15 21:01:36,youtube,desktop,False,3,358,view_only,,,,yt_brewing_guide
+e3c70a36,2026-04-15 21:01:43,vk,mobile,False,3,227,purchase,drip_packs,Дрип-набор Ассорти 10шт,3050.0,
+9e8069a3,2026-04-15 23:19:27,google,mobile,True,1,117,view_only,,,,

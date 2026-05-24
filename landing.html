@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Зерно и Лист — Чай и кофе с душой</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="design-system/tokens.css">
+<style>
+/* ── Reset & Base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-white);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Utilities ── */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .container { padding: 0 var(--space-8); }
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 14px 32px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 600;
+  cursor: pointer;
+  border: 2px solid transparent;
+  text-decoration: none;
+  transition: all var(--transition-base);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--color-brand);
+  color: var(--color-white);
+  border-color: var(--color-brand);
+}
+.btn-primary:hover {
+  background: var(--color-brand-dark);
+  border-color: var(--color-brand-dark);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 16px rgba(239,49,36,0.35);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--color-white);
+  border-color: rgba(255,255,255,0.5);
+}
+.btn-outline:hover {
+  border-color: var(--color-white);
+  background: rgba(255,255,255,0.1);
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--color-brand);
+  border-color: var(--color-brand);
+}
+.btn-outline-dark:hover {
+  background: var(--color-brand);
+  color: var(--color-white);
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 14px;
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+/* ── Navigation ── */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  height: var(--nav-height);
+  background: rgba(11, 31, 53, 0.95);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+
+.nav-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.nav-logo-icon {
+  width: 36px;
+  height: 36px;
+  background: var(--color-brand);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+}
+
+.nav-logo-text {
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-white);
+  letter-spacing: -0.3px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+.nav-links a:hover { color: var(--color-white); }
+
+.nav-cta {
+  flex-shrink: 0;
+  padding: 9px 22px;
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+}
+
+/* ── Hero ── */
+.hero {
+  background: var(--color-dark);
+  padding: calc(var(--nav-height) + 80px) 0 100px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 80% 60% at 70% 40%, rgba(239,49,36,0.12) 0%, transparent 60%),
+              radial-gradient(ellipse 60% 80% at 0% 100%, rgba(15,25,55,0.8) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  align-items: center;
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.hero-tag {
+  background: rgba(239,49,36,0.15);
+  color: var(--color-brand);
+  margin-bottom: var(--space-6);
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-display);
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin-bottom: var(--space-6);
+}
+
+.hero-title span {
+  color: var(--color-brand);
+}
+
+.hero-subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: var(--space-10);
+  max-width: 480px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.hero-stats {
+  display: flex;
+  gap: var(--space-8);
+  margin-top: var(--space-12);
+  padding-top: var(--space-10);
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.hero-stat-value {
+  font-family: var(--font-heading);
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1;
+}
+
+.hero-stat-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-1);
+}
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-card-main {
+  background: rgba(255,255,255,0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: var(--radius-2xl);
+  padding: var(--space-8);
+  width: 100%;
+  max-width: 400px;
+}
+
+.hero-card-label {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-6);
+}
+
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.product-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-lg);
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.07);
+  transition: background var(--transition-base);
+}
+.product-item:hover {
+  background: rgba(255,255,255,0.09);
+}
+
+.product-item-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.product-item-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.product-item-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.product-item-origin {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+.product-item-price {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-brand);
+  flex-shrink: 0;
+}
+
+/* ── Categories ── */
+.categories {
+  background: var(--color-bg);
+  padding: var(--section-pad) 0;
+}
+
+.section-header {
+  margin-bottom: var(--space-12);
+}
+
+.section-tag {
+  background: rgba(239,49,36,0.1);
+  color: var(--color-brand);
+  margin-bottom: var(--space-4);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 800;
+  color: var(--color-text);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+  margin-bottom: var(--space-4);
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  color: var(--color-text-secondary);
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: var(--space-6);
+}
+
+.cat-card {
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  box-shadow: var(--shadow-card);
+  border: 1px solid rgba(11,31,53,0.06);
+  transition: all var(--transition-base);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.cat-card:hover {
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-3px);
+  border-color: rgba(239,49,36,0.15);
+}
+
+.cat-card-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  margin-bottom: var(--space-6);
+}
+
+.cat-card-title {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-2);
+}
+
+.cat-card-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  margin-bottom: var(--space-6);
+}
+
+.cat-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cat-card-count {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--color-text-tertiary);
+  letter-spacing: 0.4px;
+}
+
+.cat-arrow {
+  width: 32px;
+  height: 32px;
+  background: var(--color-bg);
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: var(--color-brand);
+  transition: all var(--transition-base);
+}
+.cat-card:hover .cat-arrow {
+  background: var(--color-brand);
+  color: var(--color-white);
+}
+
+/* ── Features / Dark Section ── */
+.features {
+  background: var(--color-dark);
+  padding: var(--section-pad) 0;
+}
+
+.features .section-title {
+  color: var(--color-white);
+}
+
+.features .section-subtitle {
+  color: var(--color-text-muted);
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 1024px) {
+  .features-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.feature-card {
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: all var(--transition-base);
+}
+
+.feature-card:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(239,49,36,0.3);
+}
+
+.feature-icon {
+  width: 52px;
+  height: 52px;
+  background: rgba(239,49,36,0.15);
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: var(--space-6);
+}
+
+.feature-title {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: var(--space-3);
+}
+
+.feature-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* ── Stats ── */
+.stats {
+  background: var(--color-white);
+  padding: var(--section-pad) 0;
+  border-bottom: 1px solid rgba(11,31,53,0.08);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.stat-item {
+  text-align: center;
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(11,31,53,0.07);
+}
+
+.stat-number {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 800;
+  color: var(--color-dark);
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.stat-number span {
+  color: var(--color-brand);
+}
+
+.stat-label {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-2);
+  font-weight: 500;
+}
+
+/* ── How It Works ── */
+.process {
+  background: var(--color-bg);
+  padding: var(--section-pad) 0;
+}
+
+.process-steps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  position: relative;
+}
+
+@media (min-width: 768px) {
+  .process-steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.step {
+  position: relative;
+  padding: var(--space-8);
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(11,31,53,0.07);
+  box-shadow: var(--shadow-card);
+}
+
+.step-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--color-brand);
+  color: var(--color-white);
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 800;
+  margin-bottom: var(--space-6);
+}
+
+.step-title {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: var(--space-3);
+}
+
+.step-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+/* ── Testimonials ── */
+.testimonials {
+  background: var(--color-dark);
+  padding: var(--section-pad) 0;
+}
+
+.testimonials .section-title { color: var(--color-white); }
+.testimonials .section-subtitle { color: var(--color-text-muted); }
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .reviews-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.review-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius-xl);
+  padding: var(--space-8);
+  transition: all var(--transition-base);
+}
+.review-card:hover {
+  background: rgba(255,255,255,0.07);
+}
+
+.review-stars {
+  font-size: 1rem;
+  margin-bottom: var(--space-4);
+}
+
+.review-text {
+  font-size: var(--text-base);
+  color: rgba(255,255,255,0.85);
+  line-height: 1.65;
+  margin-bottom: var(--space-6);
+}
+
+.review-author {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.review-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-full);
+  background: var(--color-brand);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--text-sm);
+  color: var(--color-white);
+  flex-shrink: 0;
+}
+
+.review-name {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-white);
+}
+
+.review-meta {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+  margin-top: 2px;
+}
+
+/* ── CTA Banner ── */
+.cta-banner {
+  background: var(--color-brand);
+  padding: var(--space-18) 0;
+}
+
+.cta-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: var(--space-8);
+}
+
+@media (min-width: 768px) {
+  .cta-inner {
+    flex-direction: row;
+    text-align: left;
+    justify-content: space-between;
+  }
+}
+
+.cta-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 800;
+  color: var(--color-white);
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+.cta-sub {
+  font-size: var(--text-lg);
+  color: rgba(255,255,255,0.8);
+  margin-top: var(--space-3);
+}
+
+.btn-white {
+  background: var(--color-white);
+  color: var(--color-brand);
+  border-color: var(--color-white);
+  flex-shrink: 0;
+}
+.btn-white:hover {
+  background: rgba(255,255,255,0.9);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* ── Footer ── */
+.footer {
+  background: var(--color-navy);
+  padding: var(--space-18) 0 var(--space-8);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-12);
+  margin-bottom: var(--space-12);
+}
+
+@media (min-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: var(--space-8);
+  }
+}
+
+.footer-brand-name {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--color-white);
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.footer-brand-desc {
+  font-size: var(--text-sm);
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  max-width: 240px;
+}
+
+.footer-col-title {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.footer-links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.footer-links a {
+  font-size: var(--text-sm);
+  color: rgba(255,255,255,0.6);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+.footer-links a:hover { color: var(--color-white); }
+
+.footer-bottom {
+  padding-top: var(--space-8);
+  border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.footer-legal {
+  font-size: var(--text-xs);
+  color: var(--color-text-secondary);
+}
+
+.footer-social {
+  display: flex;
+  gap: var(--space-3);
+}
+
+.social-btn {
+  width: 36px;
+  height: 36px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  text-decoration: none;
+  transition: all var(--transition-base);
+}
+.social-btn:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.2);
+}
+</style>
+</head>
+<body>
+
+<!-- ── Navigation ── -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <div class="nav-logo-icon">🌿</div>
+      <span class="nav-logo-text">Зерно и Лист</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#categories">Каталог</a></li>
+      <li><a href="#features">О нас</a></li>
+      <li><a href="#process">Как заказать</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+    </ul>
+    <a href="#cta" class="btn btn-primary nav-cta">Заказать</a>
+  </div>
+</nav>
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <span class="tag hero-tag">Прямые поставки</span>
+        <h1 class="hero-title">
+          Чай и кофе,<br>которые <span>стоит</span><br>попробовать
+        </h1>
+        <p class="hero-subtitle">
+          Отборные сорта с плантаций Грузии, Индии и Эфиопии. Свежая обжарка, быстрая доставка по всей России.
+        </p>
+        <div class="hero-actions">
+          <a href="#categories" class="btn btn-primary">Выбрать сорт</a>
+          <a href="#features" class="btn btn-outline">Узнать больше</a>
+        </div>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-value">1 400<span style="color:var(--color-brand)">+</span></div>
+            <div class="hero-stat-label">довольных клиентов</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">48<span style="color:var(--color-brand)">%</span></div>
+            <div class="hero-stat-label">конверсия в повторную покупку</div>
+          </div>
+          <div>
+            <div class="hero-stat-value">30</div>
+            <div class="hero-stat-label">сортов в наличии</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card-main">
+          <div class="hero-card-label">Хиты продаж</div>
+          <div class="product-list">
+            <div class="product-item">
+              <div class="product-item-icon" style="background:rgba(95,165,13,0.15)">🍵</div>
+              <div class="product-item-info">
+                <div class="product-item-name">Зелёный Улун</div>
+                <div class="product-item-origin">Тайвань · Высокогорный</div>
+              </div>
+              <div class="product-item-price">890 ₽</div>
+            </div>
+            <div class="product-item">
+              <div class="product-item-icon" style="background:rgba(139,79,41,0.15)">☕</div>
+              <div class="product-item-info">
+                <div class="product-item-name">Ethiopia Yirgacheffe</div>
+                <div class="product-item-origin">Эфиопия · Светлая обжарка</div>
+              </div>
+              <div class="product-item-price">1 290 ₽</div>
+            </div>
+            <div class="product-item">
+              <div class="product-item-icon" style="background:rgba(239,49,36,0.12)">🌹</div>
+              <div class="product-item-info">
+                <div class="product-item-name">Красный Дарджилинг</div>
+                <div class="product-item-origin">Индия · Первый флаш</div>
+              </div>
+              <div class="product-item-price">1 150 ₽</div>
+            </div>
+            <div class="product-item">
+              <div class="product-item-icon" style="background:rgba(15,25,55,0.15)">🖤</div>
+              <div class="product-item-info">
+                <div class="product-item-name">Guatemala Huehuetenango</div>
+                <div class="product-item-origin">Гватемала · Средняя обжарка</div>
+              </div>
+              <div class="product-item-price">1 490 ₽</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Categories ── -->
+<section class="categories" id="categories">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag section-tag">Каталог</span>
+      <h2 class="section-title">Найдите свой идеальный напиток</h2>
+      <p class="section-subtitle">Каждый сорт прошёл строгий отбор — мы работаем только с проверенными производителями.</p>
+    </div>
+    <div class="cards-grid">
+      <a href="#" class="cat-card">
+        <div class="cat-card-icon" style="background:rgba(95,165,13,0.1)">🍃</div>
+        <div class="cat-card-title">Зелёный чай</div>
+        <div class="cat-card-desc">Деликатные вкусы с нотами жасмина, орехов и свежей зелени. Для тех, кто ценит тонкость.</div>
+        <div class="cat-card-footer">
+          <span class="cat-card-count">12 сортов</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-card-icon" style="background:rgba(200,100,50,0.1)">🍂</div>
+        <div class="cat-card-title">Чёрный чай</div>
+        <div class="cat-card-desc">Насыщенные ассамы и дарджилинги. Классика, проверенная временем и тысячами чашек.</div>
+        <div class="cat-card-footer">
+          <span class="cat-card-count">9 сортов</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-card-icon" style="background:rgba(139,79,41,0.1)">☕</div>
+        <div class="cat-card-title">Спешелти кофе</div>
+        <div class="cat-card-desc">Зёрна с рейтингом 85+. Светлая и средняя обжарка, вкус без горечи и дыма.</div>
+        <div class="cat-card-footer">
+          <span class="cat-card-count">8 сортов</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+      <a href="#" class="cat-card">
+        <div class="cat-card-icon" style="background:rgba(239,49,36,0.08)">🎁</div>
+        <div class="cat-card-title">Подарочные наборы</div>
+        <div class="cat-card-desc">Готовые комплекты для близких. Красивая упаковка и персональная открытка в подарок.</div>
+        <div class="cat-card-footer">
+          <span class="cat-card-count">5 наборов</span>
+          <span class="cat-arrow">→</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Features / Dark ── -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag section-tag">Почему мы</span>
+      <h2 class="section-title">Прямо с плантации — к вам на стол</h2>
+      <p class="section-subtitle">Никаких посредников. Мы сами ездим на фермы и выбираем каждую партию.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">✈️</div>
+        <div class="feature-title">Прямые поставки</div>
+        <div class="feature-desc">Работаем с фермами в Грузии, Индии, Шри-Ланке и Эфиопии. Никаких оптовых складов и залежалых партий.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔥</div>
+        <div class="feature-title">Свежая обжарка</div>
+        <div class="feature-desc">Обжариваем небольшими партиями. Кофе уходит к вам в течение 3–5 дней после обжарки — в пике вкуса.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🧪</div>
+        <div class="feature-title">Контроль качества</div>
+        <div class="feature-desc">Каждая партия проходит каппинг. Если вкус не устраивает — партия не попадает в продажу.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <div class="feature-title">Быстрая доставка</div>
+        <div class="feature-desc">Доставляем по всей России за 2–7 дней. Бесплатно при заказе от 2 000 ₽.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">♻️</div>
+        <div class="feature-title">Эко-упаковка</div>
+        <div class="feature-desc">Биоразлагаемые крафт-пакеты с клапаном дегазации. Вкус сохранится до 18 месяцев.</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <div class="feature-title">Помощь в выборе</div>
+        <div class="feature-desc">Не знаете, что взять? Наш сомелье поможет подобрать сорт под ваш вкус и способ заваривания.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Stats ── -->
+<section class="stats" id="stats">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">1 400<span>+</span></div>
+        <div class="stat-label">клиентов за 2 месяца</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">48<span>%</span></div>
+        <div class="stat-label">возвращаются снова</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">4.8<span>★</span></div>
+        <div class="stat-label">средняя оценка</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">30<span>+</span></div>
+        <div class="stat-label">сортов в каталоге</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── How It Works ── -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag section-tag">Как заказать</span>
+      <h2 class="section-title">Четыре шага до идеальной чашки</h2>
+      <p class="section-subtitle">Всё просто — выбираете, оплачиваете, получаете, наслаждаетесь.</p>
+    </div>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-title">Выберите сорт</div>
+        <div class="step-desc">Просматривайте каталог с описанием вкуса, происхождения и рекомендациями по заварке.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-title">Оформите заказ</div>
+        <div class="step-desc">Удобная оплата картой, через СБП или при получении. Заказ от 500 ₽.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-title">Мы упакуем</div>
+        <div class="step-desc">Укладываем с любовью в фирменную эко-упаковку. Для подарков — добавляем открытку.</div>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-title">Получайте и пейте</div>
+        <div class="step-desc">Доставка 2–7 дней. Свежесть гарантирована. Если что-то не так — вернём деньги.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Testimonials ── -->
+<section class="testimonials" id="reviews">
+  <div class="container">
+    <div class="section-header">
+      <span class="tag section-tag">Отзывы</span>
+      <h2 class="section-title">Что говорят покупатели</h2>
+      <p class="section-subtitle">Реальные отзывы от реальных людей — мы не редактируем и не выбираем только хорошие.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Заказываю уже третий раз. Улун просто невероятный — никогда не думала, что чай может быть таким. Быстрая доставка, красивая упаковка.»</p>
+        <div class="review-author">
+          <div class="review-avatar">АС</div>
+          <div>
+            <div class="review-name">Анна С.</div>
+            <div class="review-meta">Москва · Постоянный покупатель</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Брал Yirgacheffe в подарок другу-кофеману. Он в восторге. Вкус совсем не похож на то, что продают в обычных магазинах.»</p>
+        <div class="review-author">
+          <div class="review-avatar">ДК</div>
+          <div>
+            <div class="review-name">Дмитрий К.</div>
+            <div class="review-meta">Санкт-Петербург · Новый покупатель</div>
+          </div>
+        </div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">«Отличный ассортимент. Немного долго шла посылка в регион, но качество перевешивает. Дарджилинг — просто песня.»</p>
+        <div class="review-author">
+          <div class="review-avatar">ОМ</div>
+          <div>
+            <div class="review-name">Ольга М.</div>
+            <div class="review-meta">Новосибирск · 2 заказа</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA Banner ── -->
+<section class="cta-banner" id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <div>
+        <h2 class="cta-title">Готовы попробовать?</h2>
+        <p class="cta-sub">Первый заказ — скидка 10% по промокоду ПЕРВЫЙ</p>
+      </div>
+      <a href="#categories" class="btn btn-white">Выбрать сорт →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand-name">🌿 Зерно и Лист</div>
+        <p class="footer-brand-desc">Отборный чай и кофе с лучших плантаций мира. Прямые поставки, свежая обжарка, быстрая доставка.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Каталог</div>
+        <ul class="footer-links">
+          <li><a href="#">Зелёный чай</a></li>
+          <li><a href="#">Чёрный чай</a></li>
+          <li><a href="#">Улун</a></li>
+          <li><a href="#">Кофе</a></li>
+          <li><a href="#">Наборы</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Компания</div>
+        <ul class="footer-links">
+          <li><a href="#">О нас</a></li>
+          <li><a href="#">Фермы и происхождение</a></li>
+          <li><a href="#">Блог</a></li>
+          <li><a href="#">Контакты</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Покупателям</div>
+        <ul class="footer-links">
+          <li><a href="#">Доставка и оплата</a></li>
+          <li><a href="#">Возврат</a></li>
+          <li><a href="#">Программа лояльности</a></li>
+          <li><a href="#">Оптовые заказы</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2026 Зерно и Лист. Все права защищены.</p>
+      <div class="footer-social">
+        <a href="#" class="social-btn">VK</a>
+        <a href="#" class="social-btn">TG</a>
+        <a href="#" class="social-btn">WA</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

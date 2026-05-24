@@ -1,0 +1,47 @@
+{
+  "source": {
+    "url": "https://alfabank.ru/",
+    "extractedAt": "2026-05-24T10:34:31.798Z",
+    "extractor": "dembrandt"
+  },
+  "colors": {
+    "primary": "rgb(255, 255, 255)",
+    "secondary": "rgba(15, 25, 55, 0.1)",
+    "palette": [
+      "rgb(255, 255, 255)",
+      "rgba(15, 25, 55, 0.1)"
+    ],
+    "cssVariables": {}
+  },
+  "typography": {
+    "headingFont": "system-ui",
+    "bodyFont": "system-ui"
+  },
+  "spacing": {
+    "scale": [
+      "1px",
+      "2px",
+      "3px",
+      "4px",
+      "6px",
+      "8px",
+      "12px",
+      "16px",
+      "23px",
+      "24px",
+      "28px",
+      "32px",
+      "40px",
+      "48px",
+      "72px",
+      "104px",
+      "128px"
+    ]
+  },
+  "radius": {
+    "scale": []
+  },
+  "shadows": {
+    "scale": []
+  }
+}

@@ -1,0 +1,1296 @@
+{
+  "url": "https://alfabank.ru/",
+  "extractedAt": "2026-05-24T10:34:31.798Z",
+  "siteName": "АО Альфа-Банк",
+  "logo": null,
+  "favicons": [
+    {
+      "type": "icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_32x32_common_28-08-2019.ico",
+      "sizes": null
+    },
+    {
+      "type": "icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_16x16_desktop_08-08-2019.png",
+      "sizes": "16x16"
+    },
+    {
+      "type": "icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_32x32_desktop_08-08-2019.png",
+      "sizes": "32x32"
+    },
+    {
+      "type": "icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_192x192_common_09-08-2019.png",
+      "sizes": "192x192"
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_180x180_common_09-08-2019.png",
+      "sizes": "180x180"
+    },
+    {
+      "type": "mask-icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_128x128_common_13-08-2019.svg",
+      "sizes": null
+    },
+    {
+      "type": "apple-touch-icon",
+      "url": "https://alfabank.st/media/favicon_alfa-logo_180x180_common_09-08-2019.png",
+      "sizes": "180x180"
+    },
+    {
+      "type": "og:image",
+      "url": "https://alfabank.st/site-upload/f8/f2/4914/logo-ogp.png",
+      "sizes": null
+    },
+    {
+      "type": "favicon.ico",
+      "url": "https://alfabank.ru/favicon.ico",
+      "sizes": null
+    }
+  ],
+  "colors": {
+    "semantic": {
+      "primary": "rgb(255, 255, 255)",
+      "secondary": "rgba(15, 25, 55, 0.1)"
+    },
+    "palette": [
+      {
+        "color": "rgb(255, 255, 255)",
+        "normalized": "#ffffff",
+        "count": 2024,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(100% 0 158.2)",
+        "oklch": "oklch(100% 0 89.88)"
+      },
+      {
+        "color": "rgba(4, 4, 21, 0.47)",
+        "normalized": "#040415",
+        "count": 205,
+        "confidence": "high",
+        "sources": [],
+        "lch": "lch(1.51% 8.35 290.17)",
+        "oklch": "oklch(12.17% 0.041 278.51)"
+      }
+    ],
+    "cssVariables": {},
+    "_raw": [
+      {
+        "color": "rgb(0, 0, 0)",
+        "normalized": "#000000",
+        "count": 2174
+      },
+      {
+        "color": "rgb(255, 255, 255)",
+        "normalized": "#ffffff",
+        "count": 2024
+      },
+      {
+        "color": "rgba(3, 3, 6, 0.88)",
+        "normalized": "#030306",
+        "count": 5173
+      },
+      {
+        "color": "rgba(238, 238, 251, 0.55)",
+        "normalized": "#eeeefb",
+        "count": 494
+      },
+      {
+        "color": "rgba(4, 4, 19, 0.55)",
+        "normalized": "#040413",
+        "count": 66
+      },
+      {
+        "color": "rgba(4, 4, 21, 0.47)",
+        "normalized": "#040415",
+        "count": 205
+      }
+    ]
+  },
+  "typography": {
+    "styles": [
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "48px (3.00rem)",
+        "weight": 700,
+        "lineHeight": "1.08",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "40px (2.50rem)",
+        "weight": 700,
+        "lineHeight": "1.20",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "40px (2.50rem)",
+        "weight": 600,
+        "lineHeight": "1.20",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "30px (1.88rem)",
+        "weight": 700,
+        "lineHeight": "1.20",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "22px (1.38rem)",
+        "weight": 700,
+        "lineHeight": "1.18",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "22px (1.38rem)",
+        "weight": 600,
+        "lineHeight": "1.18",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "Times",
+        "fallbacks": null,
+        "size": "20px (1.25rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "18px (1.13rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "18px (1.13rem)",
+        "weight": 700,
+        "lineHeight": "1.22",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "18px (1.13rem)",
+        "weight": 500,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.25",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.25",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "-apple-system",
+        "fallbacks": "system-ui, Segoe UI, Roboto, Helvetica, Ubuntu, Cantarell, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "-apple-system",
+        "fallbacks": "system-ui, Segoe UI, Roboto, Helvetica, Ubuntu, Cantarell, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "-apple-system",
+        "fallbacks": "system-ui, Segoe UI, Roboto, Helvetica, Ubuntu, Cantarell, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 500,
+        "lineHeight": "1.25",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 600,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null,
+        "fontFeatures": "\"tnum\""
+      },
+      {
+        "context": "heading-1",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 700,
+        "lineHeight": "1.25",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "16px (1.00rem)",
+        "weight": 400,
+        "lineHeight": "1.50",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 500,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 500,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 500,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "-apple-system",
+        "fallbacks": "system-ui, Segoe UI, Roboto, Helvetica, Ubuntu, Cantarell, Arial, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.29",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "14px (0.88rem)",
+        "weight": 400,
+        "lineHeight": "1.43",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "13.3333px (0.83rem)",
+        "weight": 400,
+        "lineHeight": null,
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "button",
+        "family": "Arial",
+        "fallbacks": null,
+        "size": "13.3333px (0.83rem)",
+        "weight": 400,
+        "lineHeight": "0.00",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "13px (0.81rem)",
+        "weight": 400,
+        "lineHeight": "1.23",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "12px (0.75rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "12px (0.75rem)",
+        "weight": 500,
+        "lineHeight": "1.33",
+        "spacing": "1.25px",
+        "transform": "uppercase"
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "12px (0.75rem)",
+        "weight": 700,
+        "lineHeight": "1.33",
+        "spacing": "1.25px",
+        "transform": "uppercase"
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "12px (0.75rem)",
+        "weight": 600,
+        "lineHeight": "1.33",
+        "spacing": "1.25px",
+        "transform": "uppercase"
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "12px (0.75rem)",
+        "weight": 400,
+        "lineHeight": "1.33",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "caption",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "11px (0.69rem)",
+        "weight": 400,
+        "lineHeight": "1.45",
+        "spacing": null,
+        "transform": null
+      },
+      {
+        "context": "link",
+        "family": "system-ui",
+        "fallbacks": "-apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Helvetica Neue, Helvetica",
+        "size": "11px (0.69rem)",
+        "weight": 400,
+        "lineHeight": "1.45",
+        "spacing": null,
+        "transform": null
+      }
+    ],
+    "sources": {
+      "googleFonts": [],
+      "adobeFonts": false,
+      "variableFonts": false
+    }
+  },
+  "spacing": {
+    "scaleType": "8px",
+    "commonValues": [
+      {
+        "px": "1px",
+        "rem": "0.06rem",
+        "count": 60,
+        "numericValue": 1
+      },
+      {
+        "px": "2px",
+        "rem": "0.13rem",
+        "count": 25,
+        "numericValue": 2
+      },
+      {
+        "px": "3px",
+        "rem": "0.19rem",
+        "count": 6,
+        "numericValue": 3
+      },
+      {
+        "px": "4px",
+        "rem": "0.25rem",
+        "count": 177,
+        "numericValue": 4
+      },
+      {
+        "px": "6px",
+        "rem": "0.38rem",
+        "count": 1,
+        "numericValue": 6
+      },
+      {
+        "px": "8px",
+        "rem": "0.50rem",
+        "count": 419,
+        "numericValue": 8
+      },
+      {
+        "px": "12px",
+        "rem": "0.75rem",
+        "count": 212,
+        "numericValue": 12
+      },
+      {
+        "px": "16px",
+        "rem": "1.00rem",
+        "count": 38,
+        "numericValue": 16
+      },
+      {
+        "px": "23px",
+        "rem": "1.44rem",
+        "count": 2,
+        "numericValue": 23
+      },
+      {
+        "px": "24px",
+        "rem": "1.50rem",
+        "count": 89,
+        "numericValue": 24
+      },
+      {
+        "px": "28px",
+        "rem": "1.75rem",
+        "count": 5,
+        "numericValue": 28
+      },
+      {
+        "px": "32px",
+        "rem": "2.00rem",
+        "count": 159,
+        "numericValue": 32
+      },
+      {
+        "px": "40px",
+        "rem": "2.50rem",
+        "count": 16,
+        "numericValue": 40
+      },
+      {
+        "px": "48px",
+        "rem": "3.00rem",
+        "count": 3,
+        "numericValue": 48
+      },
+      {
+        "px": "72px",
+        "rem": "4.50rem",
+        "count": 14,
+        "numericValue": 72
+      },
+      {
+        "px": "104px",
+        "rem": "6.50rem",
+        "count": 1,
+        "numericValue": 104
+      },
+      {
+        "px": "128px",
+        "rem": "8.00rem",
+        "count": 4,
+        "numericValue": 128
+      }
+    ]
+  },
+  "borderRadius": {
+    "values": [
+      {
+        "value": "0px 24px 24px 0px",
+        "count": 7,
+        "elements": [
+          "th",
+          "td"
+        ],
+        "confidence": "medium",
+        "numericValue": 0
+      },
+      {
+        "value": "4px 4px 0px 0px",
+        "count": 9,
+        "elements": [
+          "input",
+          "div"
+        ],
+        "confidence": "medium",
+        "numericValue": 4
+      },
+      {
+        "value": "6px",
+        "count": 15,
+        "elements": [
+          "button"
+        ],
+        "confidence": "high",
+        "numericValue": 6
+      },
+      {
+        "value": "8px",
+        "count": 17,
+        "elements": [
+          "div",
+          "button"
+        ],
+        "confidence": "high",
+        "numericValue": 8
+      },
+      {
+        "value": "12px",
+        "count": 2,
+        "elements": [
+          "закрыть",
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 12
+      },
+      {
+        "value": "16px",
+        "count": 4,
+        "elements": [
+          "span",
+          "div"
+        ],
+        "confidence": "medium",
+        "numericValue": 16
+      },
+      {
+        "value": "24px",
+        "count": 15,
+        "elements": [
+          "div",
+          "td",
+          "button"
+        ],
+        "confidence": "high",
+        "numericValue": 24
+      },
+      {
+        "value": "24px 0px 0px 24px",
+        "count": 7,
+        "elements": [
+          "th",
+          "td"
+        ],
+        "confidence": "medium",
+        "numericValue": 24
+      },
+      {
+        "value": "32px",
+        "count": 87,
+        "elements": [
+          "button",
+          "div"
+        ],
+        "confidence": "high",
+        "numericValue": 32
+      },
+      {
+        "value": "64px 64px 0px 0px",
+        "count": 2,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 64
+      },
+      {
+        "value": "64px",
+        "count": 2,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low",
+        "numericValue": 64
+      },
+      {
+        "value": "99px",
+        "count": 28,
+        "elements": [
+          "div",
+          "badge"
+        ],
+        "confidence": "high",
+        "numericValue": 99
+      },
+      {
+        "value": "50%",
+        "count": 6,
+        "elements": [
+          "slider",
+          "div"
+        ],
+        "confidence": "medium",
+        "numericValue": 50
+      }
+    ]
+  },
+  "borders": {
+    "combinations": [
+      {
+        "width": "0px 0px 1px",
+        "style": "none none solid",
+        "color": "rgba(255, 255, 255, 0.565)",
+        "count": 8,
+        "elements": [
+          "a"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(33, 33, 36)",
+        "count": 5,
+        "elements": [
+          "button"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "0px 0px 1px",
+        "style": "none none solid",
+        "color": "rgb(0, 0, 0)",
+        "count": 5,
+        "elements": [
+          "div"
+        ],
+        "confidence": "medium"
+      },
+      {
+        "width": "0px 0px 0px 1px",
+        "style": "none none none solid",
+        "color": "rgb(0, 0, 0)",
+        "count": 3,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "0px 0px 1px",
+        "style": "none none solid",
+        "color": "rgba(3, 3, 6, 0.88)",
+        "count": 2,
+        "elements": [
+          "a"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(213, 214, 220)",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "0px 0px 1px",
+        "style": "none none dashed",
+        "color": "rgba(3, 3, 6, 0.88)",
+        "count": 1,
+        "elements": [
+          "span"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "0px 0px 1px",
+        "style": "none none solid",
+        "color": "rgba(3, 3, 6, 0.53)",
+        "count": 1,
+        "elements": [
+          "a"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "1px",
+        "style": "solid",
+        "color": "rgb(188, 246, 65)",
+        "count": 1,
+        "elements": [
+          "div"
+        ],
+        "confidence": "low"
+      },
+      {
+        "width": "2px",
+        "style": "inset",
+        "color": "rgb(0, 0, 0)",
+        "count": 1,
+        "elements": [
+          "iframe"
+        ],
+        "confidence": "low"
+      }
+    ]
+  },
+  "shadows": [],
+  "components": {
+    "buttons": [
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(239, 49, 36)",
+            "color": "rgba(255, 255, 255, 0.94)",
+            "padding": "0px 15px",
+            "borderRadius": "6px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(255, 255, 255, 0.94) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(11, 31, 53, 0.14)",
+            "transform": "scale(1.04)",
+            "color": "rgb(239, 49, 36)",
+            "boxShadow": "none",
+            "opacity": "0.7"
+          },
+          "active": {
+            "backgroundColor": "rgb(53, 53, 57)",
+            "color": "rgba(1, 1, 12, 0.63)",
+            "transform": "scale(0.97)",
+            "opacity": "0.5"
+          },
+          "focus": {
+            "backgroundColor": "rgba(11, 31, 53, 0.14)",
+            "color": "rgba(5, 8, 29, 0.38)",
+            "transform": "scale(1.04)",
+            "opacity": "0"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "14px",
+        "classes": "button__component_1cfl7 button__primary_1cfl7 butt",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(222, 222, 238, 0.13)",
+            "color": "rgba(255, 255, 255, 0.94)",
+            "padding": "0px 19px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(255, 255, 255, 0.94) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(11, 31, 53, 0.14)",
+            "transform": "scale(1.04)",
+            "color": "rgb(239, 49, 36)",
+            "boxShadow": "none",
+            "opacity": "0.7"
+          },
+          "active": {
+            "backgroundColor": "rgb(53, 53, 57)",
+            "color": "rgba(1, 1, 12, 0.63)",
+            "transform": "scale(0.97)",
+            "opacity": "0.5"
+          },
+          "focus": {
+            "backgroundColor": "rgba(11, 31, 53, 0.14)",
+            "color": "rgba(5, 8, 29, 0.38)",
+            "transform": "scale(1.04)",
+            "opacity": "0"
+          }
+        },
+        "fontWeight": "500",
+        "fontSize": "14px",
+        "classes": "button__component_1cfl7 button__secondary_1cfl7 bu",
+        "confidence": "medium"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(15, 25, 55, 0.1)",
+            "color": "rgba(3, 3, 6, 0.88)",
+            "padding": "0px 16px",
+            "borderRadius": "99px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(3, 3, 6, 0.88) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(234, 234, 248, 0.15)"
+          },
+          "active": {
+            "backgroundColor": "rgb(53, 53, 57)",
+            "color": "rgba(1, 1, 12, 0.63)"
+          },
+          "focus": null
+        },
+        "fontWeight": "400",
+        "fontSize": "14px",
+        "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+        "confidence": "high"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(33, 33, 36)",
+            "color": "rgba(255, 255, 255, 0.94)",
+            "padding": "0px 16px",
+            "borderRadius": "99px",
+            "border": "1px solid rgb(33, 33, 36)",
+            "boxShadow": "none",
+            "outline": "rgba(255, 255, 255, 0.94) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(234, 234, 248, 0.15)"
+          },
+          "active": {
+            "backgroundColor": "rgb(53, 53, 57)",
+            "color": "rgba(1, 1, 12, 0.63)"
+          },
+          "focus": null
+        },
+        "fontWeight": "400",
+        "fontSize": "14px",
+        "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+        "confidence": "high"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(38, 55, 88, 0.06)",
+            "color": "rgba(16, 16, 16, 0.3)",
+            "padding": "8px",
+            "borderRadius": "24px",
+            "border": "0px none rgba(16, 16, 16, 0.3)",
+            "boxShadow": "none",
+            "outline": "rgba(16, 16, 16, 0.3) none 3px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(38, 55, 88, 0.06)"
+          },
+          "active": {
+            "backgroundColor": "rgba(5, 11, 44, 0.18)",
+            "color": "rgba(1, 1, 12, 0.63)"
+          },
+          "focus": {
+            "backgroundColor": "rgba(38, 55, 88, 0.06)"
+          }
+        },
+        "fontWeight": "400",
+        "fontSize": "13.3333px",
+        "classes": "fO8Ek4 cO8Ek4",
+        "confidence": "high"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgba(15, 25, 55, 0.1)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "8px",
+            "borderRadius": "24px",
+            "border": "0px none rgb(0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgb(0, 0, 0) none 3px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(38, 55, 88, 0.06)"
+          },
+          "active": {
+            "backgroundColor": "rgba(5, 11, 44, 0.18)",
+            "color": "rgba(1, 1, 12, 0.63)"
+          },
+          "focus": {
+            "backgroundColor": "rgba(38, 55, 88, 0.06)"
+          }
+        },
+        "fontWeight": "400",
+        "fontSize": "13.3333px",
+        "classes": "fO8Ek4 cO8Ek4",
+        "confidence": "high"
+      },
+      {
+        "states": {
+          "default": {
+            "backgroundColor": "rgb(255, 255, 255)",
+            "color": "rgba(255, 255, 255, 0.94)",
+            "padding": "0px 23px",
+            "borderRadius": "8px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "boxShadow": "none",
+            "outline": "rgba(255, 255, 255, 0.94) none 0px",
+            "transform": "none",
+            "opacity": "1"
+          },
+          "hover": {
+            "backgroundColor": "rgba(234, 234, 248, 0.15)"
+          },
+          "active": {
+            "backgroundColor": "rgba(5, 11, 44, 0.18)",
+            "color": "rgba(1, 1, 12, 0.63)"
+          },
+          "focus": null
+        },
+        "fontWeight": "500",
+        "fontSize": "16px",
+        "classes": "button__component_1cfl7 button__primary_1cfl7 butt",
+        "confidence": "high"
+      }
+    ],
+    "inputs": {
+      "text": [
+        {
+          "specificType": "search",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(241, 241, 241)",
+              "border": "0px none rgb(241, 241, 241)",
+              "borderRadius": "4px 4px 0px 0px",
+              "padding": "0px 36px 0px 48px",
+              "boxShadow": "none",
+              "outline": "rgb(241, 241, 241) none 0px"
+            },
+            "focus": {
+              "color": "rgba(5, 8, 29, 0.38)"
+            }
+          }
+        },
+        {
+          "specificType": "text",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgba(3, 3, 6, 0.88)",
+              "border": "0px none rgba(3, 3, 6, 0.88)",
+              "borderRadius": "0px",
+              "padding": "28px 12px 8px",
+              "boxShadow": "none",
+              "outline": "rgba(3, 3, 6, 0.88) none 0px"
+            },
+            "focus": {
+              "color": "rgba(5, 8, 29, 0.38)"
+            }
+          }
+        },
+        {
+          "specificType": "text",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(11, 31, 53, 0.07)",
+              "color": "rgba(0, 0, 0, 0)",
+              "border": "0px 0px 1px none none solid rgba(0, 0, 0, 0) rgba(0, 0, 0, 0) rgba(33, 33, 36, 0.3)",
+              "borderRadius": "4px 4px 0px 0px",
+              "padding": "23px 35px 1px 12px",
+              "boxShadow": "none",
+              "outline": "rgba(0, 0, 0, 0) none 0px"
+            },
+            "focus": {
+              "color": "transparent",
+              "backgroundColor": "transparent",
+              "outline": "0px"
+            }
+          }
+        },
+        {
+          "specificType": "div",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "border": "0px none rgb(0, 0, 0)",
+              "borderRadius": "0px",
+              "padding": "0px",
+              "boxShadow": "none",
+              "outline": "rgb(0, 0, 0) none 0px"
+            },
+            "focus": null
+          }
+        }
+      ],
+      "checkbox": [
+        {
+          "specificType": "checkbox",
+          "states": {
+            "default": {
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(0, 0, 0)",
+              "border": "0px none rgb(0, 0, 0)",
+              "borderRadius": "0px",
+              "padding": "0px",
+              "boxShadow": "none",
+              "outline": "rgb(0, 0, 0) none 3px"
+            },
+            "focus": {
+              "color": "rgba(5, 8, 29, 0.38)"
+            }
+          }
+        }
+      ],
+      "radio": [],
+      "select": []
+    },
+    "links": [
+      {
+        "color": "rgba(3, 3, 6, 0.88)",
+        "textDecoration": "none",
+        "fontWeight": "400",
+        "states": {
+          "default": {
+            "color": "rgba(3, 3, 6, 0.88)",
+            "textDecoration": "none"
+          },
+          "hover": {}
+        }
+      },
+      {
+        "color": "rgba(255, 255, 255, 0.94)",
+        "textDecoration": "none",
+        "fontWeight": "500",
+        "states": {
+          "default": {
+            "color": "rgba(255, 255, 255, 0.94)",
+            "textDecoration": "none"
+          },
+          "hover": null
+        }
+      }
+    ],
+    "badges": {
+      "all": [
+        {
+          "backgroundColor": "rgba(15, 25, 55, 0.1)",
+          "color": "rgba(3, 3, 6, 0.88)",
+          "padding": "0px 16px",
+          "borderRadius": "99px",
+          "border": "1px solid rgba(0, 0, 0, 0)",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "variant": "neutral",
+          "styleType": "filled",
+          "isRounded": true,
+          "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+          "confidence": "high"
+        },
+        {
+          "backgroundColor": "rgb(33, 33, 36)",
+          "color": "rgba(255, 255, 255, 0.94)",
+          "padding": "0px 16px",
+          "borderRadius": "99px",
+          "border": "1px solid rgb(33, 33, 36)",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "variant": "neutral",
+          "styleType": "filled",
+          "isRounded": true,
+          "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+          "confidence": "high"
+        },
+        {
+          "backgroundColor": "rgb(33, 33, 36)",
+          "color": "rgb(0, 0, 0)",
+          "padding": "0px",
+          "borderRadius": "99px",
+          "border": "0px none rgb(0, 0, 0)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "normal",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "variant": "neutral",
+          "styleType": "filled",
+          "isRounded": true,
+          "classes": "filter-tag__component_ymsbb filter-tag__component_",
+          "confidence": "high"
+        }
+      ],
+      "byVariant": {
+        "error": [],
+        "warning": [],
+        "success": [],
+        "info": [],
+        "neutral": [
+          {
+            "backgroundColor": "rgba(15, 25, 55, 0.1)",
+            "color": "rgba(3, 3, 6, 0.88)",
+            "padding": "0px 16px",
+            "borderRadius": "99px",
+            "border": "1px solid rgba(0, 0, 0, 0)",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "variant": "neutral",
+            "styleType": "filled",
+            "isRounded": true,
+            "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+            "confidence": "high"
+          },
+          {
+            "backgroundColor": "rgb(33, 33, 36)",
+            "color": "rgba(255, 255, 255, 0.94)",
+            "padding": "0px 16px",
+            "borderRadius": "99px",
+            "border": "1px solid rgb(33, 33, 36)",
+            "fontSize": "14px",
+            "fontWeight": "400",
+            "lineHeight": "20px",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "variant": "neutral",
+            "styleType": "filled",
+            "isRounded": true,
+            "classes": "tag__component_84lu0 tag__component_dd2r5 tag__siz",
+            "confidence": "high"
+          },
+          {
+            "backgroundColor": "rgb(33, 33, 36)",
+            "color": "rgb(0, 0, 0)",
+            "padding": "0px",
+            "borderRadius": "99px",
+            "border": "0px none rgb(0, 0, 0)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "lineHeight": "normal",
+            "textTransform": "none",
+            "letterSpacing": "normal",
+            "variant": "neutral",
+            "styleType": "filled",
+            "isRounded": true,
+            "classes": "filter-tag__component_ymsbb filter-tag__component_",
+            "confidence": "high"
+          }
+        ]
+      }
+    }
+  },
+  "breakpoints": [],
+  "iconSystem": [
+    {
+      "name": "SVG Icons",
+      "type": "svg"
+    }
+  ],
+  "frameworks": []
+}
